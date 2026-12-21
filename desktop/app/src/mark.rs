@@ -14,12 +14,12 @@
 
 /// Espresso tile, its glow, the honey rim, and the two loops and the drop
 /// (docs/design/tokens.json, Honey palette).
-const TILE: [f32; 3] = rgb(0x2C, 0x16, 0x00);
-const GLOW: [f32; 3] = rgb(0x69, 0x3C, 0x00);
-const RIM: [f32; 3] = rgb(0xFF, 0xB9, 0x5F);
-const PHONE: [f32; 3] = rgb(0xFF, 0xF8, 0xF3);
-const PC: [f32; 3] = rgb(0xFF, 0xDD, 0xB8);
-const NECTAR: [f32; 3] = rgb(0xFF, 0xB9, 0x5F);
+const TILE: [f32; 3] = rgb(0x0B, 0x10, 0x26);
+const GLOW: [f32; 3] = rgb(0x2A, 0x1B, 0x4D);
+const RIM: [f32; 3] = rgb(0x8B, 0x5C, 0xF6);
+const PHONE: [f32; 3] = rgb(0x38, 0xBD, 0xF8);
+const PC: [f32; 3] = rgb(0xC0, 0x84, 0xFC);
+const NECTAR: [f32; 3] = rgb(0xFB, 0x92, 0x3C);
 
 /// The loops in a 100×100 design grid, before the tilt: each is two cubic
 /// Béziers (start, control, control, end, control, control, end).
