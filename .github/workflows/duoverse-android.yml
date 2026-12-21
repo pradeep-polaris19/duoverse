@@ -6,6 +6,7 @@ name: Duoverse Android
 on:
   push:
     branches: [main]
+    paths: ['.github/workflows/duoverse-android.yml', 'android/**', 'core/**']
   workflow_dispatch:
 permissions:
   contents: read
