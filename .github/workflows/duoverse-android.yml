@@ -4,6 +4,8 @@
 # uninstall official NectarLink first - same applicationId, different signature).
 name: Duoverse Android
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
