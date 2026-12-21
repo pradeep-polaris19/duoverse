@@ -1,0 +1,52 @@
+# Duoverse private Windows build. Run manually from the Actions tab of
+# Pradeep's own (private) GitHub repo after pushing this source there.
+# Produces the Duoverse Windows x64 installer as a workflow artifact.
+# No signing secrets needed; the installer is unsigned (SmartScreen may warn).
+name: Duoverse Windows
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to build"
+        required: true
+        default: "0.1.7"
+permissions:
+  contents: read
+env:
+  CARGO_TERM_COLOR: always
+  QT_VERSION: "6.12.0"
+  VERSION: ${{ inputs.version }}
+jobs:
+  windows:
+    name: Duoverse Windows installer (x64)
+    runs-on: windows-latest
+    timeout-minutes: 95
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set the version
+        shell: bash
+        run: bash .github/scripts/set-version.sh "$VERSION"
+      - name: Install the pinned Rust toolchain
+        run: rustup show active-toolchain || rustup toolchain install
+      - uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: duoverse-windows-x64
+      - name: Install Qt
+        uses: jurplel/install-qt-action@v4
+        with:
+          version: ${{ env.QT_VERSION }}
+          host: windows
+          target: desktop
+          arch: win64_msvc2022_64
+          cache: true
+      - name: Install NSIS
+        shell: pwsh
+        run: ./scripts/install-nsis.ps1
+      - name: Build the installer
+        shell: pwsh
+        run: ./scripts/package.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: duoverse-windows-installer
+          path: target/package/*-setup.exe
+          if-no-files-found: error
