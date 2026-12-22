@@ -154,7 +154,7 @@ pub fn screenshot_file(window: Window) {
     // Not a received file: it stays where its messages say.
     let dir = core_host::default_downloads_dir();
     if let Err(e) = std::fs::create_dir_all(&dir) {
-        let subdir = if cfg!(windows) { "Downloads\\Nectarlink" } else { "Downloads/Nectarlink" };
+        let subdir = if cfg!(windows) { "Downloads\\Duoverse" } else { "Downloads/Duoverse" };
         tracing::warn!(error = %e, path = %subdir, "can't create the folder");
         set_notice(window, tr!("Mirror", "Couldn't save screenshot"));
         show_message(tr!("Mirror", "The screenshot couldn't be saved."));
@@ -184,16 +184,16 @@ pub fn screenshot_file(window: Window) {
     let device_name =
         core_host::host().hub.read(|s| s.name_of(&window.device)).unwrap_or_else(|| tr!("App", "your phone"));
     let toast_body = if cfg!(windows) {
-        tr!("Mirror", "Screenshot from %1, saved in Downloads\\Nectarlink", device_name)
+        tr!("Mirror", "Screenshot from %1, saved in Downloads\\Duoverse", device_name)
     } else {
-        tr!("Mirror", "Screenshot from %1, saved in Downloads/Nectarlink", device_name)
+        tr!("Mirror", "Screenshot from %1, saved in Downloads/Duoverse", device_name)
     };
     toast::show(Toast {
         device: TOAST_GROUP.into(),
         key: path.to_string_lossy().into_owned(),
         title: file_name.clone(),
         body: toast_body,
-        attribution: "NectarLink".into(),
+        attribution: "Duoverse".into(),
         icon: None,
         image: Some(path),
         actions: vec![
@@ -208,9 +208,9 @@ pub fn screenshot_file(window: Window) {
     });
     set_notice(window, tr!("Mirror", "Saved %1", file_name));
     let saved_msg = if cfg!(windows) {
-        tr!("Mirror", "Saved %1 to Downloads\\Nectarlink.", file_name)
+        tr!("Mirror", "Saved %1 to Downloads\\Duoverse.", file_name)
     } else {
-        tr!("Mirror", "Saved %1 to Downloads/Nectarlink.", file_name)
+        tr!("Mirror", "Saved %1 to Downloads/Duoverse.", file_name)
     };
     show_message(saved_msg);
 }
@@ -253,7 +253,7 @@ pub fn toggle_recording(window: Window) {
     // Not a received file: it stays where its messages say.
     let dir = core_host::default_downloads_dir();
     if let Err(e) = std::fs::create_dir_all(&dir) {
-        let subdir = if cfg!(windows) { "Downloads\\Nectarlink" } else { "Downloads/Nectarlink" };
+        let subdir = if cfg!(windows) { "Downloads\\Duoverse" } else { "Downloads/Duoverse" };
         tracing::warn!(error = %e, path = %subdir, "can't create the folder");
         set_notice(window, tr!("Mirror", "Couldn't start recording"));
         show_message(tr!("Mirror", "Couldn't start recording."));
@@ -351,16 +351,16 @@ pub fn stop_recording(window: Window) {
                     .read(|s| s.name_of(&window.device))
                     .unwrap_or_else(|| tr!("App", "your phone"));
                 let toast_body = if cfg!(windows) {
-                    tr!("Mirror", "Recording from %1, saved in Downloads\\Nectarlink", device_name)
+                    tr!("Mirror", "Recording from %1, saved in Downloads\\Duoverse", device_name)
                 } else {
-                    tr!("Mirror", "Recording from %1, saved in Downloads/Nectarlink", device_name)
+                    tr!("Mirror", "Recording from %1, saved in Downloads/Duoverse", device_name)
                 };
                 toast::show(Toast {
                     device: TOAST_GROUP.into(),
                     key: path.to_string_lossy().into_owned(),
                     title: file_name.clone(),
                     body: toast_body,
-                    attribution: "NectarLink".into(),
+                    attribution: "Duoverse".into(),
                     icon: None,
                     image: None,
                     actions: vec![
@@ -375,9 +375,9 @@ pub fn stop_recording(window: Window) {
                 });
                 set_notice(window, tr!("Mirror", "Saved %1", file_name));
                 let saved_msg = if cfg!(windows) {
-                    tr!("Mirror", "Saved %1 to Downloads\\Nectarlink.", file_name)
+                    tr!("Mirror", "Saved %1 to Downloads\\Duoverse.", file_name)
                 } else {
-                    tr!("Mirror", "Saved %1 to Downloads/Nectarlink.", file_name)
+                    tr!("Mirror", "Saved %1 to Downloads/Duoverse.", file_name)
                 };
                 show_message(saved_msg);
             }

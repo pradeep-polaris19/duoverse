@@ -79,7 +79,7 @@ pub fn move_items(ids: Vec<String>, phone: DeviceId) -> bool {
     } else {
         show_message(tr!(
             "Photos",
-            "Update NectarLink on the phone to move originals. You can still save a copy."
+            "Update Duoverse on the phone to move originals. You can still save a copy."
         ));
         return false;
     }

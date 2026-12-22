@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-//! NectarLink for Windows.
+//! Duoverse for Windows.
 //!
 //! One process: Rust runs the core (`nectarlink-core`) and OS integration,
 //! Qt Quick draws the UI. Windows are created when opened and destroyed when
@@ -205,7 +205,7 @@ fn run_setup_window(mode: setup::Mode) -> ExitCode {
     #[cfg(not(any(target_os = "linux", target_os = "macos")))]
     let mut app = QGuiApplication::new();
     if let Some(mut app) = app.as_mut() {
-        app.as_mut().set_application_name(&QString::from("NectarLink Setup"));
+        app.as_mut().set_application_name(&QString::from("Duoverse Setup"));
         app.as_mut().set_application_version(&QString::from(env!("CARGO_PKG_VERSION")));
     }
     // Before any QML loads, so every string is right on the first pass.
@@ -543,7 +543,7 @@ fn main() -> ExitCode {
     platform::media_sessions::start(media::local_changed);
     deck::init(&data_dir);
     let settings = settings::saved(&data_dir);
-    // Speakers muted for a phone when NectarLink last stopped come back (#1082).
+    // Speakers muted for a phone when Duoverse last stopped come back (#1082).
     pc_mute::recover();
     pc_mute::set_wanted(settings.mute_while_watched);
     // And a volume lowered for a call goes back to where it was (#1090).
@@ -674,7 +674,7 @@ fn main() -> ExitCode {
     #[cfg(not(any(target_os = "linux", target_os = "macos")))]
     let mut app = QGuiApplication::new();
     if let Some(mut app) = app.as_mut() {
-        app.as_mut().set_application_name(&QString::from("Nectarlink"));
+        app.as_mut().set_application_name(&QString::from("Duoverse"));
         app.as_mut().set_application_version(&QString::from(env!("CARGO_PKG_VERSION")));
     }
     // Before any QML loads, so every string is right on the first pass.
@@ -688,7 +688,7 @@ fn main() -> ExitCode {
     bridge::native::ffi::keep_running_without_windows();
     bridge::native::ffi::watch_app_quit();
     // In the app's language: Quit in the macOS app menu asks like every Quit.
-    bridge::native::ffi::mac_install_app_menu(&i18n::tr!("App", "Quit NectarLink"));
+    bridge::native::ffi::mac_install_app_menu(&i18n::tr!("App", "Quit Duoverse"));
     // Text falls back to system fonts if these are missing, so it's not fatal.
     let fonts = bridge::native::ffi::load_bundled_fonts();
     if fonts < BUNDLED_FONTS {

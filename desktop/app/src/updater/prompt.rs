@@ -110,7 +110,7 @@ pub(super) fn strip_deleted(exe: std::path::PathBuf) -> std::path::PathBuf {
 fn relaunch_after_install(exe: &Path, version: &str) -> Result<(), String> {
     spawn_relauncher(exe, version, true).map_err(|e| {
         tracing::warn!(error = e, "installed, but can't start the new version");
-        tr!("Updater", "The update is installed. Restart NectarLink to use it.")
+        tr!("Updater", "The update is installed. Restart Duoverse to use it.")
     })
 }
 
@@ -216,7 +216,7 @@ pub(super) fn install_with_prompt(update: &Update, staged: &Path) -> Result<(), 
                 .args([
                     "-e",
                     "-c",
-                    "tar -C \"$2\" -xzf \"$1\" && set -- \"$2\"/Nectarlink-*/install.sh && [ -x \"$1\" ] && \"$1\"",
+                    "tar -C \"$2\" -xzf \"$1\" && set -- \"$2\"/Duoverse-*/install.sh && [ -x \"$1\" ] && \"$1\"",
                     "sh",
                 ])
                 .arg(staged)

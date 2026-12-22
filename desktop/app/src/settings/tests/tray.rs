@@ -193,7 +193,7 @@ fn a_double_click_from_before_914_keeps_what_it_did() {
     assert_eq!(old.tray_double_click, "none");
     // A middle-click kept running at once: a middle double-click does nothing.
     assert_eq!(old.tray_middle_double_click, "none");
-    // A left-click that opened NectarLink: a double-click opened it too.
+    // A left-click that opened Duoverse: a double-click opened it too.
     fs::write(dir.path().join(FILE_NAME), r#"{ "trayLeftClick": "open" }"#).unwrap();
     assert_eq!(Settings::load(dir.path()).tray_double_click, "open");
     // Once chosen, the choice is kept whatever the left-click does.

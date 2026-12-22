@@ -462,7 +462,7 @@ mod tests {
              <Data Name='ModuleVersion'>6.8.3.0</Data><Data Name='ModuleTimeStamp'>67d0a000</Data>\
              <Data Name='ExceptionCode'>c0000005</Data><Data Name='FaultingOffset'>00000000000a1b2c</Data>\
              <Data Name='ProcessId'>0x1f34</Data><Data Name='ProcessCreationTime'>0x1db65f0a8e7c2b1</Data>\
-             <Data Name='AppPath'>C:\\Users\\Alice\\AppData\\Local\\Programs\\NectarLink\\{app}</Data>\
+             <Data Name='AppPath'>C:\\Users\\Alice\\AppData\\Local\\Programs\\Duoverse\\{app}</Data>\
              <Data Name='ModulePath'>C:\\Users\\Alice\\{module}</Data></EventData></Event>"
         )
     }

@@ -257,7 +257,7 @@ fn the_shelf_device_is_kept_only_when_it_can_be_a_device_id() {
 
 #[test]
 fn received_files_go_to_the_default_until_a_folder_is_chosen() {
-    let default = PathBuf::from("Downloads").join("Nectarlink");
+    let default = PathBuf::from("Downloads").join("Duoverse");
     assert_eq!(pick_received_folder(None, default.clone()), (default.clone(), false));
     assert_eq!(
         pick_received_folder(Some(Path::new("")), default.clone()),

@@ -136,7 +136,7 @@ unsafe extern "system" fn visit(hwnd: HWND, search: LPARAM) -> BOOL {
 /// Where an app window is, for one someone works in: shown, not minimized,
 /// not hidden by the shell (cloaked), and not a tool window, an overlay that
 /// lets clicks through, or the desktop and taskbar themselves. The Island and
-/// NectarLink's other small windows are tool windows, so they don't count.
+/// Duoverse's other small windows are tool windows, so they don't count.
 ///
 /// When `near_area` is given, rejects windows whose outer `GetWindowRect`
 /// doesn't come near it before issuing cross-process DWM queries.

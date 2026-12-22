@@ -138,7 +138,7 @@ fn left_to_island(
 
 /// Whether the floating pill can be seen where it is. On a Mac it isn't over
 /// full-screen apps, so it counts as seen only while the menu bar is on
-/// screen, which NectarLink's menu bar item tells (with the item hidden or
+/// screen, which Duoverse's menu bar item tells (with the item hidden or
 /// behind the camera housing that can't be told, so the banner shows too).
 fn pill_in_sight() -> bool {
     #[cfg(target_os = "macos")]

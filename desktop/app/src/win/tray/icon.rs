@@ -57,7 +57,7 @@ pub(super) fn remove_icon(hwnd: HWND) {
     maybe_unhook_mouse(hwnd);
 }
 
-/// Whether the user chose to hide NectarLink's system tray icon (#1514).
+/// Whether the user chose to hide Duoverse's system tray icon (#1514).
 static HIDDEN: AtomicBool = AtomicBool::new(false);
 
 /// Serializes unit tests that mutate the process-wide [`HIDDEN`] flag.
@@ -150,7 +150,7 @@ pub(crate) fn set_badge(waiting: bool) {
 
 /// The main window, when it's up: the one the taskbar button is for.
 pub(crate) fn main_window() -> Option<HWND> {
-    find_own_window_by_title("NectarLink")
+    find_own_window_by_title("Duoverse")
 }
 
 /// What the tray icon looks like: its size in pixels, the ink of the

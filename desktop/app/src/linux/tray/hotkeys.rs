@@ -328,7 +328,7 @@ pub(crate) fn parse_portal_shortcut_id(id: &str) -> Option<TrayEvent> {
     }
 }
 
-/// Converts a NectarLink hotkey spec (e.g. `"Ctrl+Alt+C"`) into an XDG GlobalShortcuts
+/// Converts a Duoverse hotkey spec (e.g. `"Ctrl+Alt+C"`) into an XDG GlobalShortcuts
 /// `preferred_trigger` string (e.g. `"CTRL+ALT+c"`).
 pub(crate) fn hotkey_to_portal_trigger(spec: &str) -> Option<String> {
     let (mods, vk) = parse_hotkey(spec)?;
@@ -375,7 +375,7 @@ fn hotkey_specs() -> (String, String, String, String) {
     HOTKEY_SPECS.lock().unwrap_or_else(|e| e.into_inner()).clone()
 }
 
-/// The portal shortcut IDs NectarLink binds for `specs` (those with a key).
+/// The portal shortcut IDs Duoverse binds for `specs` (those with a key).
 pub(super) fn portal_shortcut_ids(specs: &(String, String, String, String)) -> Vec<&'static str> {
     let (photo, scan, palette, shelf) = specs;
     [("take-photo", photo), ("scan-document", scan), ("command-palette", palette), ("shelf", shelf)]

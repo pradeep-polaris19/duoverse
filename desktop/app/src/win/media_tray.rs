@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! The media tray icon on Windows (#911): a second notification-area icon,
-//! with its own hidden window, beside NectarLink's own (`tray`). It shows
+//! with its own hidden window, beside Duoverse's own (`tray`). It shows
 //! what `crate::media_tray::view` works out; clicks and menu picks go to the
 //! handler as `crate::media_tray::Event`s. It shares the main icon's icon
 //! builder, dark menus, anchor maths and double-click time, and tells one
@@ -109,7 +109,7 @@ impl MediaTray {
                 cbSize: std::mem::size_of::<WNDCLASSEXW>() as u32,
                 lpfnWndProc: Some(window_proc),
                 hInstance: instance.into(),
-                lpszClassName: w!("Nectarlink.MediaTrayWindow"),
+                lpszClassName: w!("Duoverse.MediaTrayWindow"),
                 ..Default::default()
             };
             // Registering again (the icon turned off and on) fails harmlessly.
@@ -119,8 +119,8 @@ impl MediaTray {
             // Explorer restarted and that the taskbar went light or dark.
             CreateWindowExW(
                 WS_EX_TOOLWINDOW | WINDOW_EX_STYLE(0),
-                w!("Nectarlink.MediaTrayWindow"),
-                w!("Nectarlink media"),
+                w!("Duoverse.MediaTrayWindow"),
+                w!("Duoverse media"),
                 WS_POPUP,
                 0,
                 0,

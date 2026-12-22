@@ -336,7 +336,7 @@ pub struct Settings {
     /// reduced motion or battery saver whatever this says).
     #[serde(default = "default_true", alias = "comb_motion")]
     pub comb_motion: bool,
-    /// Closing the window keeps NectarLink running in the tray.
+    /// Closing the window keeps Duoverse running in the tray.
     #[serde(default = "default_close_to_tray", alias = "close_to_tray")]
     pub close_to_tray: bool,
     /// The user has said what closing the window does (#814): the first close
@@ -345,7 +345,7 @@ pub struct Settings {
     /// true there; only a new install starts without it.
     #[serde(default = "default_true", alias = "close_choice_made")]
     pub close_choice_made: bool,
-    /// Hide NectarLink's system tray (or menu bar) icon (#1514). Off by default;
+    /// Hide Duoverse's system tray (or menu bar) icon (#1514). Off by default;
     /// the app still runs in the background and reopens when launched again.
     #[serde(default, alias = "hide_tray_icon")]
     pub hide_tray_icon: bool,
@@ -468,7 +468,7 @@ pub struct Settings {
     /// (#1090). Answering the call still pauses or lowers it. On by default.
     #[serde(default = "default_true", alias = "call_media_skip_quiet")]
     pub call_media_skip_quiet: bool,
-    /// Play one at a time (#867): pressing Play in NectarLink first pauses
+    /// Play one at a time (#867): pressing Play in Duoverse first pauses
     /// every other player it shows, this PC's and the phones'.
     #[serde(alias = "exclusive_playback")]
     pub exclusive_playback: bool,
@@ -608,7 +608,7 @@ pub struct Settings {
     #[serde(default = "default_text_rendering")]
     pub text_rendering: String,
     /// Reduce motion (#1605): "system" follows the desktop, "on" and "off"
-    /// decide for NectarLink alone (`crate::motion`).
+    /// decide for Duoverse alone (`crate::motion`).
     #[serde(default = "default_reduce_motion")]
     pub reduce_motion: String,
     /// What the phone picture on Home shows: one of [`PHONE_PICTURES`].
@@ -732,7 +732,7 @@ pub struct Settings {
     /// conversations (`GET /v1/notifications`, `GET /v1/messages`); off by default.
     #[serde(default, alias = "local_api_private")]
     pub local_api_private: bool,
-    /// Whether AI agents may use NectarLink through MCP, the CLI or the v2
+    /// Whether AI agents may use Duoverse through MCP, the CLI or the v2
     /// API (off by default; see `crate::agents`).
     pub agent_access_enabled: bool,
     /// Every agent is read-only, whatever its own permissions say.
@@ -868,7 +868,7 @@ pub struct Settings {
     /// How big the Island draws, in percent ([`ISLAND_SIZES`]), on top of `ui_scale`.
     #[serde(default = "default_percent")]
     pub nectar_island_size: u16,
-    /// On a Mac, Nectar Island in the menu bar: NectarLink's menu bar item
+    /// On a Mac, Nectar Island in the menu bar: Duoverse's menu bar item
     /// shows what's live (a call's time, a transfer's percentage, a badge for
     /// media) and opens the Island's card under it. On by default; the
     /// floating pill (`nectar_island`) takes its place while that's on.
@@ -953,7 +953,7 @@ pub struct Settings {
     /// Whether the main window was maximized when last open.
     #[serde(default, alias = "window_maximized")]
     pub window_maximized: bool,
-    /// Exclude NectarLink windows from screen sharing and screenshots (Windows 10 2004+).
+    /// Exclude Duoverse windows from screen sharing and screenshots (Windows 10 2004+).
     #[serde(default, alias = "hide_from_screen_capture")]
     pub hide_from_screen_capture: bool,
     /// The sound file this PC rings with when a phone finds it (`None` is the default sound).

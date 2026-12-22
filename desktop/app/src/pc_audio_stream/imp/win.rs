@@ -181,7 +181,7 @@ pub(super) struct CaptureStream {
 
 /// The capture client, its rate, channels and bits per sample. Normally what
 /// the default output plays. With `without_own`, every program's sound but
-/// NectarLink's (Windows version 2004 and later), for while it plays a phone's
+/// Duoverse's (Windows version 2004 and later), for while it plays a phone's
 /// sound here: that would go back to the phone and loop (#281). Any virtual
 /// mixer rendering on another endpoint is subtracted separately in float mode.
 #[cfg(windows)]
@@ -198,7 +198,7 @@ pub(super) fn open_capture(without_own: bool) -> Result<CaptureStream, String> {
                     is_process_loopback: true,
                 });
             }
-            Err(e) => tracing::info!(error = %e, "can't capture without NectarLink's own sound"),
+            Err(e) => tracing::info!(error = %e, "can't capture without Duoverse's own sound"),
         }
     }
     // SAFETY: WASAPI loopback initialization on the default render endpoint.
@@ -586,7 +586,7 @@ fn capture_and_stream_once() -> Result<(), String> {
 
     let without_own = crate::platform::audio_out::playing();
     // This PC goes quiet while the phone plays its sound (#1082), unless
-    // NectarLink plays a phone's sound or a call here just then. Muting the
+    // Duoverse plays a phone's sound or a call here just then. Muting the
     // speakers can silence a capture of what they play: Windows taps it
     // before their volume and mute by default, but some drivers only after.
     // So it captures every program's sound instead (Windows 10 version 2004
@@ -633,7 +633,7 @@ fn capture_and_stream_once() -> Result<(), String> {
         if target_watch.should_switch(&node) {
             break 'capture;
         }
-        // NectarLink started or stopped playing a phone's sound here: capture
+        // Duoverse started or stopped playing a phone's sound here: capture
         // the other way from now on.
         if crate::platform::audio_out::playing() != without_own {
             break 'capture;

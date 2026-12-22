@@ -192,7 +192,7 @@ pub(super) fn why(error: &Error) -> String {
     match error {
         Error::Denied => tr!(
             "MirrorDrag",
-            "The phone doesn't share that with this PC. Allow it in NectarLink on the phone."
+            "The phone doesn't share that with this PC. Allow it in Duoverse on the phone."
         ),
         Error::PhoneAway => tr!("MirrorDrag", "The phone is away from this PC."),
         Error::Offline | Error::NotPaired | Error::Timeout => tr!("MirrorDrag", "The phone isn't connected."),

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-//! Starting NectarLink when the user signs in, so phones can reach this PC
+//! Starting Duoverse when the user signs in, so phones can reach this PC
 //! without opening it first: a value under the user's `Run` key that starts
 //! it in the tray.
 
@@ -19,7 +19,7 @@ use windows::{
 };
 
 const RUN_KEY: &str = r"Software\Microsoft\Windows\CurrentVersion\Run";
-const VALUE: &str = "Nectarlink";
+const VALUE: &str = "Duoverse";
 
 /// The command the `Run` value holds.
 pub fn command(exe: &Path) -> String {
@@ -63,7 +63,7 @@ pub fn set(enabled: bool, exe: &Path) -> windows::core::Result<()> {
 pub fn is_installed(exe: &Path) -> bool {
     let installed_to = super::reg_string(
         windows::Win32::System::Registry::HKEY_LOCAL_MACHINE,
-        r"Software\Nectarlink",
+        r"Software\Duoverse",
         "InstallDir",
     );
     is_installed_in(exe, installed_to.as_deref())
@@ -97,7 +97,7 @@ mod tests {
             r"C:\Users\me\src\nectarlink\target\release\nectarlink-desktop.exe"
         )));
         if let Ok(dir) = std::env::var("ProgramFiles") {
-            assert!(is_installed(&Path::new(&dir).join("Nectarlink").join("nectarlink-desktop.exe")));
+            assert!(is_installed(&Path::new(&dir).join("Duoverse").join("nectarlink-desktop.exe")));
         }
     }
 
@@ -105,7 +105,7 @@ mod tests {
     fn a_copy_in_the_folder_setup_chose_is_installed() {
         let exe = Path::new(r"D:\Apps\Nectarlink\nectarlink-desktop.exe");
         assert!(is_installed_in(exe, Some(r"d:\apps\nectarlink")));
-        assert!(is_installed_in(exe, Some(r"D:\Apps\Nectarlink\")));
+        assert!(is_installed_in(exe, Some(r"D:\Apps\Duoverse\")));
         assert!(!is_installed_in(exe, Some(r"D:\Apps\Nectar")));
         assert!(!is_installed_in(exe, Some("")));
         assert!(!is_installed_in(exe, None));

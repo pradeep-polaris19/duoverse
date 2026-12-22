@@ -3,7 +3,7 @@
 //! and writing what a phone sent (docs/protocol/clipboard.md).
 //!
 //! A hidden message-only window on its own thread listens for clipboard
-//! changes and owns what NectarLink writes, so text that came from a phone
+//! changes and owns what Duoverse writes, so text that came from a phone
 //! is never sent back. Content that password managers mark as private is
 //! never read for sending. Images are read as PNG when the app offers it,
 //! or else as a bitmap (converted to PNG off the clipboard thread), and
@@ -143,7 +143,7 @@ static ON_COPY: OnceLock<OnCopy> = OnceLock::new();
 /// A fingerprint of the last content reported, so one copy reported several
 /// times (apps often write the clipboard in steps) is sent once.
 static LAST_REPORTED: Mutex<Option<u64>> = Mutex::new(None);
-/// The last rich-text clip written by NectarLink, so if a host-clipboard bridge
+/// The last rich-text clip written by Duoverse, so if a host-clipboard bridge
 /// (such as the Android emulator's QEMU clipboard pipe) immediately echoes the
 /// same plain text without rich formats, we preserve the rich formats.
 static LAST_WRITTEN_RICH: Mutex<Option<WrittenRich>> = Mutex::new(None);
@@ -159,7 +159,7 @@ pub fn set_wanted(wanted: fn() -> bool) {
     let _ = WANTED.set(wanted);
 }
 
-/// A rich text NectarLink wrote in the last 2 s, which a bridge may echo back
+/// A rich text Duoverse wrote in the last 2 s, which a bridge may echo back
 /// as plain text: then the copy is read to put the formats back.
 fn rich_echo_possible() -> bool {
     LAST_WRITTEN_RICH
@@ -180,7 +180,7 @@ fn fingerprint(clip: &Clip) -> Option<u64> {
 }
 
 /// Starts watching the clipboard; `on_copy` gets each newly copied text or
-/// image that isn't private and didn't come from NectarLink, on the watcher
+/// image that isn't private and didn't come from Duoverse, on the watcher
 /// thread, along with whether the copy should stay out of clipboard history
 /// (`no_history`, #1279).
 pub fn start(on_copy: impl Fn(Clip, bool) + Send + Sync + 'static) {
@@ -206,14 +206,14 @@ fn run() -> windows::core::Result<()> {
             cbSize: std::mem::size_of::<WNDCLASSEXW>() as u32,
             lpfnWndProc: Some(window_proc),
             hInstance: instance.into(),
-            lpszClassName: w!("Nectarlink.Clipboard"),
+            lpszClassName: w!("Duoverse.Clipboard"),
             ..Default::default()
         };
         RegisterClassExW(&class);
         CreateWindowExW(
             WINDOW_EX_STYLE(0),
-            w!("Nectarlink.Clipboard"),
-            w!("NectarLink clipboard"),
+            w!("Duoverse.Clipboard"),
+            w!("Duoverse clipboard"),
             WINDOW_STYLE(0),
             0,
             0,
@@ -263,7 +263,7 @@ unsafe extern "system" fn window_proc(hwnd: HWND, msg: u32, wparam: WPARAM, lpar
 }
 
 fn on_clipboard_changed(hwnd: HWND) {
-    // What NectarLink wrote (a phone's text) isn't sent back.
+    // What Duoverse wrote (a phone's text) isn't sent back.
     // SAFETY: GetClipboardOwner has no preconditions.
     if unsafe { GetClipboardOwner() }.is_ok_and(|owner| owner == hwnd) {
         return;

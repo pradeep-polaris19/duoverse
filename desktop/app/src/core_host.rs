@@ -877,7 +877,7 @@ pub fn default_downloads_dir() -> PathBuf {
         // No host yet (unit tests) and no Downloads folder (a bare Linux).
         .or_else(|| dirs::home_dir().map(|home| home.join("Downloads")))
         .unwrap_or_else(|| std::env::temp_dir().join("received"))
-        .join("Nectarlink")
+        .join("Duoverse")
 }
 
 /// Where received files go now, and whether the folder the user chose was

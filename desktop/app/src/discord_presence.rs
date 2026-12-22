@@ -4,7 +4,7 @@
 //! It talks to the Discord app on this PC through Discord's local Rich
 //! Presence IPC: a named pipe on Windows (`\\.\pipe\discord-ipc-N`), a Unix
 //! socket elsewhere (`discord-ipc-N` in `$XDG_RUNTIME_DIR`, `$TMPDIR` or
-//! `/tmp`). NectarLink makes no network call of its own here; what's shown
+//! `/tmp`). Duoverse makes no network call of its own here; what's shown
 //! leaves the PC only through Discord's own client.
 //!
 //! The protocol is small: every frame is a little-endian `u32` opcode, a
@@ -12,7 +12,7 @@
 //! (opcode 0) names the Discord application, Discord answers `READY`, and
 //! each `SET_ACTIVITY` command (opcode 1) sets or, without an activity,
 //! clears the status. Discord clears it too when the pipe closes, so it goes
-//! when NectarLink quits.
+//! when Duoverse quits.
 //!
 //! One worker thread owns the pipe, so the UI thread never waits on Discord.
 //! The hub wakes it when what's playing changes; while nothing should show it
@@ -38,10 +38,10 @@ use serde_json::{Value, json};
 
 use crate::{i18n::tr, state::PlayerView};
 
-// The NectarLink application on the Discord developer portal.
+// The Duoverse application on the Discord developer portal.
 pub const DISCORD_APP_ID: &str = "1581099485755473922";
 
-/// The Rich Presence art asset's key for NectarLink's icon, uploaded to the
+/// The Rich Presence art asset's key for Duoverse's icon, uploaded to the
 /// Discord application (developer portal › Rich Presence › Art Assets).
 const SMALL_IMAGE: &str = "nectarlink";
 
@@ -221,7 +221,7 @@ fn run(wake: &mpsc::Receiver<()>) {
                     }
                 }
                 if let Some(session) = link.as_mut() {
-                    let small_text = tr!("DiscordPresence", "via NectarLink");
+                    let small_text = tr!("DiscordPresence", "via Duoverse");
                     match session.set_activity(target, std::process::id(), &small_text) {
                         Ok(()) => {
                             shown = target.cloned();
@@ -632,13 +632,13 @@ mod tests {
         // Sampled at 1,000 s, 50 s in, 200 s long.
         assert_eq!(activity.start_ms, Some(950_000));
         assert_eq!(activity.end_ms, Some(1_150_000));
-        let json = activity.to_json("via NectarLink");
+        let json = activity.to_json("via Duoverse");
         assert_eq!(json["type"], 2);
         assert_eq!(json["details"], "Song");
         assert_eq!(json["state"], "Artist");
         assert_eq!(json["timestamps"]["start"], 950);
         assert_eq!(json["timestamps"]["end"], 1_150);
-        assert_eq!(json["assets"]["small_text"], "via NectarLink");
+        assert_eq!(json["assets"]["small_text"], "via Duoverse");
         assert_eq!(json["assets"]["small_image"], SMALL_IMAGE);
     }
 
@@ -811,8 +811,8 @@ mod tests {
         ]);
         let mut session = Session::open(discord, "123").unwrap();
         let activity = Activity::from_view(&view(PHONE, player("app", true))).unwrap();
-        session.set_activity(Some(&activity), 42, "via NectarLink").unwrap();
-        session.set_activity(None, 42, "via NectarLink").unwrap();
+        session.set_activity(Some(&activity), 42, "via Duoverse").unwrap();
+        session.set_activity(None, 42, "via Duoverse").unwrap();
         let told = session.stream.told();
         assert_eq!(told[0], (OP_HANDSHAKE, json!({ "v": 1, "client_id": "123" })));
         assert_eq!(told[1].0, OP_FRAME);

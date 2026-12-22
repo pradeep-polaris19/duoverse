@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! Linux Virtual Camera (`v4l2loopback`) discovery, registration, and
-//! shared-memory-to-V4L2 YUYV frame output for `"NectarLink Webcam"`.
+//! shared-memory-to-V4L2 YUYV frame output for `"Duoverse Webcam"`.
 
 #![allow(unsafe_code)]
 
@@ -23,7 +23,7 @@ use nectarlink_vcam::{
     render_placeholder_bgrx, shm::LiveFrame,
 };
 
-pub const FRIENDLY_NAME: &str = "NectarLink Webcam";
+pub const FRIENDLY_NAME: &str = "Duoverse Webcam";
 pub const REGISTER_ARG: &str = "--register-vcam";
 pub const UNREGISTER_ARG: &str = "--unregister-vcam";
 
@@ -208,7 +208,7 @@ fn write_config_nofollow(path: &Path, content: &[u8]) {
     }
 }
 
-/// Loads `v4l2loopback` with `"NectarLink Webcam"` and writes persistent module config files.
+/// Loads `v4l2loopback` with `"Duoverse Webcam"` and writes persistent module config files.
 pub fn register_hklm() -> Result<(), String> {
     write_config_nofollow(Path::new(MODULES_LOAD_CONF), b"v4l2loopback\n");
     write_config_nofollow(
@@ -981,7 +981,7 @@ mod tests {
         fs::create_dir_all(&dev).unwrap();
 
         fs::write(v0.join("name"), "Integrated Camera: USB\n").unwrap();
-        fs::write(v1.join("name"), "NectarLink Webcam\n").unwrap();
+        fs::write(v1.join("name"), "Duoverse Webcam\n").unwrap();
         fs::write(dev.join("video0"), b"").unwrap();
         fs::write(dev.join("video1"), b"").unwrap();
 

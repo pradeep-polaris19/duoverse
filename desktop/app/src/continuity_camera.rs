@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! Continuity Camera coordinator for Windows: initiates "Take photo with phone"
 //! and "Scan document with phone" from the tray menu, global hotkeys, or the
-//! NectarLink UI, remembers the external foreground window (`HWND`) that was
+//! Duoverse UI, remembers the external foreground window (`HWND`) that was
 //! active when the request started, places the captured image onto the Windows
 //! clipboard on arrival, and either restores focus + synthesizes `Ctrl+V` into
 //! the original target window or prompts the user if that window was closed.
@@ -63,7 +63,7 @@ enum DeliveryDecision {
     AutoPaste { hwnd: isize, toast: String },
     /// A target window was remembered when the request started, but is no longer
     /// alive/visible when the capture arrived. Do not blindly paste elsewhere;
-    /// ask the user in NectarLink.
+    /// ask the user in Duoverse.
     PromptMissingTarget { title: String, body: String },
     /// No external target window was remembered when the request started.
     ClipboardOnly { toast: String },
@@ -100,7 +100,7 @@ fn decide_delivery_action(
                 tr!("ContinuityCamera", "Scanned document ready on clipboard"),
                 tr!(
                     "ContinuityCamera",
-                    "“%1” is no longer open, so NectarLink didn’t paste automatically. Switch to the window where you want your scanned document from %2 and click Paste into active window, or press Ctrl+V anywhere.",
+                    "“%1” is no longer open, so Duoverse didn’t paste automatically. Switch to the window where you want your scanned document from %2 and click Paste into active window, or press Ctrl+V anywhere.",
                     target_name,
                     device_name
                 ),
@@ -110,7 +110,7 @@ fn decide_delivery_action(
                 tr!("ContinuityCamera", "Photo ready on clipboard"),
                 tr!(
                     "ContinuityCamera",
-                    "“%1” is no longer open, so NectarLink didn’t paste automatically. Switch to the window where you want your photo from %2 and click Paste into active window, or press Ctrl+V anywhere.",
+                    "“%1” is no longer open, so Duoverse didn’t paste automatically. Switch to the window where you want your photo from %2 and click Paste into active window, or press Ctrl+V anywhere.",
                     target_name,
                     device_name
                 ),

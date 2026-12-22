@@ -318,5 +318,5 @@ pub(crate) fn parse_options_from<I: IntoIterator<Item = std::ffi::OsString>>(ite
 }
 
 pub(crate) fn default_data_dir() -> PathBuf {
-    dirs::data_local_dir().unwrap_or_else(std::env::temp_dir).join("Nectarlink")
+    dirs::data_local_dir().unwrap_or_else(std::env::temp_dir).join("Duoverse")
 }

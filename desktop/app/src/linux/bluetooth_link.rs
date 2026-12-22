@@ -2,7 +2,7 @@
 //! Reaching a paired phone over Bluetooth when nothing else does (#313).
 //!
 //! While the setting is on and a paired phone is offline, this asks BlueZ to
-//! connect NectarLink's RFCOMM service on phones the PC is paired with
+//! connect Duoverse's RFCOMM service on phones the PC is paired with
 //! (`org.bluez.Device1.ConnectProfile`). BlueZ looks the service up on the
 //! phone and hands the connected socket to the profile registered here
 //! (`org.bluez.Profile1.NewConnection`), which exposes it to the core on a
@@ -276,7 +276,7 @@ fn no_bus_loop() {
 fn register(conn: &zbus::blocking::Connection) -> bool {
     let path = zbus::zvariant::ObjectPath::try_from(PROFILE_PATH).expect("a valid object path");
     let options: HashMap<&str, zbus::zvariant::Value<'_>> = HashMap::from([
-        ("Name", zbus::zvariant::Value::from("NectarLink")),
+        ("Name", zbus::zvariant::Value::from("Duoverse")),
         ("Role", zbus::zvariant::Value::from("client")),
     ]);
     let result = conn.call_method(

@@ -43,7 +43,7 @@ pub fn set_mirror_quality(quality: &str) {
     change_runtime(|s| quality.clone_into(&mut s.mirror_quality));
 }
 
-/// Whether NectarLink uses phones' USB debugging (adb) at all (#439). Off,
+/// Whether Duoverse uses phones' USB debugging (adb) at all (#439). Off,
 /// it never asks a phone on a cable for it: no USB connection, pairing,
 /// installing or starting Elevated over USB. Read at startup.
 pub fn usb_debugging() -> bool {
@@ -925,7 +925,7 @@ pub fn set_reduce_motion_choice(choice: &str) {
     }
 }
 
-/// Whether NectarLink reduces its motion now: the choice in Settings, or
+/// Whether Duoverse reduces its motion now: the choice in Settings, or
 /// with "system" the desktop's own setting.
 pub fn reduce_motion() -> bool {
     crate::motion::reduced(&reduce_motion_choice(), crate::platform::reduce_motion)

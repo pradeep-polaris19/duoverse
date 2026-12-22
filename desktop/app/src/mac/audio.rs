@@ -509,7 +509,7 @@ const K_AUDIO_DEVICE_PROPERTY_TRANSPORT_TYPE: u32 = u32::from_be_bytes(*b"tran")
 const K_AUDIO_DEVICE_TRANSPORT_BLUETOOTH: u32 = u32::from_be_bytes(*b"blue");
 const K_AUDIO_DEVICE_TRANSPORT_BLUETOOTH_LE: u32 = u32::from_be_bytes(*b"blea");
 
-/// What a microphone gives before NectarLink converts it to the call's format.
+/// What a microphone gives before Duoverse converts it to the call's format.
 #[derive(Debug, Clone, PartialEq)]
 pub struct InputFormat {
     pub name: String,

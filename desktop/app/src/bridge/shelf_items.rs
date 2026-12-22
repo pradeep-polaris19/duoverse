@@ -562,7 +562,7 @@ mod tests {
     fn file(n: usize) -> ShelfFile {
         ShelfFile {
             name: format!("received {n}.jpg"),
-            path: format!("C:\\Users\\someone\\Downloads\\NectarLink\\received {n}.jpg"),
+            path: format!("C:\\Users\\someone\\Downloads\\Duoverse\\received {n}.jpg"),
             size: 1_234_567 + n as u64,
             device_name: "Pixel 9".into(),
         }
@@ -573,7 +573,7 @@ mod tests {
             id: (1000 + n).to_string(),
             name: if shot { format!("Screenshot_{n}.png") } else { format!("PXL_{n}.jpg") },
             date: 1_765_000_000_000 + n as i64,
-            thumb_url: format!("file:///C:/Users/someone/AppData/Local/NectarLink/thumbs/{n}.jpg"),
+            thumb_url: format!("file:///C:/Users/someone/AppData/Local/Duoverse/thumbs/{n}.jpg"),
             local_path: if shot {
                 format!("C:\\Users\\someone\\Pictures\\Screenshot_{n}.png")
             } else {

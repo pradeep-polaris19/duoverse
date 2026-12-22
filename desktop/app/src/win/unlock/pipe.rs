@@ -214,7 +214,7 @@ fn forget_rejected(user: &str) {
                     "Unlock",
                     "Windows didn't accept the password saved for it, so it was probably changed. Set it up again under Unlock this PC with the phone."
                 ),
-                attribution: "NectarLink".into(),
+                attribution: "Duoverse".into(),
                 icon: None,
                 image: None,
                 actions: Vec::new(),

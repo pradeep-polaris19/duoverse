@@ -78,9 +78,9 @@ use crate::i18n::tr;
 #[cfg(windows)]
 use crate::state::{Changes, CoreStatus};
 
-/// Provider prefix for sync root IDs (`NectarLink!<device_id>`).
+/// Provider prefix for sync root IDs (`Duoverse!<device_id>`).
 #[cfg(windows)]
-const PROVIDER_PREFIX: &str = "Nectarlink!";
+const PROVIDER_PREFIX: &str = "Duoverse!";
 
 /// Whether this PC has the Cloud Files API. Some trimmed Windows builds
 /// remove `cldapi.dll`, so build.rs delay-loads it: without it the phone
@@ -401,7 +401,7 @@ pub fn shutdown() {
     }
 }
 
-/// Unregisters all `NectarLink!*` sync roots from Windows (`--uninstall`).
+/// Unregisters all `Duoverse!*` sync roots from Windows (`--uninstall`).
 #[cfg(windows)]
 pub fn unregister_all() {
     shutdown();
@@ -855,7 +855,7 @@ fn transfer_placeholders(
 
 /// What Explorer is told when the phone couldn't list or read something.
 /// A refusal (storage access off, or no All files access) isn't a network
-/// problem: it's "access denied", and NectarLink says what to turn on.
+/// problem: it's "access denied", and Duoverse says what to turn on.
 #[cfg(windows)]
 fn failure_status(device: DeviceId, error: &nectarlink_core::Error) -> NTSTATUS {
     match error {
@@ -882,16 +882,16 @@ fn explain_refusal(device: DeviceId, no_all_files_access: bool) {
     }
     let name = core_host::host().hub.read(|s| s.name_of(&device)).unwrap_or_else(|| tr!("App", "your phone"));
     let body = if no_all_files_access {
-        tr!("Storage", "On the phone, allow All files access for NectarLink.")
+        tr!("Storage", "On the phone, allow All files access for Duoverse.")
     } else {
-        tr!("Storage", "On the phone, turn on Browse this phone's storage in File Explorer in NectarLink.")
+        tr!("Storage", "On the phone, turn on Browse this phone's storage in File Explorer in Duoverse.")
     };
     crate::platform::toast::show(crate::platform::toast::Toast {
         device: crate::transfers::TOAST_GROUP.into(),
         key: format!("storage-refused-{device}"),
         title: tr!("Storage", "%1's files aren't shared with this PC", name),
         body,
-        attribution: "NectarLink".into(),
+        attribution: "Duoverse".into(),
         icon: None,
         image: None,
         actions: Vec::new(),
@@ -1193,7 +1193,7 @@ unsafe extern "system" fn on_notify_rename(
 
 /// Lets a file or folder move out of the phone's folder: it's deleted on
 /// the phone, and what leaves is made of plain files, so it opens and can
-/// be restored without NectarLink. On success the item stays marked as
+/// be restored without Duoverse. On success the item stays marked as
 /// being removed until Windows has moved it ([`Leaving::end_once_moved`]).
 ///
 /// Explorer deletes for good what's only on the phone and sends the rest
@@ -1551,7 +1551,7 @@ fn drop_cloud_only(dir: &Path) -> std::io::Result<bool> {
 }
 
 /// Turns placeholders back into plain files and folders, contents first.
-/// Out of the phone's folder a placeholder still needs NectarLink, and
+/// Out of the phone's folder a placeholder still needs Duoverse, and
 /// one put back would pass for a copy of the phone's and never be sent.
 /// Fails if any can't be turned. A file among those is marked as changed
 /// here, so the app sends it to the phone again rather than taking it

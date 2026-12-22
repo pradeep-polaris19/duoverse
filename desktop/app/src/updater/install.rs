@@ -148,7 +148,7 @@ pub fn announce_update(previous: String, shown: bool) {
     toast::remove(TOAST_GROUP, AVAILABLE_TOAST_KEY);
     after_start(
         shown,
-        tr!("Updater", "NectarLink is updated to %1", current),
+        tr!("Updater", "Duoverse is updated to %1", current),
         tr!("Updater", "Your phone reconnects on its own."),
     );
 }
@@ -160,7 +160,7 @@ pub fn announce_update_failed(shown: bool) {
     after_start(
         shown,
         tr!("Updater", "The update didn't install"),
-        tr!("Updater", "NectarLink is still on the version you had. Try again from Settings."),
+        tr!("Updater", "Duoverse is still on the version you had. Try again from Settings."),
     );
 }
 
@@ -176,7 +176,7 @@ fn after_start(shown: bool, title: String, body: String) {
             key: "updated".into(),
             title,
             body,
-            attribution: "NectarLink".into(),
+            attribution: "Duoverse".into(),
             icon: None,
             image: None,
             actions: Vec::new(),

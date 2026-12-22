@@ -133,7 +133,7 @@ fn render_desktop_entry(exe: &Path) -> String {
     format!(
         "[Desktop Entry]\n\
          Type=Application\n\
-         Name=NectarLink\n\
+         Name=Duoverse\n\
          Comment=Link your Android phone and PC\n\
          Exec={cmd}\n\
          Icon=nectarlink\n\
@@ -235,7 +235,7 @@ fn broken_block(file: &Path) -> io::Error {
     io::Error::new(
         io::ErrorKind::InvalidData,
         format!(
-            "{}: the NectarLink at login block has a marker line missing or repeated, so it's left as it is; fix or remove those lines by hand",
+            "{}: the Duoverse at login block has a marker line missing or repeated, so it's left as it is; fix or remove those lines by hand",
             file.display()
         ),
     )
@@ -867,7 +867,7 @@ mod tests {
         set_for_session(dir.path(), dir.path(), true, Path::new(EXE), named("bspwm"), &|a| manager.run(a))
             .unwrap();
         let text = fs::read_to_string(&rc).unwrap();
-        assert!(text.starts_with("#!/bin/sh\n# >>> NectarLink at login"), "{text}");
+        assert!(text.starts_with("#!/bin/sh\n# >>> Duoverse at login"), "{text}");
         assert!(text.contains("\n/usr/bin/nectarlink-desktop --minimized &\n"));
         assert_eq!(fs::metadata(&rc).unwrap().permissions().mode() & 0o7777, 0o755);
         // Nothing else is left in the folder: the temporary file was renamed into place.
@@ -940,7 +940,7 @@ mod tests {
         set_for_session(dir.path(), dir.path(), true, Path::new(EXE), named("sway"), &|a| manager.run(a))
             .unwrap();
         // The user deletes the end line and adds their own config below.
-        let edited = fs::read_to_string(&conf).unwrap().replace("# <<< NectarLink at login <<<\n", "")
+        let edited = fs::read_to_string(&conf).unwrap().replace("# <<< Duoverse at login <<<\n", "")
             + "bindsym $mod+q kill\n";
         fs::write(&conf, &edited).unwrap();
 
@@ -985,7 +985,7 @@ mod tests {
         on("GNOME");
         assert!(is_enabled_in(dir.path()));
         assert_eq!(fs::read_to_string(&sway).unwrap(), sway_on);
-        assert!(fs::read_to_string(&i3).unwrap().contains("NectarLink at login"));
+        assert!(fs::read_to_string(&i3).unwrap().contains("Duoverse at login"));
 
         // Turned off from KDE: every way goes.
         set_for_session(dir.path(), dir.path(), false, Path::new(EXE), named("KDE"), &|a| manager.run(a))
@@ -1002,8 +1002,8 @@ mod tests {
         let niri = dir.path().join("niri/config.kdl");
         put(&sway, "set $mod Mod4\n");
         put(&niri, "binds {}\n");
-        let old = Path::new("/home/u/Apps/Nectarlink-0.1.7.AppImage");
-        let new = Path::new("/home/u/Apps/Nectarlink-0.1.8.AppImage");
+        let old = Path::new("/home/u/Apps/Duoverse-0.1.7.AppImage");
+        let new = Path::new("/home/u/Apps/Duoverse-0.1.8.AppImage");
         let off = FakeManager::new(false, false);
         set_for_session(dir.path(), dir.path(), true, old, named("sway"), &|a| off.run(a)).unwrap();
         set_for_session(dir.path(), dir.path(), true, old, named("niri"), &|a| off.run(a)).unwrap();
@@ -1053,7 +1053,7 @@ mod tests {
             manager.run(a)
         })
         .unwrap();
-        let broken = fs::read_to_string(&sway).unwrap().replace("# <<< NectarLink at login <<<\n", "");
+        let broken = fs::read_to_string(&sway).unwrap().replace("# <<< Duoverse at login <<<\n", "");
         fs::write(&sway, &broken).unwrap();
 
         // GNOME still gets its entry; sway's file isn't touched.
@@ -1177,12 +1177,12 @@ mod tests {
         let sway = dir.path().join("sway/config");
         put(&sway, "set $mod Mod4\n");
         let off = FakeManager::new(false, false);
-        let old = Path::new("/home/u/Apps/Nectarlink-0.1.7.AppImage");
+        let old = Path::new("/home/u/Apps/Duoverse-0.1.7.AppImage");
         set_for_session(dir.path(), dir.path(), true, old, named("sway"), &|a| off.run(a)).unwrap();
         let block = fs::read_to_string(&sway).unwrap();
 
         // A new copy in GNOME with no choice made: its own entry, nothing else.
-        let new = Path::new("/home/u/Apps/Nectarlink-0.1.8.AppImage");
+        let new = Path::new("/home/u/Apps/Duoverse-0.1.8.AppImage");
         assert!(by_default(dir.path(), true, new, named("GNOME"), &off));
         assert_eq!(fs::read_to_string(&sway).unwrap(), block);
         let entry = fs::read_to_string(autostart_file_path_in(dir.path())).unwrap();
@@ -1192,8 +1192,8 @@ mod tests {
     #[test]
     fn by_default_an_existing_entry_follows_the_app_where_it_doesn_t_run() {
         let dir = tempfile::tempdir().unwrap();
-        let old = Path::new("/home/u/Apps/Nectarlink-0.1.7.AppImage");
-        let new = Path::new("/home/u/Apps/Nectarlink-0.1.8.AppImage");
+        let old = Path::new("/home/u/Apps/Duoverse-0.1.7.AppImage");
+        let new = Path::new("/home/u/Apps/Duoverse-0.1.8.AppImage");
         set_in(dir.path(), true, old).unwrap();
         let manager = FakeManager::new(true, false);
         // Hyprland doesn't run it, so the switch shows off; the entry still
@@ -1219,7 +1219,7 @@ mod tests {
     #[test]
     fn launchers_run_the_appimage_not_its_mount() {
         let dir = tempfile::tempdir().unwrap();
-        let appimage = dir.path().join("Nectarlink-0.1.5-x86_64.AppImage");
+        let appimage = dir.path().join("Duoverse-0.1.5-x86_64.AppImage");
         fs::write(&appimage, b"").unwrap();
         let mounted = Path::new("/tmp/.mount_NectarAbc123/usr/bin/nectarlink-desktop");
         assert_eq!(launcher_from(mounted, Some(appimage.clone()), None), appimage);
@@ -1275,7 +1275,7 @@ mod tests {
         put(&nix_script, &script_for(&nix));
         assert_eq!(launcher_from(&nix, None, Some(&home)), nix_script);
         // An AppImage still runs as itself.
-        let appimage = root.join("Nectarlink-0.1.7-x86_64.AppImage");
+        let appimage = root.join("Duoverse-0.1.7-x86_64.AppImage");
         put(&appimage, "");
         assert_eq!(launcher_from(&deb, Some(appimage.clone()), Some(&home)), appimage);
     }

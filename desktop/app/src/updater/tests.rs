@@ -47,14 +47,14 @@ fn feed9() -> feed::Feed {
     let files = [
         ("Nectarlink-9.0.0-x64-setup.exe", "setup"),
         ("Nectarlink-9.0.0-arm64-setup.exe", "setup-arm64"),
-        ("Nectarlink-9.0.0-x86_64.AppImage", "appimage-x64"),
+        ("Duoverse-9.0.0-x86_64.AppImage", "appimage-x64"),
         ("nectarlink_9.0.0_amd64.deb", "deb-amd64"),
         ("nectarlink-9.0.0-1.x86_64.rpm", "rpm-x86_64"),
-        ("Nectarlink-9.0.0-aarch64.AppImage", "appimage-arm64"),
+        ("Duoverse-9.0.0-aarch64.AppImage", "appimage-arm64"),
         ("nectarlink_9.0.0_arm64.deb", "deb-arm64"),
         ("nectarlink-9.0.0-1.aarch64.rpm", "rpm-aarch64"),
-        ("Nectarlink-9.0.0-linux-x86_64.tar.gz", "tarball-x64"),
-        ("Nectarlink-9.0.0-linux-aarch64.tar.gz", "tarball-arm64"),
+        ("Duoverse-9.0.0-linux-x86_64.tar.gz", "tarball-x64"),
+        ("Duoverse-9.0.0-linux-aarch64.tar.gz", "tarball-arm64"),
     ];
     feed::Feed {
         schema: 1,
@@ -96,7 +96,7 @@ fn the_relauncher_waits_for_another_version_then_opens_the_app() {
     );
     // Any other version counts: the task installs the latest, not the one asked for.
     assert!(script.contains("$installed -and $installed -ne '0.2.0'"));
-    assert!(script.contains("Nectarlink-*-setup"));
+    assert!(script.contains("Duoverse-*-setup"));
     assert!(script.contains(
         r"Start-Process -FilePath 'C:\Program Files\Nectarlink\nectarlink-desktop.exe' -ArgumentList '--minimized --updated'"
     ));
@@ -168,7 +168,7 @@ fn matches_linux_appimage_and_deb_files() {
     assert_eq!(
         (appimage.installer_name.as_str(), appimage.installer_url.as_str()),
         (
-            "Nectarlink-9.0.0-x86_64.AppImage",
+            "Duoverse-9.0.0-x86_64.AppImage",
             "https://github.com/thtbee/nectarlink/releases/download/v9/appimage-x64"
         )
     );
@@ -181,17 +181,17 @@ fn matches_linux_appimage_and_deb_files() {
     {
         let (appimage_name, deb_name, rpm_name, tarball_name) = if cfg!(target_arch = "aarch64") {
             (
-                "Nectarlink-9.0.0-aarch64.AppImage",
+                "Duoverse-9.0.0-aarch64.AppImage",
                 "nectarlink_9.0.0_arm64.deb",
                 "nectarlink-9.0.0-1.aarch64.rpm",
-                "Nectarlink-9.0.0-linux-aarch64.tar.gz",
+                "Duoverse-9.0.0-linux-aarch64.tar.gz",
             )
         } else {
             (
-                "Nectarlink-9.0.0-x86_64.AppImage",
+                "Duoverse-9.0.0-x86_64.AppImage",
                 "nectarlink_9.0.0_amd64.deb",
                 "nectarlink-9.0.0-1.x86_64.rpm",
-                "Nectarlink-9.0.0-linux-x86_64.tar.gz",
+                "Duoverse-9.0.0-linux-x86_64.tar.gz",
             )
         };
         let pick = |found: &feed::Feed, kind| feed_update_for(found, "0.0.1", linux_suffixes(kind));
@@ -378,7 +378,7 @@ fn staging_clears_only_our_installers() {
     assert!(is_old_installer("Nectarlink-0.1.6-nightly.13-x64-setup.exe.part"));
     assert!(is_old_installer("nectarlink_0.1.5_amd64.deb"));
     for name in
-        ["identity.key", "settings.json", "api-token.json", "notes.txt", "Nectarlink", "update-channel"]
+        ["identity.key", "settings.json", "api-token.json", "notes.txt", "Duoverse", "update-channel"]
     {
         assert!(!is_old_installer(name), "{name}");
     }
@@ -435,7 +435,7 @@ fn the_service_needs_our_download_and_a_checksum() {
         moved.installer_url = url.clone();
         assert!(ok(&moved).is_err(), "{url}");
     }
-    for name in ["setup.exe", "Nectarlink-0.1.6.msi", r"..\Nectarlink-0.1.6-x64-setup.exe"] {
+    for name in ["setup.exe", "Duoverse-0.1.6.msi", r"..\Nectarlink-0.1.6-x64-setup.exe"] {
         let mut renamed = service_update("0.1.6");
         renamed.installer_name = name.into();
         assert!(ok(&renamed).is_err(), "{name}");

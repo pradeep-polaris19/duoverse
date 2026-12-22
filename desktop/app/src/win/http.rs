@@ -143,7 +143,7 @@ fn start(
 ) -> Result<Response, String> {
     let rest = url.strip_prefix("https://").ok_or("only https")?;
     let (host, path) = rest.split_once('/').map_or((rest, "/".to_owned()), |(h, p)| (h, format!("/{p}")));
-    let agent = HSTRING::from(format!("Nectarlink/{} (Windows)", env!("CARGO_PKG_VERSION")));
+    let agent = HSTRING::from(format!("Duoverse/{} (Windows)", env!("CARGO_PKG_VERSION")));
     // SAFETY: WinHTTP calls with valid strings; every handle is closed by
     // `Handle`.
     unsafe {

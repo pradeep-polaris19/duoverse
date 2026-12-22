@@ -44,7 +44,7 @@ use windows::{
 use super::install_dir::{Ace, sid_string};
 
 /// The key, under `HKEY_LOCAL_MACHINE`.
-pub const KEY: &str = r"Software\Nectarlink\UpdateOff";
+pub const KEY: &str = r"Software\Duoverse\UpdateOff";
 /// What the installer runs, with administrator rights, to set up [`KEY`].
 pub const SET_UP_ARG: &str = "--set-up-update-choices";
 
@@ -479,7 +479,7 @@ mod tests {
 
     impl TestKey {
         fn new(test: &str) -> TestKey {
-            let key = TestKey(format!(r"Software\NectarlinkTest_UpdateOff_{test}_{}", std::process::id()));
+            let key = TestKey(format!(r"Software\DuoverseTest_UpdateOff_{test}_{}", std::process::id()));
             key.delete();
             key
         }

@@ -3,7 +3,7 @@
 //! sessions apps report to Windows (Global System Media Transport
 //! Controls), and commands from a phone sent to them.
 //!
-//! NectarLink's own session (a phone's media in the flyout) is left out, so
+//! Duoverse's own session (a phone's media in the flyout) is left out, so
 //! a phone never gets its own music back.
 
 #![allow(unsafe_code)]
@@ -51,7 +51,7 @@ type OnChange = Box<dyn Fn(Vec<MediaPlayer>) + Send + Sync>;
 static MANAGER: OnceLock<GlobalSystemMediaTransportControlsSessionManager> = OnceLock::new();
 /// Wakes the watcher to read the sessions again.
 static RECHECK: OnceLock<mpsc::Sender<()>> = OnceLock::new();
-/// When the sessions are read again after a command from NectarLink: some
+/// When the sessions are read again after a command from Duoverse: some
 /// players (AIMP, Spotifast) don't always say they paused or played, and
 /// Now playing, the media icon and the next Play or pause went by what they
 /// said before (#1157).

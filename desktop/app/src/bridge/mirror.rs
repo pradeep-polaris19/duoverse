@@ -104,7 +104,7 @@ pub mod qobject {
         #[qinvokable]
         #[cxx_name = "addAppShortcut"]
         fn add_app_shortcut(self: &Mirror, device: &QString, pkg: &QString, label: &QString) -> bool;
-        /// Whether that app has a shortcut NectarLink made, still there.
+        /// Whether that app has a shortcut Duoverse made, still there.
         #[qinvokable]
         #[cxx_name = "hasAppShortcut"]
         fn has_app_shortcut(self: &Mirror, device: &QString, pkg: &QString) -> bool;
@@ -1046,7 +1046,7 @@ fn app_failed(action: &str, label: &str, error: &AppManageError) -> String {
     let why = match error {
         AppManageError::SwitchOff => tr!("Apps", "Turn on Manage apps from this PC on the phone first."),
         AppManageError::Protected => {
-            tr!("Apps", "The phone needs %1, so NectarLink leaves it as it is.", label)
+            tr!("Apps", "The phone needs %1, so Duoverse leaves it as it is.", label)
         }
         AppManageError::Other(e @ (Error::Offline | Error::Timeout | Error::PhoneAway)) => {
             crate::bridge::app::describe(e)
@@ -1127,7 +1127,7 @@ mod tests {
         );
         assert_eq!(
             app_failed(app_manage::CLEAR_DATA, "Launcher", &AppManageError::Protected),
-            "Couldn't clear Launcher's storage. The phone needs Launcher, so NectarLink leaves it as it is."
+            "Couldn't clear Launcher's storage. The phone needs Launcher, so Duoverse leaves it as it is."
         );
         assert_eq!(
             app_failed(app_manage::FORCE_STOP, "Chat", &AppManageError::Other(Error::Offline)),
@@ -1183,7 +1183,7 @@ mod tests {
                 pkg: format!("com.example.app{i}"),
                 label: format!("App number {i}"),
                 icon: Some(std::path::PathBuf::from(format!(
-                    "C:\\Users\\someone\\AppData\\Local\\NectarLink\\icons\\com.example.app{i}.png"
+                    "C:\\Users\\someone\\AppData\\Local\\Duoverse\\icons\\com.example.app{i}.png"
                 ))),
                 user_id: (i % 25 == 0).then_some(10),
                 profile_kind: (i % 25 == 0).then(|| "work".to_owned()),

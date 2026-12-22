@@ -112,7 +112,7 @@ pub fn open_in_explorer(device: DeviceId) -> Result<(), String> {
 }
 
 pub(crate) fn base_sync_dir() -> Option<PathBuf> {
-    dirs::home_dir().map(|h| h.join("Nectarlink"))
+    dirs::home_dir().map(|h| h.join("Duoverse"))
 }
 
 /// Sanitizes a phone's display name into a valid Windows directory name.

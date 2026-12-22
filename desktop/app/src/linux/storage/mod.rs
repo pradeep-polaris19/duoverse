@@ -299,7 +299,7 @@ pub fn unregister_all() {
         let filtered: Vec<&str> = existing
             .lines()
             .map(str::trim_end)
-            .filter(|line| !line.is_empty() && !line.ends_with(" (NectarLink)"))
+            .filter(|line| !line.is_empty() && !line.ends_with(" (Duoverse)"))
             .collect();
         let updated = if filtered.is_empty() { String::new() } else { format!("{}\n", filtered.join("\n")) };
         let _ = fs::write(&bookmarks_file, updated);
@@ -308,7 +308,7 @@ pub fn unregister_all() {
         && let Ok(existing) = fs::read_to_string(&xbel_file)
     {
         let updated = remove_xbel_blocks_matching(&existing, |b| {
-            b.contains("id=\"nectarlink\"") || b.contains("(NectarLink)</title>")
+            b.contains("id=\"nectarlink\"") || b.contains("(Duoverse)</title>")
         });
         let _ = fs::write(&xbel_file, updated);
     }

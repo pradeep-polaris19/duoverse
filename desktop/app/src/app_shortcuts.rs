@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! A phone app on this PC's desktop (Windows) or app menu (Linux), #370: a
-//! shortcut that starts NectarLink with `--task open-app:<phone>:<package>`,
+//! shortcut that starts Duoverse with `--task open-app:<phone>:<package>`,
 //! which the running copy (or this one) answers by opening the app in an app
-//! window. The shortcut carries the app's own icon, from the icons NectarLink
+//! window. The shortcut carries the app's own icon, from the icons Duoverse
 //! keeps for the Apps page.
 
 use std::path::{Path, PathBuf};
@@ -50,7 +50,7 @@ fn file_stem(label: &str, pkg: &str) -> String {
 
 /// How Windows starts an app window again from the taskbar (#465): the
 /// command, and the app's icon as a resource (`path,0`) when there is one.
-/// Without these, pinning an app window pinned NectarLink itself.
+/// Without these, pinning an app window pinned Duoverse itself.
 #[cfg(windows)]
 pub fn relaunch(data_dir: &Path, device: DeviceId, pkg: &str) -> Option<(String, String)> {
     if !nectarlink_core::is_app_key(pkg) {
@@ -65,7 +65,7 @@ pub fn relaunch(data_dir: &Path, device: DeviceId, pkg: &str) -> Option<(String,
     Some((command, icon))
 }
 
-/// The shortcuts NectarLink made for `pkg` on `device` that are still there.
+/// The shortcuts Duoverse made for `pkg` on `device` that are still there.
 pub fn existing(device: DeviceId, pkg: &str) -> Vec<PathBuf> {
     if !nectarlink_core::is_app_key(pkg) {
         return Vec::new();

@@ -88,7 +88,7 @@ mod system_seal;
 /// class key (so removing the provider removes it too).
 const PUBLIC_KEY_VALUE: &str = "UnlockKey";
 /// Application event log source for `nectarlink_credprov.dll`'s `%1` message table.
-const EVENT_LOG_KEY: &str = r"SYSTEM\CurrentControlSet\Services\EventLog\Application\NectarLink Unlock";
+const EVENT_LOG_KEY: &str = r"SYSTEM\CurrentControlSet\Services\EventLog\Application\Duoverse Unlock";
 /// `EVENTLOG_ERROR_TYPE | EVENTLOG_WARNING_TYPE | EVENTLOG_INFORMATION_TYPE`.
 const EVENT_LOG_TYPES_SUPPORTED: u32 = 7;
 

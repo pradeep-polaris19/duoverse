@@ -113,7 +113,7 @@ unsafe extern "C" {
 /// Why the microphone can't be recorded.
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub enum MicError {
-    /// macOS' privacy settings keep NectarLink off the microphone.
+    /// macOS' privacy settings keep Duoverse off the microphone.
     Denied,
     /// No microphone is plugged in or turned on.
     Missing,
@@ -131,7 +131,7 @@ impl std::fmt::Display for MicError {
     }
 }
 
-/// Whether NectarLink may record the microphone, asking the person the first time and
+/// Whether Duoverse may record the microphone, asking the person the first time and
 /// waiting for the answer (up to two minutes). Call it before a call's sound moves here
 /// or when a microphone is chosen, off the UI and runtime threads, so the other party
 /// isn't left in silence while macOS asks.

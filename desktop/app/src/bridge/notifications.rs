@@ -1506,7 +1506,7 @@ mod tests {
         let add_app = |s: &mut AppState, n: usize| {
             let app = format!("com.example.app{n}");
             if n.is_multiple_of(2) {
-                let icon = format!("C:\\Users\\someone\\AppData\\Local\\NectarLink\\icons\\{app}.png");
+                let icon = format!("C:\\Users\\someone\\AppData\\Local\\Duoverse\\icons\\{app}.png");
                 s.app_icons.insert(app.clone(), std::path::PathBuf::from(icon));
             }
             s.app_names.insert(app, format!("Example app {n}"));

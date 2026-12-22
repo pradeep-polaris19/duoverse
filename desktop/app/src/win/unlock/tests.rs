@@ -145,7 +145,7 @@ fn is_volatile(key: &str) -> bool {
 
 #[test]
 fn the_logon_marker_is_written_to_a_volatile_key() {
-    let base = format!(r"Software\NectarlinkTest_Unlock_{}", std::process::id());
+    let base = format!(r"Software\DuoverseTest_Unlock_{}", std::process::id());
     let volatile = format!(r"{base}\Volatile");
     let read = || crate::platform::reg_string(HKEY_CURRENT_USER, &volatile, "UnlockedLogon");
 

@@ -142,7 +142,7 @@ pub fn install_update_in_background() {
         })
         .unwrap_or_else(|_| Err(tr!("App", "The update couldn't be installed. Try again.")));
         match result {
-            Ok(()) => show_install(-1.0, tr!("App", "Installing. NectarLink reopens by itself.")),
+            Ok(()) => show_install(-1.0, tr!("App", "Installing. Duoverse reopens by itself.")),
             Err(message) => {
                 install_failed();
                 emit_toast(message);

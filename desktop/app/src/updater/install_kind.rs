@@ -20,7 +20,7 @@ pub(super) fn is_old_installer(name: &str) -> bool {
 /// a file name under %TEMP%: a plain name only, never a path.
 pub(super) fn is_installer_name(name: &str, suffix: &str) -> bool {
     name.ends_with(suffix)
-        && (name.starts_with("Nectarlink-")
+        && (name.starts_with("Duoverse-")
             || name.starts_with("nectarlink_")
             || name.starts_with("nectarlink-"))
         && feed::is_plain_name(name)

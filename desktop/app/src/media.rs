@@ -215,7 +215,7 @@ pub fn on_flyout(device: DeviceId, player: String, action: MediaAction, position
 /// Sentinel DeviceId representing this PC's own local media players in QML `MediaList`.
 pub const LOCAL_DEVICE: DeviceId = DeviceId([0; 32]);
 
-/// Play one at a time (#867): Play pressed in NectarLink pauses the others first.
+/// Play one at a time (#867): Play pressed in Duoverse pauses the others first.
 static EXCLUSIVE_PLAYBACK: AtomicBool = AtomicBool::new(false);
 
 pub fn set_exclusive_playback(on: bool) {
@@ -261,7 +261,7 @@ fn playing_locals(locals: &[PlayerView], fresh: Option<&[String]>) -> Vec<String
         .collect()
 }
 
-/// The player last played, paused or skipped in NectarLink, or picked in Now
+/// The player last played, paused or skipped in Duoverse, or picked in Now
 /// playing, or that last started playing on its own (#1083). With nothing
 /// playing, the tray acts on it, so Play resumes what the user paused and not
 /// another paused player.
@@ -1122,7 +1122,7 @@ mod tests {
 
     #[tokio::test(flavor = "multi_thread")]
     async fn play_one_at_a_time_pauses_a_player_that_plays_without_having_said_so() {
-        // AIMP plays, but NectarLink last saw it paused; VLC is the one pressed.
+        // AIMP plays, but Duoverse last saw it paused; VLC is the one pressed.
         let slow = Slow::with_here(0, Some(0), &["aimp", "vlc"]);
         play_after_pauses(slow.clone(), (LOCAL_DEVICE, "vlc".into()), Vec::new(), LONG).await;
         assert_eq!(slow.log(), ["Pause aimp", "Play vlc"], "the one pressed isn't paused");

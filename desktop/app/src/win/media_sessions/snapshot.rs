@@ -30,7 +30,7 @@ pub(super) fn watch(
     Ok(())
 }
 
-/// Every session but NectarLink's own, playing ones first (with Windows'
+/// Every session but Duoverse's own, playing ones first (with Windows'
 /// current session first within each group).
 pub(super) fn snapshot(
     live: &[(GlobalSystemMediaTransportControlsSession, String)],
@@ -72,7 +72,7 @@ pub(super) fn sort_snapshot(players: &mut [(bool, MediaPlayer)]) {
     players.sort_by_key(|(is_current, p)| (!p.playing, !*is_current));
 }
 
-/// Whether a session's app ID is NectarLink's own: the process's ID, or the
+/// Whether a session's app ID is Duoverse's own: the process's ID, or the
 /// sparse package's (`Nectarlink.Desktop_<publisher>!Nectarlink`) when the
 /// app runs with package identity.
 pub(super) fn is_own_id(id: &str) -> bool {

@@ -81,9 +81,9 @@ pub struct Facts {
     pub radio_on: Option<bool>,
     /// Phones paired with this PC in its Bluetooth settings.
     pub paired_phones: usize,
-    /// A NectarLink phone is connected over Bluetooth now.
+    /// A Duoverse phone is connected over Bluetooth now.
     pub connected: bool,
-    /// A NectarLink phone the link would help is offline now.
+    /// A Duoverse phone the link would help is offline now.
     pub phone_offline: bool,
 }
 
@@ -226,7 +226,7 @@ pub fn sleep(wait: Duration) -> bool {
     std::mem::take(&mut *poked)
 }
 
-/// Whether a NectarLink phone is connected over Bluetooth now.
+/// Whether a Duoverse phone is connected over Bluetooth now.
 pub fn connected() -> bool {
     core_host::host().hub.read(|s| {
         s.devices.iter().any(|d| {

@@ -34,11 +34,11 @@ pub(super) fn is_self_or_descendant(mut pid: u32, ancestor: u32, parents: &HashM
 /// Chooses process trees on non-default endpoints (`other_pids`) to subtract
 /// from Windows' system-wide process loopback so virtual audio routers
 /// (FxSound, Sonar, Voicemeeter, etc.) neither double desktop audio nor feed
-/// NectarLink's phone audio back to the phone (#281).
+/// Duoverse's phone audio back to the phone (#281).
 ///
-/// Skips NectarLink itself, its descendants (already excluded), and its
+/// Skips Duoverse itself, its descendants (already excluded), and its
 /// ancestors (subtracting a parent like `explorer.exe` or a shell/terminal
-/// process tree would subtract NectarLink itself via process-tree loopback),
+/// process tree would subtract Duoverse itself via process-tree loopback),
 /// and deduplicates nested candidates so a subtree is never subtracted twice.
 /// Does not filter out PIDs that also appear in the default endpoint's
 /// session list: Windows Core Audio reports WASAPI loopback capture sessions

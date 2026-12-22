@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-//! How to start NectarLink at login in the session the user is in.
+//! How to start Duoverse at login in the session the user is in.
 //!
 //! An XDG autostart entry is only run by a full desktop environment, or by a
 //! session that brings up `xdg-desktop-autostart.target`. A plain Hyprland or
@@ -266,7 +266,7 @@ pub(crate) fn unit_text(args: &[String]) -> Option<String> {
     let exec = args.iter().map(|a| systemd_arg(a)).collect::<Option<Vec<_>>>()?.join(" ");
     Some(format!(
         "[Unit]\n\
-         Description=NectarLink at login\n\
+         Description=Duoverse at login\n\
          After=graphical-session.target\n\
          PartOf=graphical-session.target\n\
          StartLimitIntervalSec=60\n\
@@ -414,8 +414,8 @@ pub(crate) fn can_hold_block(text: &str, profile: &Profile) -> bool {
 }
 
 const BEGIN: &str =
-    "NectarLink at login (managed by NectarLink: Settings > General; turning it off removes it)";
-const END: &str = "NectarLink at login";
+    "Duoverse at login (managed by Duoverse: Settings > General; turning it off removes it)";
+const END: &str = "Duoverse at login";
 
 /// Text every marker holds, for a quick look before reading a file closely.
 pub(crate) const MARK: &str = END;
@@ -716,7 +716,7 @@ mod tests {
 
         // Putting it again replaces the block instead of adding a second.
         let again = put_block(&on, profile, "exec /opt/nectarlink").unwrap();
-        assert_eq!(again.matches("NectarLink at login").count(), 2);
+        assert_eq!(again.matches("Duoverse at login").count(), 2);
         assert_eq!(read_block(&again, profile).as_deref(), Some("exec /opt/nectarlink"));
 
         // Removing gives back what was there before.
@@ -743,7 +743,7 @@ mod tests {
     fn a_block_goes_into_an_empty_config_and_keeps_text_after_it() {
         let profile = profile("niri");
         let empty = put_block("", profile, "spawn-at-startup \"x\"").unwrap();
-        assert!(empty.starts_with("// >>> NectarLink at login"));
+        assert!(empty.starts_with("// >>> Duoverse at login"));
         let tail = format!("{empty}\nbinds {{}}\n");
         assert_eq!(remove_block(&tail, profile).as_deref(), Some("\nbinds {}\n"));
     }

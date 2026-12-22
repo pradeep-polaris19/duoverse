@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! This PC's speakers go quiet while its sound plays on a phone (#1082), so
 //! it isn't heard twice, and come back as they were afterwards: when the
-//! sound stops, when the phone goes away, and when NectarLink quits. While
+//! sound stops, when the phone goes away, and when Duoverse quits. While
 //! they're muted, a note in the data folder says so; a crash leaves it there,
 //! and the next start unmutes them.
 //!
@@ -53,7 +53,7 @@ pub fn release() {
     keeper().release(&Live, &NoteFile);
 }
 
-/// NectarLink is quitting: the speakers come back, and nothing mutes them again.
+/// Duoverse is quitting: the speakers come back, and nothing mutes them again.
 pub fn close() {
     keeper().close(&Live, &NoteFile);
 }
@@ -138,7 +138,7 @@ impl Keeper {
         if self.muted_by_us || !note.written() {
             return;
         }
-        tracing::info!("unmuting this PC's speakers, muted for a phone before NectarLink stopped");
+        tracing::info!("unmuting this PC's speakers, muted for a phone before Duoverse stopped");
         unmute(speakers, note);
     }
 }

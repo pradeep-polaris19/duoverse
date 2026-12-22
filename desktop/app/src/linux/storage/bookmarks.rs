@@ -30,14 +30,14 @@ pub fn format_file_uri(path: &Path) -> String {
     encoded
 }
 
-/// Formats a single GTK3 bookmark entry (`file://<encoded_path> <DeviceName> (NectarLink)`).
+/// Formats a single GTK3 bookmark entry (`file://<encoded_path> <DeviceName> (Duoverse)`).
 pub fn format_gtk_bookmark_line(mount_path: &Path, device_name: &str) -> String {
     let uri = format_file_uri(mount_path);
     let label = sanitize_folder_name(device_name);
-    format!("{uri} {label} (NectarLink)")
+    format!("{uri} {label} (Duoverse)")
 }
 
-/// Upserts a NectarLink device bookmark line in the contents of `~/.config/gtk-3.0/bookmarks`.
+/// Upserts a Duoverse device bookmark line in the contents of `~/.config/gtk-3.0/bookmarks`.
 pub fn upsert_gtk_bookmarks_content(existing: &str, mount_path: &Path, device_name: &str) -> String {
     let uri = format_file_uri(mount_path);
     let prefix = format!("{uri} ");
@@ -64,7 +64,7 @@ pub fn upsert_gtk_bookmarks_content(existing: &str, mount_path: &Path, device_na
     if lines.is_empty() { String::new() } else { format!("{}\n", lines.join("\n")) }
 }
 
-/// Removes a NectarLink device bookmark line matching `mount_path` from `~/.config/gtk-3.0/bookmarks` content.
+/// Removes a Duoverse device bookmark line matching `mount_path` from `~/.config/gtk-3.0/bookmarks` content.
 pub fn remove_gtk_bookmarks_content(existing: &str, mount_path: &Path) -> String {
     let uri = format_file_uri(mount_path);
     let prefix = format!("{uri} ");
@@ -91,11 +91,11 @@ fn escape_xml(s: &str) -> String {
     out
 }
 
-/// Upserts a NectarLink device bookmark in KDE Dolphin / freedesktop `~/.local/share/user-places.xbel`.
+/// Upserts a Duoverse device bookmark in KDE Dolphin / freedesktop `~/.local/share/user-places.xbel`.
 pub fn upsert_xbel_bookmarks_content(existing: &str, mount_path: &Path, device_name: &str) -> String {
     let cleaned = remove_xbel_bookmarks_content(existing, mount_path);
     let uri = escape_xml(&format_file_uri(mount_path));
-    let label = escape_xml(&format!("{} (NectarLink)", sanitize_folder_name(device_name)));
+    let label = escape_xml(&format!("{} (Duoverse)", sanitize_folder_name(device_name)));
     let entry = format!(
         " <bookmark href=\"{uri}\" id=\"nectarlink\"><title>{label}</title><info><metadata owner=\"http://freedesktop.org\"><bookmark:icon name=\"smartphone\"/></metadata></info></bookmark>"
     );
@@ -117,7 +117,7 @@ pub fn upsert_xbel_bookmarks_content(existing: &str, mount_path: &Path, device_n
     }
 }
 
-/// Removes a NectarLink device bookmark matching `mount_path` from `~/.local/share/user-places.xbel` content.
+/// Removes a Duoverse device bookmark matching `mount_path` from `~/.local/share/user-places.xbel` content.
 pub fn remove_xbel_bookmarks_content(existing: &str, mount_path: &Path) -> String {
     if existing.trim().is_empty() {
         return String::new();

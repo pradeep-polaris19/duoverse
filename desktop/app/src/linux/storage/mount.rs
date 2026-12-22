@@ -33,7 +33,7 @@ pub(super) fn clear_stale_mount(mount_path: &Path) {
     }
 }
 
-/// Whether `/proc/self/mounts` text lists a NectarLink FUSE mount at `path`
+/// Whether `/proc/self/mounts` text lists a Duoverse FUSE mount at `path`
 /// (mount points there escape spaces, tabs, newlines and backslashes as octal).
 pub(crate) fn is_listed_mount(mounts: &str, path: &Path) -> bool {
     fn unescape(field: &str) -> String {

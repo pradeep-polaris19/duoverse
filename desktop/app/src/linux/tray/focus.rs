@@ -193,7 +193,7 @@ fn x11_focus_window(hwnd: isize) -> bool {
 }
 
 /// Queries the currently active external window via X11 `_NET_ACTIVE_WINDOW`
-/// (in-process), `kdotool` (KDE Wayland), or `xdotool`, ignoring NectarLink's own windows.
+/// (in-process), `kdotool` (KDE Wayland), or `xdotool`, ignoring Duoverse's own windows.
 pub fn query_active_window() -> Option<(isize, String)> {
     if has_x11_display()
         && let Some((hwnd, title)) = x11_query_active_window()
@@ -220,7 +220,7 @@ pub fn query_active_window() -> Option<(isize, String)> {
 }
 
 /// Records the current foreground window if it belongs to an external
-/// user-facing application (not NectarLink itself).
+/// user-facing application (not Duoverse itself).
 pub fn record_foreground_window() {
     if let Some((hwnd, title)) = query_active_window() {
         let mut guard = LAST_EXTERNAL_WINDOW.lock().unwrap_or_else(|e| e.into_inner());

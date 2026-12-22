@@ -240,7 +240,7 @@ fn begin(device: DeviceId, source: Source) {
                     tr!("Calls", "The phone couldn't move that app's sound here.")
                 }
                 nectarlink_core::Error::Unsupported => {
-                    tr!("Calls", "This phone doesn't let NectarLink reach its calls' sound.")
+                    tr!("Calls", "This phone doesn't let Duoverse reach its calls' sound.")
                 }
                 nectarlink_core::Error::NotFound => tr!("Calls", "That call is over."),
                 e => describe(&e),
@@ -320,12 +320,12 @@ pub(crate) fn mic_message(e: &MicError) -> String {
         #[cfg(windows)]
         MicError::Denied => tr!(
             "Calls",
-            "Windows keeps NectarLink off the microphone. Turn on Settings › Privacy & security › Microphone › Let desktop apps access your microphone, then try again."
+            "Windows keeps Duoverse off the microphone. Turn on Settings › Privacy & security › Microphone › Let desktop apps access your microphone, then try again."
         ),
         #[cfg(target_os = "macos")]
         MicError::Denied => tr!(
             "Calls",
-            "macOS keeps NectarLink off the microphone. Turn on System Settings › Privacy & Security › Microphone › NectarLink, then try again."
+            "macOS keeps Duoverse off the microphone. Turn on System Settings › Privacy & Security › Microphone › Duoverse, then try again."
         ),
         #[cfg(any(windows, target_os = "macos"))]
         MicError::Missing => tr!("Calls", "No microphone on this PC to talk with."),
@@ -506,7 +506,7 @@ pub fn end(device: DeviceId) -> bool {
 }
 
 /// The phone stopped carrying the call's sound by itself while the call went
-/// on (#1183): its system stopped letting NectarLink reach the sound. The
+/// on (#1183): its system stopped letting Duoverse reach the sound. The
 /// sound is back on the phone, and the person hears why instead of seeing it
 /// flip back with no word.
 pub fn lost(device: DeviceId) {

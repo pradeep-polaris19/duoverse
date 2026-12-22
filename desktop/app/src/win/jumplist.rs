@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! Windows Taskbar Jump List: quick user tasks when right-clicking the
-//! NectarLink icon on the taskbar or Start menu (`ICustomDestinationList`).
+//! Duoverse icon on the taskbar or Start menu (`ICustomDestinationList`).
 
 #![allow(unsafe_code)]
 
@@ -23,7 +23,7 @@ use windows::{
 use super::with_com;
 use crate::i18n::tr;
 
-/// The command-line flag Jump List tasks pass back to NectarLink.
+/// The command-line flag Jump List tasks pass back to Duoverse.
 pub const ARG: &str = "--task";
 
 /// The 5 user tasks shown in the Windows Taskbar Jump List: `(action,

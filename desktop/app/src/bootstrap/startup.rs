@@ -313,7 +313,7 @@ pub(crate) fn watch_network() {
     });
 }
 
-/// Phone notifications as Windows toasts, sent by "NectarLink" with the
+/// Phone notifications as Windows toasts, sent by "Duoverse" with the
 /// app's icon (written as a PNG, which Windows needs as a file).
 pub(crate) fn start_toasts() {
     let icon = core_host::host().data_dir.join("cache").join("nectarlink.png");

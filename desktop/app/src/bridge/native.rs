@@ -108,16 +108,16 @@ pub mod ffi {
         fn start_external_drag(file_path: &str, text_fallback: &str) -> bool;
         /// The same for several local files and folders at once, to copy.
         fn start_external_drag_files(paths: &[String]) -> bool;
-        /// Whether this OS build supports excluding NectarLink windows from screen capture.
+        /// Whether this OS build supports excluding Duoverse windows from screen capture.
         fn hide_from_screen_capture_supported() -> bool;
-        /// Excludes (or restores) all top-level NectarLink windows from screen sharing and screenshots.
+        /// Excludes (or restores) all top-level Duoverse windows from screen sharing and screenshots.
         fn set_hide_from_screen_capture(hide: bool);
 
-        /// Installs the NectarLink and Qt translations for `language` (a
+        /// Installs the Duoverse and Qt translations for `language` (a
         /// locale name, or "" for the system's), looking in `dir` for the
         /// .qm files and replacing those installed before. Run after the
         /// `QGuiApplication` exists; before any QML engine loads, or later to
-        /// retranslate the open windows. Returns true when NectarLink's own
+        /// retranslate the open windows. Returns true when Duoverse's own
         /// translation was installed.
         fn install_translator(dir: &str, language: &str) -> bool;
         /// The languages the user prefers, in order (`de-DE`, `en-US`).

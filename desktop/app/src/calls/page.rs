@@ -474,7 +474,7 @@ pub fn dial_problem(error: &Error) -> String {
         Error::Denied => tr!("Calls", "Calls are turned off for this phone."),
         Error::Unsupported => tr!(
             "Calls",
-            "The phone doesn't place calls for this PC. Allow it in the NectarLink app on the phone."
+            "The phone doesn't place calls for this PC. Allow it in the Duoverse app on the phone."
         ),
         Error::Offline | Error::NotPaired | Error::Timeout => tr!("Calls", "The phone isn't connected."),
         _ => tr!("Calls", "The phone couldn't place that call."),

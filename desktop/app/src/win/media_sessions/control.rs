@@ -86,7 +86,7 @@ fn run_on(
     if call.and_then(|op| op.join()).map_err(failed)? { Ok("done") } else { Err(MediaError::Unsupported) }
 }
 
-/// Runs a command from a phone or NectarLink on one of this PC's sessions,
+/// Runs a command from a phone or Duoverse on one of this PC's sessions,
 /// then reads the sessions again shortly after, in case the player doesn't
 /// say what changed (#1157).
 pub fn command(player: &str, action: MediaAction, position: Option<u64>) -> Result<(), MediaError> {
@@ -169,7 +169,7 @@ pub fn playing_now() -> Option<Vec<String>> {
 }
 
 /// Tracks which PC media sessions were actively playing when a phone call
-/// started and were paused by NectarLink, so only those sessions are resumed
+/// started and were paused by Duoverse, so only those sessions are resumed
 /// when the call ends.
 ///
 /// A session the user starts again during the call is left alone at its end:

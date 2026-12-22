@@ -221,7 +221,7 @@ fn adapter_within(
     }
 }
 
-/// Whether this PC has a radio NectarLink can report.
+/// Whether this PC has a radio Duoverse can report.
 pub fn available() -> bool {
     let (wifi, bluetooth) = read();
     wifi.is_some() || bluetooth.is_some()

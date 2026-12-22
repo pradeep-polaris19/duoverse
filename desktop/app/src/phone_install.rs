@@ -9,7 +9,7 @@
 //!
 //! 1. **USB tools.** Android's `adb`: the PC's own when it has one (Android
 //!    Studio, a package manager, `PATH`), else Google's platform-tools,
-//!    downloaded on request from Google into NectarLink's data folder and
+//!    downloaded on request from Google into Duoverse's data folder and
 //!    checked against the SHA-1 Google publishes for them. The core's USB
 //!    connections use that copy too from then on.
 //! 2. **The phone.** Plugged in, with USB debugging on and this PC allowed.
@@ -73,7 +73,7 @@ pub enum Tools {
     /// Not looked for yet.
     #[default]
     Unknown,
-    /// This PC has adb (`own`: the copy NectarLink downloaded).
+    /// This PC has adb (`own`: the copy Duoverse downloaded).
     Ready {
         own: bool,
     },

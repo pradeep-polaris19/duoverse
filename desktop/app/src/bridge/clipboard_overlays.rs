@@ -1435,7 +1435,7 @@ pub(super) fn forget_shelf_device(device: &str) {
 /// The Shelf window's title as its QML shows it: windows are found by title,
 /// so in another language the English one isn't there.
 fn shelf_title() -> String {
-    crate::i18n::translate("ShelfWindow", "NectarLink Shelf")
+    crate::i18n::translate("ShelfWindow", "Duoverse Shelf")
 }
 
 /// Space between the tray media flyout and the taskbar, in logical pixels.
@@ -1478,7 +1478,7 @@ fn native_flyout_position(
 }
 
 fn media_flyout_title() -> String {
-    crate::i18n::translate("MediaFlyoutWindow", "NectarLink Now playing")
+    crate::i18n::translate("MediaFlyoutWindow", "Duoverse Now playing")
 }
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -1586,7 +1586,7 @@ fn compute_flyout_position(
 }
 
 fn edge_drop_title() -> String {
-    crate::i18n::translate("EdgeDropWindow", "NectarLink Drop")
+    crate::i18n::translate("EdgeDropWindow", "Duoverse Drop")
 }
 
 #[cfg(windows)]

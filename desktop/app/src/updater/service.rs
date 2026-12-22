@@ -154,7 +154,7 @@ pub fn run_service() -> ExitCode {
 /// After the administrator prompt, when there's no update task (Windows):
 /// does what the task does, on the channel the user follows, and opens the
 /// new version once it's installed. The app only asks; this copy of
-/// NectarLink, installed where only administrators can write, finds the
+/// Duoverse, installed where only administrators can write, finds the
 /// release, and checks and runs a copy that only administrators can change.
 pub fn run_elevated(channel: Option<&str>) -> ExitCode {
     if let Some(channel) = channel.and_then(Channel::parse) {
@@ -283,7 +283,7 @@ fn install_latest(log: &dyn Fn(&str), open_after: bool) -> ExitCode {
                 .args([
                     "-e",
                     "-c",
-                    "tar -C \"$2\" -xzf \"$1\" && set -- \"$2\"/Nectarlink-*/install.sh && [ -x \"$1\" ] && \"$1\"",
+                    "tar -C \"$2\" -xzf \"$1\" && set -- \"$2\"/Duoverse-*/install.sh && [ -x \"$1\" ] && \"$1\"",
                     "sh",
                 ])
                 .arg(path)

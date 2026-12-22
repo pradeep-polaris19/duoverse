@@ -7,7 +7,7 @@ use crate::settings::transfer::{
 };
 
 fn file(settings: serde_json::Value) -> String {
-    serde_json::json!({ "format": FORMAT, "app": "NectarLink", "version": "0.1.8", "settings": settings })
+    serde_json::json!({ "format": FORMAT, "app": "Duoverse", "version": "0.1.8", "settings": settings })
         .to_string()
 }
 
@@ -77,7 +77,7 @@ fn excluded_keys_are_never_exported() {
     let text = export(&with_everything(), "0.1.8");
     let value: serde_json::Value = serde_json::from_str(&text).unwrap();
     assert_eq!(value["format"], FORMAT);
-    assert_eq!(value["app"], "NectarLink");
+    assert_eq!(value["app"], "Duoverse");
     assert_eq!(value["version"], "0.1.8");
     let settings = value["settings"].as_object().unwrap();
     assert_eq!(settings["seed"], "phone", "a phone's colours, not this PC's phone's");

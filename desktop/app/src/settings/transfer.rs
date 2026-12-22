@@ -2,7 +2,7 @@
 //! Settings to a file and back (#1607): the user's preferences as a small
 //! JSON file, to set up another PC or this one after a reinstall.
 //!
-//! The file is `{ "format": 1, "app": "NectarLink", "version": "…",
+//! The file is `{ "format": 1, "app": "Duoverse", "version": "…",
 //! "settings": { key: value } }`, with the keys as the settings file names
 //! them. Only [`EXPORTED_KEYS`] go in it, every one of them, so importing a
 //! file sets each of them as it was. [`EXCLUDED_KEYS`] never do, and are
@@ -218,7 +218,7 @@ pub const EXCLUDED_KEYS: &[(&str, &str)] = &[
     ("windowWidth", "this PC's screens"),
     ("windowX", "this PC's screens"),
     ("windowY", "this PC's screens"),
-    // Secrets, and what lets other programs control NectarLink or this PC.
+    // Secrets, and what lets other programs control Duoverse or this PC.
     ("agentAccessEnabled", "access for other programs"),
     ("agentReadOnly", "access for other programs"),
     ("automationRules", "runs commands and Deck tiles on this PC"),
@@ -381,7 +381,7 @@ pub fn is_excluded(key: &str) -> bool {
     EXCLUDED_KEYS.iter().any(|(k, _)| *k == key)
 }
 
-/// The settings file for `settings`, made by NectarLink `version`. Every
+/// The settings file for `settings`, made by Duoverse `version`. Every
 /// exported key is in it: one left out of the settings file when empty or
 /// unset is `null`, which importing reads as empty or unset again.
 pub fn export(settings: &Settings, version: &str) -> String {
@@ -392,7 +392,7 @@ pub fn export(settings: &Settings, version: &str) -> String {
     }
     let file = serde_json::json!({
         "format": FORMAT,
-        "app": "NectarLink",
+        "app": "Duoverse",
         "version": version,
         "settings": Value::Object(out),
     });
@@ -406,7 +406,7 @@ pub enum ImportError {
     NotJson,
     /// JSON, but not a settings file: no `format`, or no `settings` object.
     NotSettings,
-    /// From a newer NectarLink, whose format this build doesn't know.
+    /// From a newer Duoverse, whose format this build doesn't know.
     Newer,
 }
 

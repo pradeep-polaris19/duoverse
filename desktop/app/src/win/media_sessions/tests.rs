@@ -17,10 +17,10 @@ fn players_are_looked_for_every_few_seconds_while_a_phone_is_connected() {
 
 #[test]
 fn nectarlinks_own_sessions_are_left_out() {
-    assert!(is_own_id("Nectarlink.Desktop"));
-    assert!(is_own_id("Nectarlink.Desktop_x9vsc3j3gdrmg!Nectarlink"));
+    assert!(is_own_id("Duoverse.Desktop"));
+    assert!(is_own_id("Duoverse.Desktop_x9vsc3j3gdrmg!Duoverse"));
     assert!(!is_own_id("Spotify.exe"));
-    assert!(!is_own_id("Nectarlink.DesktopOther"));
+    assert!(!is_own_id("Duoverse.DesktopOther"));
     assert!(!is_own_id("Nectar"));
 }
 

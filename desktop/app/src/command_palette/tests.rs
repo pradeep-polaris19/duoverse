@@ -186,7 +186,7 @@ fn chinese_names_are_found_by_pinyin() {
 fn quit_is_found_by_name_and_never_leads_the_empty_list() {
     let mut candidates = sample_candidates();
     candidates.push(quit_candidate());
-    for query in ["quit", "exit", "Quit NectarLink", "shut down"] {
+    for query in ["quit", "exit", "Quit Duoverse", "shut down"] {
         assert_eq!(filter_and_rank(&candidates, query)[0].id, "action:quit", "{query}");
     }
     let first = filter_and_rank(&candidates, "");
@@ -480,7 +480,7 @@ mod built {
             "action:features_guide | Features guide | Actions | Guide | 67".to_owned(),
             "action:setup_walkthrough | Setup walkthrough | Actions | Setup | 63".to_owned(),
             "action:customize_home | Customize Home | Actions |  | 62".to_owned(),
-            "action:quit | Quit NectarLink | Actions |  | 1".to_owned(),
+            "action:quit | Quit Duoverse | Actions |  | 1".to_owned(),
             format!("toggle:{a}:dnd | Toggle Do Not Disturb | Quick Toggles | On | 62"),
             format!("toggle:{a}:flashlight | Toggle Flashlight | Quick Toggles |  | 61"),
             format!("toggle:{a}:ringer:normal | Ringer: Sound | Quick Toggles | Pixel 9 | 56"),
@@ -707,7 +707,7 @@ mod built {
         assert_eq!(top("mirror slack"), "Mirror Slack");
         assert_eq!(top("do not disturb"), "Toggle Do Not Disturb");
         assert_eq!(top("find galaxy"), "Find Galaxy Tab");
-        assert_eq!(top("quit"), "Quit NectarLink");
+        assert_eq!(top("quit"), "Quit Duoverse");
         // The copied number leads the empty list, which keeps the top 24 by
         // boost: Quit, at the bottom, is not among them.
         let all = filter_and_rank(&built, "");

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! macOS CoreMediaIO Camera Extension (`CMIOExtension`) discovery, registration,
-//! and CoreMediaIO frame sink for `"NectarLink Webcam"`.
+//! and CoreMediaIO frame sink for `"Duoverse Webcam"`.
 
 use std::{
     ffi::{CString, c_char, c_int, c_void},
@@ -37,7 +37,7 @@ pub fn parse_systemextensionsctl_list(output: &str) -> bool {
     })
 }
 
-/// Returns `true` if the NectarLink CoreMediaIO Camera Extension is currently
+/// Returns `true` if the Duoverse CoreMediaIO Camera Extension is currently
 /// activated and enabled in macOS (`systemextensionsctl list`).
 pub fn is_registered() -> bool {
     for bin in ["/usr/bin/systemextensionsctl", "systemextensionsctl"] {
@@ -61,9 +61,9 @@ pub fn extension_bundle_path() -> Option<PathBuf> {
 fn find_extension_bundle_near(exe_dir: &Path) -> Option<PathBuf> {
     let candidates = [
         exe_dir.join("../Library/SystemExtensions").join(EXTENSION_BUNDLE_NAME),
-        exe_dir.join("../Library/SystemExtensions/NectarLinkCamera.systemextension"),
+        exe_dir.join("../Library/SystemExtensions/DuoverseCamera.systemextension"),
         exe_dir.join(EXTENSION_BUNDLE_NAME),
-        exe_dir.join("NectarLinkCamera.systemextension"),
+        exe_dir.join("DuoverseCamera.systemextension"),
     ];
     candidates.into_iter().find(|p| p.is_dir())
 }
@@ -121,7 +121,7 @@ fn set_status(text: impl Into<String>) {
 fn approval_message() -> String {
     tr!(
         "Webcam",
-        "Waiting for your approval: turn on NectarLink Webcam in System Settings › General › Login Items & Extensions › Camera Extensions."
+        "Waiting for your approval: turn on Duoverse Webcam in System Settings › General › Login Items & Extensions › Camera Extensions."
     )
 }
 
@@ -146,7 +146,7 @@ unsafe extern "C" {
     fn nl_sysext_can_install() -> c_int;
 }
 
-/// Whether this copy of NectarLink may install the camera extension. macOS
+/// Whether this copy of Duoverse may install the camera extension. macOS
 /// only lets an app signed with an Apple Developer ID, and a provisioning
 /// profile that allows system extensions, install one; an ad-hoc signed build
 /// can't. The signature doesn't change while the app runs, so it's read once.
@@ -168,15 +168,15 @@ fn describe_sysext_error(code: i32, text: &str) -> String {
     match code {
         2 => tr!(
             "Webcam",
-            "macOS didn't let this copy of NectarLink install the camera extension: its signature or provisioning profile doesn't allow system extensions."
+            "macOS didn't let this copy of Duoverse install the camera extension: its signature or provisioning profile doesn't allow system extensions."
         ),
-        3 => tr!("Webcam", "Move NectarLink.app to the Applications folder, then try again."),
-        4 => tr!("Webcam", "The camera extension isn't inside this copy of NectarLink.app."),
+        3 => tr!("Webcam", "Move Duoverse.app to the Applications folder, then try again."),
+        4 => tr!("Webcam", "The camera extension isn't inside this copy of Duoverse.app."),
         8..=10 => tr!("Webcam", "macOS rejected the camera extension: %1", text),
         11 | 12 => tr!("Webcam", "The camera extension request was canceled."),
         13 => tr!(
             "Webcam",
-            "Allow NectarLink Webcam in System Settings › General › Login Items & Extensions › Camera Extensions, then try again."
+            "Allow Duoverse Webcam in System Settings › General › Login Items & Extensions › Camera Extensions, then try again."
         ),
         _ if text.is_empty() => tr!("Webcam", "The camera extension request failed (%1).", code),
         _ => tr!("Webcam", "The camera extension request failed: %1", text),
@@ -210,7 +210,7 @@ fn request_extension(deactivate: bool) -> Result<(), String> {
         }
         SYSEXT_TIMEOUT => Err(tr!(
             "Webcam",
-            "The camera extension wasn't approved in time. Click Set up again, then turn on NectarLink Webcam in System Settings › General › Login Items & Extensions › Camera Extensions."
+            "The camera extension wasn't approved in time. Click Set up again, then turn on Duoverse Webcam in System Settings › General › Login Items & Extensions › Camera Extensions."
         )),
         _ => {
             // SAFETY: the function wrote a NUL-terminated string into `text` on failure.
@@ -229,7 +229,7 @@ pub fn register_hklm() -> Result<(), String> {
     if extension_bundle_path().is_none() {
         return Err(tr!(
             "Webcam",
-            "This copy of NectarLink doesn't include the camera extension. Install NectarLink from its DMG into the Applications folder."
+            "This copy of Duoverse doesn't include the camera extension. Install Duoverse from its DMG into the Applications folder."
         ));
     }
     request_extension(false)
@@ -289,7 +289,7 @@ static LAST_SEND_CODE: AtomicI32 = AtomicI32::new(0);
 
 fn describe_send_error(code: c_int) -> &'static str {
     match code {
-        1 => "the NectarLink Webcam device isn't there (is the camera extension running?)",
+        1 => "the Duoverse Webcam device isn't there (is the camera extension running?)",
         2 => "the camera extension has no input stream (an older extension: set it up again in Settings)",
         3 => "CoreMediaIO refused the camera extension's frame queue",
         4 => "CoreMediaIO wouldn't start the camera extension's input stream (is camera access blocked?)",
@@ -310,7 +310,7 @@ pub enum Picture {
 }
 
 /// Active macOS virtual camera frame sink bridging `webcam.rs` decoded BGRX
-/// frames to `NectarLinkCamera.systemextension` through its CoreMediaIO sink stream.
+/// frames to `DuoverseCamera.systemextension` through its CoreMediaIO sink stream.
 #[derive(Debug, Default)]
 pub struct VirtualCameraHandle;
 
@@ -388,7 +388,7 @@ mod tests {
 5 extension(s)
 --- com.apple.system_extension.cmio (Go to 'System Settings > General > Login Items & Extensions > Camera Extensions')
 enabled\tactive\tteamID\tbundleID (version)\tname\t[state]
-*\t*\tABC1234567\tapp.nectarlink.desktop.camera-extension (0.1.0/1)\tNectarLink Webcam\t[activated enabled]
+*\t*\tABC1234567\tapp.nectarlink.desktop.camera-extension (0.1.0/1)\tDuoverse Webcam\t[activated enabled]
 ";
         assert!(parse_systemextensionsctl_list(sample));
     }
@@ -397,7 +397,7 @@ enabled\tactive\tteamID\tbundleID (version)\tname\t[state]
     fn parse_systemextensionsctl_list_ignores_waiting_for_user_and_other_bundles() {
         let waiting = "\
 --- com.apple.system_extension.cmio
-\t*\tABC1234567\tapp.nectarlink.desktop.camera-extension (0.1.0/1)\tNectarLink Webcam\t[activated waiting for user]
+\t*\tABC1234567\tapp.nectarlink.desktop.camera-extension (0.1.0/1)\tDuoverse Webcam\t[activated waiting for user]
 ";
         assert!(!parse_systemextensionsctl_list(waiting));
 
@@ -422,9 +422,9 @@ enabled\tactive\tteamID\tbundleID (version)\tname\t[state]
     fn find_extension_bundle_in_app_layout() {
         let root = std::env::temp_dir().join(format!("nl_vcam_bundle_test_{}", std::process::id()));
         let _ = std::fs::remove_dir_all(&root);
-        let macos_dir = root.join("NectarLink.app/Contents/MacOS");
+        let macos_dir = root.join("Duoverse.app/Contents/MacOS");
         let sysx_dir =
-            root.join("NectarLink.app/Contents/Library/SystemExtensions").join(EXTENSION_BUNDLE_NAME);
+            root.join("Duoverse.app/Contents/Library/SystemExtensions").join(EXTENSION_BUNDLE_NAME);
         std::fs::create_dir_all(&macos_dir).unwrap();
         std::fs::create_dir_all(&sysx_dir).unwrap();
 

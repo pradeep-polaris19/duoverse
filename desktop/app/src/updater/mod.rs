@@ -103,7 +103,7 @@ impl Update {
 }
 
 /// The scheduled task the installer registers (see the module docs).
-pub const TASK: &str = "Nectarlink Update";
+pub const TASK: &str = "Duoverse Update";
 /// What the task runs: `nectarlink-desktop.exe --update-service`.
 pub const SERVICE_ARG: &str = "--update-service";
 /// What the administrator prompt runs when there's no task (Windows):

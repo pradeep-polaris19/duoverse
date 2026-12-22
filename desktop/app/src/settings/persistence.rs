@@ -62,7 +62,7 @@ impl Settings {
         }
     }
 
-    /// Settings saves every field, so a Mac that ran NectarLink before the one-color menu bar icon
+    /// Settings saves every field, so a Mac that ran Duoverse before the one-color menu bar icon
     /// became the default has `trayOneColour: false` in its file without having chosen it. Once,
     /// on macOS, that is moved to the default; a choice made afterwards is kept.
     fn move_tray_icon_default(&mut self) {

@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! The media tray icon (#911): an optional second tray icon, beside
-//! NectarLink's own, for what's playing on a phone or this PC. Its tooltip
+//! Duoverse's own, for what's playing on a phone or this PC. Its tooltip
 //! says what plays and where, a left-click plays or pauses, a middle-click
 //! skips to the next track and a middle double-click goes back one (#1100),
 //! and its right-click menu has Previous, Play or Pause, Next and Open Now

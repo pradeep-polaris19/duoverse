@@ -125,8 +125,8 @@ fn tray_lifecycle_and_window_tracking_work() {
         show_island: "Show Nectar Island".into(),
         quit: "Quit".into(),
     };
-    let tray = Tray::create("NectarLink", labels, |_| {}).expect("create tray");
-    tray.set_tooltip("NectarLink · Pixel 9");
+    let tray = Tray::create("Duoverse", labels, |_| {}).expect("create tray");
+    tray.set_tooltip("Duoverse · Pixel 9");
     tray.set_find_phone_enabled(true);
     assert!(tray.icon_path.as_deref().is_some_and(std::path::Path::exists));
     drop(tray);
@@ -263,8 +263,8 @@ fn hide_tray_icon_toggles_state_while_keeping_tray_alive() {
     };
     set_hidden(true);
     assert!(is_hidden());
-    let tray = Tray::create("NectarLink", labels, |_| {}).expect("create hidden tray");
-    tray.set_tooltip("NectarLink · hidden");
+    let tray = Tray::create("Duoverse", labels, |_| {}).expect("create hidden tray");
+    tray.set_tooltip("Duoverse · hidden");
     tray.set_find_phone_enabled(true);
     set_hidden(false);
     assert!(!is_hidden());

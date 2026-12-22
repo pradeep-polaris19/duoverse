@@ -49,7 +49,7 @@ pub fn validate_ignore_patterns(raw: &str) -> Option<(usize, String)> {
     None
 }
 
-/// Names owned by NectarLink itself that are never synced regardless of user
+/// Names owned by Duoverse itself that are never synced regardless of user
 /// ignore patterns or `include_dotfiles`.
 pub(super) fn is_internal_sync_name(name: &str) -> bool {
     name.starts_with(".nectarlink")

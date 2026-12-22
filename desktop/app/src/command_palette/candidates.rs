@@ -421,7 +421,7 @@ fn push_primary_device_actions(
         } else {
             tr!("CommandPalette", "Use phone as webcam")
         },
-        subtitle: tr!("CommandPalette", "Stream %1's camera into the NectarLink virtual webcam", dev_name),
+        subtitle: tr!("CommandPalette", "Stream %1's camera into the Duoverse virtual webcam", dev_name),
         category: tr!("CommandPalette", "Actions"),
         icon: "video".into(),
         badge: dev_name.clone(),
@@ -1018,12 +1018,12 @@ pub(super) fn clipboard_number_candidates(
     ]
 }
 
-/// Quit NectarLink (#814). Last on an empty search, so it never sits above
+/// Quit Duoverse (#814). Last on an empty search, so it never sits above
 /// the everyday actions; "quit", "exit" and the like find it first.
 pub(super) fn quit_candidate() -> PaletteCandidate {
     PaletteCandidate {
         id: "action:quit".into(),
-        title: tr!("CommandPalette", "Quit NectarLink"),
+        title: tr!("CommandPalette", "Quit Duoverse"),
         subtitle: tr!("CommandPalette", "Stop running on this PC until you open it again"),
         category: tr!("CommandPalette", "Actions"),
         icon: "power".into(),

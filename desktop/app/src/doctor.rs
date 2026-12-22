@@ -172,8 +172,8 @@ fn match_oem(raw: &str) -> Option<(&'static str, String)> {
             "Samsung",
             tr!(
                 "Doctor",
-                "On Samsung: open Settings → Apps → NectarLink → Battery and choose Unrestricted, then in \
-             Device care → Battery → Background usage limits make sure NectarLink is never put to sleep."
+                "On Samsung: open Settings → Apps → Duoverse → Battery and choose Unrestricted, then in \
+             Device care → Battery → Background usage limits make sure Duoverse is never put to sleep."
             ),
         ))
     } else if lower.contains("xiaomi") || lower.contains("redmi") || lower.contains("poco") {
@@ -181,7 +181,7 @@ fn match_oem(raw: &str) -> Option<(&'static str, String)> {
             "Xiaomi",
             tr!(
                 "Doctor",
-                "On Xiaomi / HyperOS / MIUI: open Settings → Apps → Manage apps → NectarLink, turn on \
+                "On Xiaomi / HyperOS / MIUI: open Settings → Apps → Manage apps → Duoverse, turn on \
              Autostart, and set Battery saver to No restrictions."
             ),
         ))
@@ -190,7 +190,7 @@ fn match_oem(raw: &str) -> Option<(&'static str, String)> {
             "OnePlus",
             tr!(
                 "Doctor",
-                "On OnePlus / OxygenOS: open Settings → Apps → App management → NectarLink → Battery usage and \
+                "On OnePlus / OxygenOS: open Settings → Apps → App management → Duoverse → Battery usage and \
              turn on Allow background activity and Allow auto-launch."
             ),
         ))
@@ -199,7 +199,7 @@ fn match_oem(raw: &str) -> Option<(&'static str, String)> {
             "Oppo / Realme",
             tr!(
                 "Doctor",
-                "On Oppo / Realme: open Settings → Apps → App management → NectarLink → Battery usage and turn \
+                "On Oppo / Realme: open Settings → Apps → App management → Duoverse → Battery usage and turn \
              on Allow background activity and Allow auto-launch."
             ),
         ))
@@ -209,7 +209,7 @@ fn match_oem(raw: &str) -> Option<(&'static str, String)> {
             tr!(
                 "Doctor",
                 "On Vivo / OriginOS / Funtouch: open Settings → Battery → Background power consumption \
-             management → NectarLink and choose Unrestricted, and allow Autostart."
+             management → Duoverse and choose Unrestricted, and allow Autostart."
             ),
         ))
     } else if lower.contains("huawei") || lower.contains("honor") {
@@ -218,7 +218,7 @@ fn match_oem(raw: &str) -> Option<(&'static str, String)> {
             tr!(
                 "Doctor",
                 "On Huawei / Honor: open Settings → Battery → App launch, turn off Manage automatically for \
-             NectarLink, and keep Auto-launch, Secondary launch, and Run in background on."
+             Duoverse, and keep Auto-launch, Secondary launch, and Run in background on."
             ),
         ))
     } else if lower.contains("transsion")
@@ -230,8 +230,8 @@ fn match_oem(raw: &str) -> Option<(&'static str, String)> {
             "Infinix / Tecno / itel",
             tr!(
                 "Doctor",
-                "On Infinix / Tecno / itel: open Settings → Apps → NectarLink → Battery and choose \
-             Unrestricted, then open Settings → Battery → Power Consumption Ranking → NectarLink and choose \
+                "On Infinix / Tecno / itel: open Settings → Apps → Duoverse → Battery and choose \
+             Unrestricted, then open Settings → Battery → Power Consumption Ranking → Duoverse and choose \
              No Restrictions under Power Consumption Behavior Control."
             ),
         ))
@@ -240,7 +240,7 @@ fn match_oem(raw: &str) -> Option<(&'static str, String)> {
             "Pixel",
             tr!(
                 "Doctor",
-                "On Pixel: open Settings → Apps → See all apps → NectarLink → App battery usage, tap Allow \
+                "On Pixel: open Settings → Apps → See all apps → Duoverse → App battery usage, tap Allow \
              background usage, and choose Unrestricted."
             ),
         ))
@@ -311,15 +311,15 @@ pub fn diagnose(facts: &Facts, now_secs: i64) -> Vec<Check> {
         Some(f) if f.blocked => {
             #[cfg(target_os = "linux")]
             let (title, detail) = (
-                tr!("Doctor", "The firewall blocks NectarLink"),
+                tr!("Doctor", "The firewall blocks Duoverse"),
                 tr!(
                     "Doctor",
-                    "A firewall rule blocks incoming NectarLink connections. Allow it, and your phone can connect."
+                    "A firewall rule blocks incoming Duoverse connections. Allow it, and your phone can connect."
                 ),
             );
             #[cfg(not(target_os = "linux"))]
             let (title, detail) = (
-                tr!("Doctor", "Windows Firewall blocks NectarLink"),
+                tr!("Doctor", "Windows Firewall blocks Duoverse"),
                 tr!(
                     "Doctor",
                     "Someone chose not to allow it when Windows asked. Allow it, and your phone can connect."
@@ -329,9 +329,9 @@ pub fn diagnose(facts: &Facts, now_secs: i64) -> Vec<Check> {
         }
         Some(f) if !f.allowed => {
             #[cfg(target_os = "linux")]
-            let title = tr!("Doctor", "NectarLink isn't allowed through the firewall");
+            let title = tr!("Doctor", "Duoverse isn't allowed through the firewall");
             #[cfg(not(target_os = "linux"))]
-            let title = tr!("Doctor", "NectarLink isn't allowed through Windows Firewall");
+            let title = tr!("Doctor", "Duoverse isn't allowed through Windows Firewall");
             checks.push(check(
                 "firewall",
                 Outcome::Warn,
@@ -375,7 +375,7 @@ pub fn diagnose(facts: &Facts, now_secs: i64) -> Vec<Check> {
             tr!("Doctor", "adb isn't running"),
             tr!(
                 "Doctor",
-                "Phones on a USB cable connect through adb. NectarLink starts it every minute or so; \
+                "Phones on a USB cable connect through adb. Duoverse starts it every minute or so; \
                  start it now if a phone on a cable isn't showing up."
             ),
             Some("start-adb"),
@@ -394,7 +394,7 @@ pub fn diagnose(facts: &Facts, now_secs: i64) -> Vec<Check> {
             "adb",
             Outcome::Warn,
             tr!("Doctor", "Use USB debugging is off"),
-            tr!("Doctor", "Turn it on in Settings › Connection, then restart NectarLink."),
+            tr!("Doctor", "Turn it on in Settings › Connection, then restart Duoverse."),
             None,
         )),
         None => {}
@@ -462,13 +462,13 @@ pub fn diagnose(facts: &Facts, now_secs: i64) -> Vec<Check> {
                 tr!(
                     "Doctor",
                     "This PC reaches %1, but reconnecting to this PC is off on it. On the phone, open \
-                     NectarLink and tap Reconnect for this PC.",
+                     Duoverse and tap Reconnect for this PC.",
                     name
                 ),
                 None,
             ));
         }
-        // A network numbered outside the private ranges (#131): NectarLink
+        // A network numbered outside the private ranges (#131): Duoverse
         // before 0.1.5 refused it without Connect over mobile data, which
         // looks the same from here as a router keeping devices apart.
         let direct = matches!(d.link, LinkState::Online { path, .. } if path == ConnectionPath::Lan || path.is_cable());
@@ -489,7 +489,7 @@ pub fn diagnose(facts: &Facts, now_secs: i64) -> Vec<Check> {
                 tr!(
                     "Doctor",
                     "%1 announces itself at %2, which isn't in a private range such as 192.168.x.x. \
-                     NectarLink connects on such a network once both apps are up to date. Until then, \
+                     Duoverse connects on such a network once both apps are up to date. Until then, \
                      turn on Connect over mobile data on both, or connect with a USB cable.",
                     name,
                     d.mdns_addrs[0].ip()
@@ -566,7 +566,7 @@ pub fn diagnose(facts: &Facts, now_secs: i64) -> Vec<Check> {
                     tr!("Doctor", "%1 isn't connected", name),
                     tr!(
                         "Doctor",
-                        "%1 Open NectarLink on the phone and keep both on the same network. If the phone \
+                        "%1 Open Duoverse on the phone and keep both on the same network. If the phone \
                          asks to run in the background, allow it.",
                         seen
                     ),
@@ -652,7 +652,7 @@ pub fn link_test_row(name: &str, result: &nectarlink_core::Result<LinkTest>) -> 
             parts.push(tr!("Doctor", "Speed not tested over Bluetooth"))
         }
         (_, _, Some(ThroughputSkipped::Unsupported)) => {
-            parts.push(tr!("Doctor", "Testing the speed needs a newer NectarLink on %1", name))
+            parts.push(tr!("Doctor", "Testing the speed needs a newer Duoverse on %1", name))
         }
         (_, _, Some(ThroughputSkipped::Busy)) => {
             parts.push(tr!("Doctor", "Speed not tested: a test is already running"))
@@ -1095,7 +1095,7 @@ mod tests {
         let row = link_test_row("Pixel", &Ok(old));
         assert_eq!(
             row.detail,
-            "On this network · round trip 1.2 ms · Testing the speed needs a newer NectarLink on Pixel · \
+            "On this network · round trip 1.2 ms · Testing the speed needs a newer Duoverse on Pixel · \
              2 of 50 pings lost"
         );
         assert!(!row.ok, "pings were lost");

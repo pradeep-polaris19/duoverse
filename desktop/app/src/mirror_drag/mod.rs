@@ -7,7 +7,7 @@
 //! with every app and every phone, is offer the phone's files itself:
 //!
 //! - **Just shared**: files the mirrored phone sends to this PC (from any
-//!   app's share sheet, "NectarLink") while one of its windows is showing.
+//!   app's share sheet, "Duoverse") while one of its windows is showing.
 //!   They're on this PC already: a chip in the window drags them at once.
 //! - **Photos**: the phone's latest photos and videos (`photos.get`), and
 //!   **Downloads**: the newest files in its Download folder

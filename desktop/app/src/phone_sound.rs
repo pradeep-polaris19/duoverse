@@ -342,13 +342,13 @@ const COULD_NOT_ASK: &str = "the phone couldn't ask";
 fn start_problem(e: &Error, name: &str) -> String {
     match e {
         Error::Denied => tr!("PhoneSound", "Mirroring is turned off for this phone."),
-        Error::Unsupported => tr!("PhoneSound", "Update NectarLink on %1 to play its sound here.", name),
+        Error::Unsupported => tr!("PhoneSound", "Update Duoverse on %1 to play its sound here.", name),
         Error::Offline | Error::NotPaired => tr!("PhoneSound", "The phone isn't connected."),
         Error::Protocol(reason) if reason.ends_with(COULD_NOT_ASK) => {
             tracing::warn!(error = %e, "the phone couldn't ask to share its sound");
             tr!(
                 "PhoneSound",
-                "%1 couldn't ask to share its sound. Restart Elevated on the phone if it's running, or check that NectarLink can show notifications there.",
+                "%1 couldn't ask to share its sound. Restart Elevated on the phone if it's running, or check that Duoverse can show notifications there.",
                 name
             )
         }
@@ -670,7 +670,7 @@ mod tests {
             assert_eq!(said, "GT Pro didn't start sharing its sound. Try again.");
         }
         assert!(start_problem(&Error::Denied, "GT Pro").contains("turned off"));
-        assert!(start_problem(&Error::Unsupported, "GT Pro").contains("Update NectarLink on GT Pro"));
+        assert!(start_problem(&Error::Unsupported, "GT Pro").contains("Update Duoverse on GT Pro"));
         assert!(start_problem(&Error::Offline, "GT Pro").contains("isn't connected"));
     }
 }

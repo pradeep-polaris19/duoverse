@@ -14,7 +14,7 @@ use std::{
 
 use zbus::zvariant::Value;
 
-/// The launcher entry: the desktop file the dock knows NectarLink by.
+/// The launcher entry: the desktop file the dock knows Duoverse by.
 const APP_URI: &str = "application://nectarlink.desktop";
 /// Where the signal comes from; docks listen for the interface, whatever the path.
 const PATH: &str = "/com/canonical/unity/launcherentry/1";

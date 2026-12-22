@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! The PC's webcam for a phone viewing this PC (`mirror.camera`): finds a
-//! real capture device, never NectarLink's own virtual camera (the phone's
+//! real capture device, never Duoverse's own virtual camera (the phone's
 //! camera on this PC), and reads its picture through GStreamer as BGRx
 //! frames for the screen's encoder.
 
@@ -149,7 +149,7 @@ fn probe(path: PathBuf) -> Option<Camera> {
     let caps = if cap.capabilities & V4L2_CAP_DEVICE_CAPS != 0 { cap.device_caps } else { cap.capabilities };
     let driver = c_text(&cap.driver);
     let name = c_text(&cap.card);
-    // The phone's camera on this PC is NectarLink's own: never back to the phone.
+    // The phone's camera on this PC is Duoverse's own: never back to the phone.
     if caps & V4L2_CAP_VIDEO_CAPTURE == 0
         || driver.contains("loopback")
         || name == crate::platform::vcam::FRIENDLY_NAME

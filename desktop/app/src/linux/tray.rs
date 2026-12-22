@@ -454,7 +454,7 @@ pub fn set_one_colour(on: bool) {
 }
 
 /// Puts the icon in the user's hicolor theme, where the panel finds it by
-/// name, whatever way NectarLink was installed.
+/// name, whatever way Duoverse was installed.
 fn install_one_colour_icon() -> Result<()> {
     let Some(data) = dirs::data_dir().filter(|p| p.is_absolute()) else {
         return Err(std::io::Error::other("no data folder"));

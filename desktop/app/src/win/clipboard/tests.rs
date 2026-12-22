@@ -63,7 +63,7 @@ fn the_same_code_copied_again_elsewhere_stays() {
 
 #[test]
 fn cf_html_and_rtf_round_trip() {
-    let frag = "<p><b>Hello</b> <i>NectarLink</i> 🐝</p>";
+    let frag = "<p><b>Hello</b> <i>Duoverse</i> 🐝</p>";
     let encoded = encode_cf_html(frag);
     assert_eq!(decode_cf_html(&encoded).as_deref(), Some(frag));
 

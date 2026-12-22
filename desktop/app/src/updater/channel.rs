@@ -245,7 +245,7 @@ fn installed_copy() -> bool {
 }
 
 /// Explanation shown in Settings when this Linux copy is owned by a package
-/// manager NectarLink doesn't update itself (such as AUR/pacman, Nix or Flatpak).
+/// manager Duoverse doesn't update itself (such as AUR/pacman, Nix or Flatpak).
 /// Like [`can_update`], the first call on Linux waits for the package managers.
 pub fn external_update_note() -> Option<String> {
     #[cfg(target_os = "linux")]

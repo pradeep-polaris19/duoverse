@@ -209,7 +209,7 @@ fn downloads_lists_the_newest_files_only() {
         "Download",
         vec![
             entry("old.pdf", 1, false),
-            entry("Nectarlink", 9, true),
+            entry("Duoverse", 9, true),
             entry(".pending-123-video.mp4", 8, false),
             entry("new.zip", 5, false),
         ],
@@ -369,13 +369,13 @@ fn staged_files_are_told_apart_from_others() {
 #[test]
 fn files_a_phone_just_shared_are_told_apart_from_others() {
     let tmp = tempfile::tempdir().unwrap();
-    let received = tmp.path().join("Downloads").join("NectarLink").join("b.zip");
+    let received = tmp.path().join("Downloads").join("Duoverse").join("b.zip");
     let mut s = State::default();
     assert!(!s.is_shared(&received), "nothing shared yet");
     s.remember_shared(device(1), std::slice::from_ref(&received), Instant::now());
     assert!(s.is_shared(&received));
     assert!(!s.is_shared(&tmp.path().join("Downloads").join("b.zip")), "a file of the same name elsewhere");
-    assert!(!s.is_shared(&tmp.path().join("Downloads").join("NectarLink")), "its folder");
+    assert!(!s.is_shared(&tmp.path().join("Downloads").join("Duoverse")), "its folder");
     assert!(!s.is_shared(Path::new("")));
     // Unpairing the phone forgets what it shared.
     assert!(s.forget(device(1)).is_empty(), "nothing was on its way");
@@ -386,12 +386,12 @@ fn files_a_phone_just_shared_are_told_apart_from_others() {
 #[test]
 fn shared_files_match_in_any_windows_spelling() {
     let mut s = State::default();
-    let received = PathBuf::from(r"C:\Users\Me\Downloads\NectarLink\b.zip");
+    let received = PathBuf::from(r"C:\Users\Me\Downloads\Duoverse\b.zip");
     s.remember_shared(device(2), &[received], Instant::now());
     for path in [
         r"c:\users\me\downloads\nectarlink\B.ZIP",
-        r"\\?\C:\Users\Me\Downloads\NectarLink\b.zip",
-        "C:/Users/Me/Downloads/NectarLink/b.zip",
+        r"\\?\C:\Users\Me\Downloads\Duoverse\b.zip",
+        "C:/Users/Me/Downloads/Duoverse/b.zip",
     ] {
         assert!(s.is_shared(Path::new(path)), "{path}");
     }
@@ -400,11 +400,11 @@ fn shared_files_match_in_any_windows_spelling() {
 #[cfg(windows)]
 #[test]
 fn staged_files_match_in_any_windows_spelling() {
-    let root = Path::new(r"C:\Users\Me\AppData\Local\NectarLink\cache\mirror-drag");
+    let root = Path::new(r"C:\Users\Me\AppData\Local\Duoverse\cache\mirror-drag");
     let inside = [
         r"c:\users\me\appdata\local\nectarlink\CACHE\Mirror-Drag\1\2\a.jpg",
-        r"\\?\C:\Users\Me\AppData\Local\NectarLink\cache\mirror-drag\1\2\a.jpg",
-        "C:/Users/Me/AppData/Local/NectarLink/cache/mirror-drag/1/2/a.jpg",
+        r"\\?\C:\Users\Me\AppData\Local\Duoverse\cache\mirror-drag\1\2\a.jpg",
+        "C:/Users/Me/AppData/Local/Duoverse/cache/mirror-drag/1/2/a.jpg",
     ];
     for path in inside {
         assert!(is_staged_under(root, Path::new(path)), "{path}");

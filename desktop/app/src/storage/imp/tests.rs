@@ -77,20 +77,20 @@ fn converts_unix_ms_to_filetime_and_back() {
 
 #[test]
 fn normalizes_relative_paths_and_sanitizes_folder_names() {
-    let root = Path::new(r"C:\Users\alice\Nectarlink\Pixel 9");
+    let root = Path::new(r"C:\Users\alice\Duoverse\Pixel 9");
     assert_eq!(relative_path_under_root(root, root), Some(String::new()));
     assert_eq!(
-        relative_path_under_root(root, Path::new(r"C:\Users\alice\Nectarlink\Pixel 9\DCIM\Camera\a.jpg")),
+        relative_path_under_root(root, Path::new(r"C:\Users\alice\Duoverse\Pixel 9\DCIM\Camera\a.jpg")),
         Some("DCIM/Camera/a.jpg".into())
     );
     assert_eq!(
-        relative_path_under_root(root, Path::new(r"C:\Users\alice\Nectarlink\Pixel 9 Pro\DCIM")),
+        relative_path_under_root(root, Path::new(r"C:\Users\alice\Duoverse\Pixel 9 Pro\DCIM")),
         None
     );
     // "İ" lowercases to two characters: the path still splits in the right place.
-    let turkish = Path::new(r"C:\Users\alice\Nectarlink\İpek's Phone");
+    let turkish = Path::new(r"C:\Users\alice\Duoverse\İpek's Phone");
     assert_eq!(
-        relative_path_under_root(turkish, Path::new(r"C:\Users\alice\Nectarlink\İpek's Phone\DCIM\a.jpg")),
+        relative_path_under_root(turkish, Path::new(r"C:\Users\alice\Duoverse\İpek's Phone\DCIM\a.jpg")),
         Some("DCIM/a.jpg".into())
     );
     assert_eq!(

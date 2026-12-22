@@ -308,7 +308,7 @@ fn cleanup_worker(hwnd: HWND) {
 fn create_trigger_window() -> HWND {
     // SAFETY: `GetModuleHandleW(None)` returns the current executable's HINSTANCE.
     let hinstance = unsafe { GetModuleHandleW(None) }.unwrap_or_default();
-    let class_name = w!("NectarLinkEdgeDropTrigger");
+    let class_name = w!("DuoverseEdgeDropTrigger");
     let wc = WNDCLASSEXW {
         cbSize: std::mem::size_of::<WNDCLASSEXW>() as u32,
         lpfnWndProc: Some(trigger_wnd_proc),
@@ -325,7 +325,7 @@ fn create_trigger_window() -> HWND {
         CreateWindowExW(
             ex,
             class_name,
-            w!("NectarLinkEdgeDropTrigger"),
+            w!("DuoverseEdgeDropTrigger"),
             WS_POPUP,
             CW_USEDEFAULT,
             CW_USEDEFAULT,

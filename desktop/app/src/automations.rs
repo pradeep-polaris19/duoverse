@@ -148,7 +148,7 @@ fn execute_rule(rule: &AutomationRule) {
     } else {
         // What ran and why, in the words Settings uses; only a confirmation, so brief.
         crate::pc_notifications::forward_briefly(
-            "NectarLink",
+            "Duoverse",
             &action_label(&rule.action_kind),
             &trigger_label(&rule.trigger),
             std::time::Duration::from_secs(10),

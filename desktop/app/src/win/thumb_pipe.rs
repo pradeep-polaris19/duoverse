@@ -6,7 +6,7 @@
 //!   right after `StorageProviderSyncRootManager::Register` creates the subkey
 //!   (Windows grants `CREATOR OWNER` full control on the subkey, so this needs
 //!   no elevation);
-//! - serves a per-session named pipe (`\\.\pipe\NectarLink.Thumbs.<session>`)
+//! - serves a per-session named pipe (`\\.\pipe\Duoverse.Thumbs.<session>`)
 //!   restricted to the current Windows user and local session only, backed by
 //!   a small fixed pool of overlapped workers so Explorer's parallel thumbnail
 //!   threads never serialize;
@@ -138,7 +138,7 @@ pub fn register_sync_root_thumbnail_provider(sync_root_id: &str) -> Result<(), S
 /// Builds the SDDL granting pipe access only to `user_sid`.
 ///
 /// With `medium_il` set, adds a Medium Mandatory Label so a Medium-IL
-/// `explorer.exe` can still connect if NectarLink was started elevated.
+/// `explorer.exe` can still connect if Duoverse was started elevated.
 fn pipe_sddl(user_sid: &str, medium_il: bool) -> Option<String> {
     if !wire::sid_ok(user_sid) {
         return None;
@@ -328,7 +328,7 @@ fn this_session() -> Option<u32> {
 
 fn create_pipe_instance(name: &str, user_sid: &str, first: bool) -> Result<OwnedHandle, i32> {
     // Prefer an explicit Medium-IL label so Medium-IL Explorer can connect even
-    // if NectarLink was started elevated; fall back to the DACL-only SDDL if
+    // if Duoverse was started elevated; fall back to the DACL-only SDDL if
     // Windows rejects the label.
     match create_pipe_with_sddl(name, user_sid, first, true) {
         Ok(h) => Ok(h),
@@ -764,8 +764,8 @@ mod tests {
     #[test]
     fn rejects_invalid_sync_root_ids_for_registration() {
         assert!(register_sync_root_thumbnail_provider("Other!abc").is_err());
-        assert!(register_sync_root_thumbnail_provider("Nectarlink!").is_err());
-        assert!(register_sync_root_thumbnail_provider(r"Nectarlink!a\b").is_err());
+        assert!(register_sync_root_thumbnail_provider("Duoverse!").is_err());
+        assert!(register_sync_root_thumbnail_provider(r"Duoverse!a\b").is_err());
     }
 
     #[test]
@@ -829,7 +829,7 @@ mod tests {
             return;
         };
         let pipe_name =
-            format!(r"\\.\pipe\NectarLink.Thumbs.Test.{}.{:016x}", std::process::id(), rand::random::<u64>());
+            format!(r"\\.\pipe\Duoverse.Thumbs.Test.{}.{:016x}", std::process::id(), rand::random::<u64>());
         let server_pipe = create_pipe_instance(&pipe_name, &user_sid, true).unwrap();
         // SAFETY: unnamed manual-reset event owned by `OwnedHandle`.
         let stop_event = Arc::new(OwnedHandle(unsafe { CreateEventW(None, true, false, None) }.unwrap()));

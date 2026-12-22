@@ -4,7 +4,7 @@
 //! place, removal when the phone clears one, and Focus applied by macOS.
 //!
 //! What macOS allows decides how one shows. Allowed: through the centre.
-//! Turned off for NectarLink by the user: not at all (the feed still has it,
+//! Turned off for Duoverse by the user: not at all (the feed still has it,
 //! and Home says notifications are off). Not asked yet: macOS is asked, and
 //! they wait for the answer. Not to be had (a build run from a terminal has
 //! no app bundle, or asking failed): as a plain AppleScript notification.
@@ -29,9 +29,9 @@ pub const CALL_ANSWER: &str = "answer";
 pub const CALL_DECLINE: &str = "decline";
 pub const CALL_END: &str = "end";
 
-/// What NectarLink's own notifications say they're from; macOS shows the
+/// What Duoverse's own notifications say they're from; macOS shows the
 /// app's name already, so it isn't repeated under the title.
-const APP_NAME: &str = "NectarLink";
+const APP_NAME: &str = "Duoverse";
 
 /// The most buttons a notification gets, besides a reply field.
 const MAX_ACTIONS: usize = 4;
@@ -109,14 +109,14 @@ unsafe extern "C" {
     fn nl_mac_notify_remove_group(device: *const c_char);
 }
 
-/// What macOS allows NectarLink.
+/// What macOS allows Duoverse.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 enum Allowed {
     /// Not read yet: just started.
     Checking,
     NotAsked,
     Yes,
-    /// Turned off for NectarLink in System Settings.
+    /// Turned off for Duoverse in System Settings.
     No,
     /// No app bundle, or asking failed.
     Unavailable,
@@ -144,7 +144,7 @@ enum Route {
     Wait,
     /// As a plain AppleScript notification.
     AppleScript,
-    /// Not at all: the user turned NectarLink's notifications off.
+    /// Not at all: the user turned Duoverse's notifications off.
     Nowhere,
 }
 

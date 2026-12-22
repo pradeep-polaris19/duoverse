@@ -193,7 +193,7 @@ pub fn addon_busy() -> bool {
     state(|s| s.addon_busy)
 }
 
-/// Whether the add-on can't be set up because this copy of NectarLink isn't
+/// Whether the add-on can't be set up because this copy of Duoverse isn't
 /// in Program Files, the only place it's registered from on Windows.
 pub fn addon_needs_program_files() -> bool {
     #[cfg(windows)]
@@ -278,7 +278,7 @@ pub fn addon_status() -> String {
 pub fn setup_addon() {
     if addon_needs_program_files() {
         // The helper would refuse it: don't ask for administrator rights for nothing.
-        tracing::warn!("virtual camera: NectarLink isn't installed in Program Files; not asking");
+        tracing::warn!("virtual camera: Duoverse isn't installed in Program Files; not asking");
         return;
     }
     if addon_needs_signed_app() {

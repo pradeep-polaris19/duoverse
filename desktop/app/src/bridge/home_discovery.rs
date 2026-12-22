@@ -55,7 +55,7 @@ pub mod qobject {
         #[qproperty(bool, localsend_receiving)]
         #[qproperty(QString, localsend_peers_json)]
         /// Paired devices that answer LocalSend nearby and aren't listed:
-        /// they send through NectarLink. The card says so while there are any.
+        /// they send through Duoverse. The card says so while there are any.
         #[qproperty(i32, localsend_paired_hidden)]
         type HomeDiscovery = super::HomeDiscoveryRust;
 

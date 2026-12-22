@@ -216,7 +216,7 @@ impl qobject::Keymap {
     pub fn import_file(self: Pin<&mut Self>, key: &QString, url: &QString) -> bool {
         let done = local_path(url).is_some_and(|path| keymap::import(&String::from(key), &path));
         if !done {
-            crate::bridge::app::show_message(tr!("Keymap", "This isn't a key mapping NectarLink can read."));
+            crate::bridge::app::show_message(tr!("Keymap", "This isn't a key mapping Duoverse can read."));
         }
         self.changed();
         done

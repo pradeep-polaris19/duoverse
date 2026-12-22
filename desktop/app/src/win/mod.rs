@@ -139,7 +139,7 @@ fn accent_from_palette(palette: &[u8; 32]) -> ([u8; 3], [u8; 3]) {
 }
 
 /// Windows' per-installation machine GUID. It stays the same across app reinstalls, so a
-/// hash of it lets phones recognise this PC after NectarLink is reinstalled.
+/// hash of it lets phones recognise this PC after Duoverse is reinstalled.
 pub fn machine_guid() -> Option<String> {
     reg_string(HKEY_LOCAL_MACHINE, r"SOFTWARE\Microsoft\Cryptography", "MachineGuid")
 }

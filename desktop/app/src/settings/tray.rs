@@ -66,7 +66,7 @@ pub enum TrayClickAction {
     Flyout,
     /// Show or hide the File Shelf.
     Shelf,
-    /// Open NectarLink with the Send files picker.
+    /// Open Duoverse with the Send files picker.
     SendFiles,
     /// Show the phone's screen.
     Mirror,
@@ -253,7 +253,7 @@ tray_click!(
 );
 
 /// The double-click setting for a settings file from before it existed: a
-/// double-click opened NectarLink when a left-click did, and added nothing
+/// double-click opened Duoverse when a left-click did, and added nothing
 /// when a left-click showed Now playing. "none" keeps that, and keeps one
 /// click on the flyout from waiting to see if a second follows.
 pub(super) fn legacy_tray_double_click(left: &str) -> String {
@@ -352,13 +352,13 @@ pub fn set_media_tray(on: bool, keep: bool) {
     }
 }
 
-/// Whether NectarLink's system tray (or menu bar) icon is hidden (#1514).
+/// Whether Duoverse's system tray (or menu bar) icon is hidden (#1514).
 #[allow(dead_code)]
 pub fn hide_tray_icon() -> bool {
     read_runtime(|s| s.hide_tray_icon)
 }
 
-/// Shows or hides NectarLink's system tray (or menu bar) icon at once (#1514).
+/// Shows or hides Duoverse's system tray (or menu bar) icon at once (#1514).
 pub fn set_hide_tray_icon(hidden: bool) {
     change_runtime(|s| s.hide_tray_icon = hidden);
     #[cfg(any(windows, target_os = "linux", target_os = "macos"))]

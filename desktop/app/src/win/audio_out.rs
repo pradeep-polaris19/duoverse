@@ -72,8 +72,8 @@ const CATCH_UP_SHARE: usize = 20;
 /// How many [`Player`]s are alive.
 static PLAYERS: AtomicUsize = AtomicUsize::new(0);
 
-/// Whether NectarLink is playing a phone's sound on this PC right now. Phone as
-/// speaker asks: only then does it have to leave NectarLink's own sound out.
+/// Whether Duoverse is playing a phone's sound on this PC right now. Phone as
+/// speaker asks: only then does it have to leave Duoverse's own sound out.
 pub fn playing() -> bool {
     PLAYERS.load(Ordering::Relaxed) > 0
 }

@@ -2,7 +2,7 @@
 
 use super::*;
 
-/// Whether this session has been unlocked, or was unlocked, since NectarLink started.
+/// Whether this session has been unlocked, or was unlocked, since Duoverse started.
 /// Windows can sign in by itself after an update and lock the session ("use my
 /// sign-in info to finish setting up"); then nobody has typed the password since
 /// the restart, and the phone mustn't stand in for it (ADR 0009: a restart always
@@ -13,7 +13,7 @@ pub(super) static UNLOCKED_SINCE_START: AtomicBool = AtomicBool::new(false);
 /// few seconds until it is. Only Windows saying "unlocked" counts: a session
 /// whose state can't be read is treated as locked.
 ///
-/// A NectarLink restart inside the same Windows logon (an update installed
+/// A Duoverse restart inside the same Windows logon (an update installed
 /// while the PC was locked, a crash) isn't a Windows restart, so a logon that
 /// was already unlocked is noted in [`LOGON_MARKER`] and taken as unlocked again.
 pub(super) fn watch_first_unlock(session: u32, user: &str) {
@@ -60,7 +60,7 @@ pub(super) fn watch_first_unlock(session: u32, user: &str) {
 }
 
 /// Whether this locked session was unlocked earlier in the same logon, before
-/// NectarLink restarted; if so, it counts as unlocked now.
+/// Duoverse restarted; if so, it counts as unlocked now.
 fn same_logon_as_before(session: u32, logon: i64, user: &str) -> bool {
     if !read_marker().is_some_and(|marker| marker_accepted(&marker, session, logon, user)) {
         return false;
@@ -88,7 +88,7 @@ pub(super) fn unlocked(session: u32, logon: i64, user: &str) {
 /// volatile key under it (gone at sign-out and at a restart, with nothing to
 /// clean up) and the value. The app runs as a plain Win32 app even with its
 /// package identity, so this is the user's real registry.
-const LOGON_MARKER: (&str, &str, &str) = (r"Software\Nectarlink", "Volatile", "UnlockedLogon");
+const LOGON_MARKER: (&str, &str, &str) = (r"Software\Duoverse", "Volatile", "UnlockedLogon");
 
 /// Only a positive "unlocked" with a real logon time is noted: an error or an
 /// unknown state must not turn the password-first rule off for a whole logon.

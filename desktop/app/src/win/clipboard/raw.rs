@@ -66,7 +66,7 @@ pub(super) fn format(name: &str) -> u32 {
 }
 
 pub(super) fn photo_format() -> u32 {
-    format("NectarLink Photos Copy")
+    format("Duoverse Photos Copy")
 }
 
 /// Discard a staged Photos copy before releasing the clipboard's OLE owner.

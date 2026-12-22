@@ -84,7 +84,7 @@ pub(crate) fn protected(path: &Path) -> bool {
 }
 
 /// Whether this copy of the app can register the provider: it sits next to
-/// it in Program Files ([`protected`]). Not when NectarLink was installed to
+/// it in Program Files ([`protected`]). Not when Duoverse was installed to
 /// a folder of its own choosing (#783).
 pub fn installed_in_program_files() -> bool {
     dll_path().is_some_and(|dll| protected(&dll))
@@ -144,7 +144,7 @@ pub fn register_hklm() -> Result<(), SetupError> {
     crate::platform::vcam::create_and_set(
         HKEY_LOCAL_MACHINE,
         &class,
-        &[(None, "NectarLink unlock with phone"), (Some(PUBLIC_KEY_VALUE), &public)],
+        &[(None, "Duoverse unlock with phone"), (Some(PUBLIC_KEY_VALUE), &public)],
     )
     .map_err(registry)?;
     crate::platform::vcam::create_and_set(
@@ -156,13 +156,13 @@ pub fn register_hklm() -> Result<(), SetupError> {
     crate::platform::vcam::create_and_set(
         HKEY_LOCAL_MACHINE,
         &format!(r"{PROVIDERS}\{CLSID_TEXT}"),
-        &[(None, "NectarLink")],
+        &[(None, "Duoverse")],
     )
     .map_err(registry)?;
     register_event_source(dll.as_ref()).map_err(registry)
 }
 
-/// Points Event Viewer's "NectarLink Unlock" source at `dll`'s message table so
+/// Points Event Viewer's "Duoverse Unlock" source at `dll`'s message table so
 /// log entries show our text without the "description cannot be found" prefix.
 /// Setup writes this too; doing it here keeps it registered even when the
 /// provider is enabled without re-running the installer. Left in place on

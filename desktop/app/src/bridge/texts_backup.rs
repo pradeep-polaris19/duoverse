@@ -121,13 +121,13 @@ fn note(summary: &Summary, paired: bool) -> String {
     if skipped(BackupSet::Sms) || skipped(BackupSet::Mms) {
         parts.push(tr!(
             "TextsBackup",
-            "Texts were left out: the phone doesn't let NectarLink read them, or Messages is off for it."
+            "Texts were left out: the phone doesn't let Duoverse read them, or Messages is off for it."
         ));
     }
     if skipped(BackupSet::Calls) {
         parts.push(tr!(
             "TextsBackup",
-            "Call history was left out: the phone doesn't let NectarLink read it, or Calls is off for it."
+            "Call history was left out: the phone doesn't let Duoverse read it, or Calls is off for it."
         ));
     }
     if summary.unread > 0 {

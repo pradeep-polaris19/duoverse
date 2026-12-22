@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! Folder Sync (§3.6 P2): one-way (Phone → PC) and two-way folder
-//! synchronization over the NectarLink storage service (`storage.list`,
+//! synchronization over the Duoverse storage service (`storage.list`,
 //! `storage.read`, `storage.write`), with conflict-safe renaming so neither
 //! side's edits are ever lost.
 
@@ -56,7 +56,7 @@ fn show_progress(rule: &FolderSyncRule, phone: &str, done: usize, total: usize, 
             key: rule.id.clone(),
             title: rule.phone_folder.clone(),
             body: rule.pc_folder.clone(),
-            attribution: "NectarLink".into(),
+            attribution: "Duoverse".into(),
             icon: None,
             image: None,
             actions: Vec::new(),

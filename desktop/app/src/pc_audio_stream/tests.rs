@@ -77,11 +77,11 @@ fn subtraction_selection_handles_mixers_shells_and_shared_trees() {
     use super::mixer::select_subtraction_pids;
     use std::collections::HashMap;
 
-    // explorer (100) launches both NectarLink (200 -> child 201) and FxSound (400 -> helper 401).
+    // explorer (100) launches both Duoverse (200 -> child 201) and FxSound (400 -> helper 401).
     let parents = HashMap::from([(200, 100), (201, 200), (400, 100), (401, 400)]);
 
-    // NectarLink ancestor/parent (100), self (200), and child (201) are skipped
-    // so process-tree loopback never subtracts NectarLink itself;
+    // Duoverse ancestor/parent (100), self (200), and child (201) are skipped
+    // so process-tree loopback never subtracts Duoverse itself;
     // duplicate PIDs (400) and PID 0 are skipped;
     // nested FxSound helper (401) deduplicates under FxSound (400).
     let selected = select_subtraction_pids(200, &[100, 200, 201, 400, 401, 400, 0], &parents);

@@ -55,9 +55,9 @@ fn read_file(url: &QString) -> Result<String, String> {
     let path = folder_from_url(url).ok_or_else(unreadable)?;
     let size = std::fs::metadata(&path).map_err(|_| unreadable())?.len();
     if size > transfer::MAX_FILE_BYTES {
-        return Err(tr!("Prefs", "This isn't a NectarLink settings file."));
+        return Err(tr!("Prefs", "This isn't a Duoverse settings file."));
     }
-    std::fs::read_to_string(&path).map_err(|_| tr!("Prefs", "This isn't a NectarLink settings file."))
+    std::fs::read_to_string(&path).map_err(|_| tr!("Prefs", "This isn't a Duoverse settings file."))
 }
 
 /// The file at `url` read for importing over `current`.
@@ -65,10 +65,10 @@ fn read_import(url: &QString, current: &Settings) -> Result<transfer::Imported, 
     let text = read_file(url)?;
     transfer::import(&text, current).map_err(|error| match error {
         ImportError::NotJson | ImportError::NotSettings => {
-            tr!("Prefs", "This isn't a NectarLink settings file.")
+            tr!("Prefs", "This isn't a Duoverse settings file.")
         }
         ImportError::Newer => {
-            tr!("Prefs", "These settings are from a newer NectarLink. Update NectarLink to import them.")
+            tr!("Prefs", "These settings are from a newer Duoverse. Update Duoverse to import them.")
         }
     })
 }

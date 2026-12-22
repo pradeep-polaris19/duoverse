@@ -153,7 +153,7 @@ pub fn load_apps(device: DeviceId) {
             }
             Err(Error::Unsupported) => Apps::Failed(tr!(
                 "Mirror",
-                "Set up Wireless debugging in NectarLink on the phone to open its apps here."
+                "Set up Wireless debugging in Duoverse on the phone to open its apps here."
             )),
             Err(e) => Apps::Failed(describe(&e)),
         };
@@ -211,7 +211,7 @@ pub fn load_all_apps(device: DeviceId) {
             }
             Err(Error::Unsupported) => AllApps::Failed(tr!(
                 "Apps",
-                "The phone lists all its apps here while Elevated runs on it, with NectarLink up to date."
+                "The phone lists all its apps here while Elevated runs on it, with Duoverse up to date."
             )),
             Err(e) => AllApps::Failed(describe(&e)),
         };

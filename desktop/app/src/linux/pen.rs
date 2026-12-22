@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! The pen tablet the phone's stylus draws on (`crate::pen_player`): a uinput
-//! device, "NectarLink Pen", that libinput and the compositor take for a
+//! device, "Duoverse Pen", that libinput and the compositor take for a
 //! display tablet, so drawing apps get its pressure, tilt, hover, side
 //! buttons and eraser.
 //!
@@ -44,7 +44,7 @@ const BUS_VIRTUAL: u16 = 0x06;
 
 const UI_SET_PROPBIT: c_ulong = 0x4004_556e;
 
-const DEVICE_NAME: &[u8] = b"NectarLink Pen";
+const DEVICE_NAME: &[u8] = b"Duoverse Pen";
 
 /// Axis units per pixel of the screen shown, so a position between pixels
 /// stays between them.

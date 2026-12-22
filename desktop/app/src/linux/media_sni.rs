@@ -3,7 +3,7 @@
 //!
 //! Qt's `QSystemTrayIcon` gives every icon an app has the same item `Id`, the
 //! application's name. Some panels tell tray items apart by it, so with
-//! NectarLink's own icon and the media icon beside it they took the two for
+//! Duoverse's own icon and the media icon beside it they took the two for
 //! one: hovering either opened one menu with both icons' entries on top of
 //! each other. This item has an `Id` of its own, and its own menu.
 //!
@@ -31,7 +31,7 @@ use zbus::{
 
 use crate::media_tray::{Glyph, Item, Menu, glyph};
 
-/// What tells this item from NectarLink's own icon, which Qt gives the app's name.
+/// What tells this item from Duoverse's own icon, which Qt gives the app's name.
 const ITEM_ID: &str = "nectarlink-media";
 const ITEM_PATH: &str = "/StatusNotifierItem";
 const MENU_PATH: &str = "/MenuBar";
@@ -663,7 +663,7 @@ mod tests {
             icon_name: "nectarlink-media-pause-symbolic".into(),
             icon_theme_path: "/home/a/.local/share/icons".into(),
             glyph: Glyph::Playing,
-            title: "NectarLink media".into(),
+            title: "Duoverse media".into(),
             tooltip: "Song\nArtist".into(),
             right_to_left: false,
             menu: menu(),
@@ -676,7 +676,7 @@ mod tests {
 
     #[test]
     fn the_item_has_an_id_of_its_own() {
-        // Qt gives NectarLink's own icon the app's name; the panel tells them apart by this.
+        // Qt gives Duoverse's own icon the app's name; the panel tells them apart by this.
         assert_ne!(ITEM_ID.to_lowercase(), "nectarlink");
         assert!(ITEM_ID.chars().all(|c| c.is_ascii_alphanumeric() || c == '-'));
     }
@@ -799,7 +799,7 @@ mod tests {
         let after = Content { tooltip: "Other song".into(), ..content() };
         assert_eq!(changes(&before, &after), Changes { tooltip: true, ..Changes::default() });
         // The title is in the tooltip too.
-        let after = Content { title: "وسائط NectarLink".into(), right_to_left: true, ..content() };
+        let after = Content { title: "وسائط Duoverse".into(), right_to_left: true, ..content() };
         assert_eq!(
             changes(&before, &after),
             Changes { title: true, tooltip: true, direction: true, ..Changes::default() }
@@ -955,7 +955,7 @@ mod tests {
         };
         let item_iface = "org.kde.StatusNotifierItem";
         assert_eq!(String::try_from(property(ITEM_PATH, item_iface, "Id")).unwrap(), ITEM_ID);
-        assert_eq!(String::try_from(property(ITEM_PATH, item_iface, "Title")).unwrap(), "NectarLink media");
+        assert_eq!(String::try_from(property(ITEM_PATH, item_iface, "Title")).unwrap(), "Duoverse media");
         assert_eq!(i32::try_from(property(ITEM_PATH, item_iface, "WindowId")).unwrap(), 0);
         match Value::from(property(ITEM_PATH, item_iface, "IconPixmap")) {
             Value::Array(sizes) => assert_eq!(sizes.len(), PIXMAP_SIZES.len()),

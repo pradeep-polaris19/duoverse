@@ -412,7 +412,7 @@ mod tests {
 
     const CLIENTS: &str = r#"[
         {"address":"0x55aa01","mapped":true,"hidden":false,"at":[82,32],"size":[906,1032],"workspace":{"id":4,"name":"4"},
-         "floating":false,"monitor":0,"class":"nectarlink","title":"NectarLink","pinned":false,"pid":4242},
+         "floating":false,"monitor":0,"class":"nectarlink","title":"Duoverse","pinned":false,"pid":4242},
         {"address":"0x55aa02","mapped":true,"hidden":false,"at":[990,24],"size":[906,1032],"workspace":{"id":4,"name":"4"},
          "floating":true,"monitor":1,"class":"nectarlink","title":"Nectar Island - PiP","pinned":false,"pid":4242},
         {"address":"0x55aa03","mapped":true,"class":"kitty","title":"Nectar Island - PiP","floating":false,"monitor":0,"pinned":false,"pid":9},
@@ -434,10 +434,10 @@ mod tests {
             Client { address: "0x55aa02".to_owned(), monitor: 1, floating: true, pinned: false }
         );
         // The main window and another program's window with the same title aren't it.
-        assert_eq!(find_client(CLIENTS, "NectarLink", 4242).unwrap().address, "0x55aa01");
+        assert_eq!(find_client(CLIENTS, "Duoverse", 4242).unwrap().address, "0x55aa01");
         assert_eq!(find_client(CLIENTS, "Nectar Island", 4242).map(|c| c.address), None);
-        assert_eq!(find_client("not json", "NectarLink", 4242), None);
-        assert_eq!(find_client("{}", "NectarLink", 4242), None);
+        assert_eq!(find_client("not json", "Duoverse", 4242), None);
+        assert_eq!(find_client("{}", "Duoverse", 4242), None);
         // Another copy of the app has a window with the same class and title: each finds its own.
         assert_eq!(find_client(CLIENTS, "Nectar Island - PiP", 777).unwrap().address, "0x55aa04");
         assert_eq!(find_client(CLIENTS, "Nectar Island - PiP", 1), None);

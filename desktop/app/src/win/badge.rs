@@ -63,7 +63,7 @@ pub(super) fn apply_overlay() {
 }
 
 /// Called by `NativeWindow` when Windows has made the taskbar button of a
-/// NectarLink window (`TaskbarButtonCreated`), on the GUI thread.
+/// Duoverse window (`TaskbarButtonCreated`), on the GUI thread.
 #[unsafe(no_mangle)]
 pub extern "C" fn nl_win_taskbar_button_created() {
     apply_overlay();

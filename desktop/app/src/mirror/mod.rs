@@ -617,12 +617,12 @@ fn request(window: Window, mut options: MirrorStart) {
                 }
                 Error::Unsupported if app => tr!(
                     "Mirror",
-                    "Set up Wireless debugging in NectarLink on the phone to open its apps here."
+                    "Set up Wireless debugging in Duoverse on the phone to open its apps here."
                 ),
                 Error::Unsupported => {
                     tr!(
                         "Mirror",
-                        "This phone's app doesn't share its screen yet. Update NectarLink on the phone."
+                        "This phone's app doesn't share its screen yet. Update Duoverse on the phone."
                     )
                 }
                 Error::Offline | Error::NotPaired => tr!("Mirror", "The phone isn't connected."),
@@ -645,7 +645,7 @@ fn request(window: Window, mut options: MirrorStart) {
                     window,
                     Phase::Ended(Some(tr!(
                         "Mirror",
-                        "The app didn't open on the phone. Try again, or open NectarLink on the phone to check Wireless debugging."
+                        "The app didn't open on the phone. Try again, or open Duoverse on the phone to check Wireless debugging."
                     ))),
                 );
                 state(|s| s.window_ended(&window.device));

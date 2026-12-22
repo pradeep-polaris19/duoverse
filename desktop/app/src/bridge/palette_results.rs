@@ -401,7 +401,7 @@ mod tests {
             "Send files",
             "Open last photo",
             "Show the walkthrough",
-            "Quit NectarLink",
+            "Quit Duoverse",
         ]
         .into_iter()
         .enumerate()

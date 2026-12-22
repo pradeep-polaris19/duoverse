@@ -71,12 +71,12 @@ fn build_accessibility_toast() -> platform::toast::Toast {
     platform::toast::Toast {
         device: TOAST_GROUP.into(),
         key: "accessibility".into(),
-        title: tr!("Remote", "Allow NectarLink in Accessibility"),
+        title: tr!("Remote", "Allow Duoverse in Accessibility"),
         body: tr!(
             "Remote",
-            "Another device tried to use this Mac's mouse or keyboard. Turn on NectarLink in System Settings › Privacy & Security › Accessibility."
+            "Another device tried to use this Mac's mouse or keyboard. Turn on Duoverse in System Settings › Privacy & Security › Accessibility."
         ),
-        attribution: "NectarLink".into(),
+        attribution: "Duoverse".into(),
         icon: None,
         image: None,
         actions: vec![(ACTION_OPEN_SETTINGS.into(), tr!("Remote", "Open System Settings"))],

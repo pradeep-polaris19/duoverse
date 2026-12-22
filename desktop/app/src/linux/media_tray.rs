@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 //! The media tray icon on Linux (#911): a second Qt `QSystemTrayIcon` (a
-//! StatusNotifierItem where the desktop has one), beside NectarLink's own
+//! StatusNotifierItem where the desktop has one), beside Duoverse's own
 //! (`tray`). It shows what `crate::media_tray::view` works out, with the
 //! Play and Pause signs as symbolic theme icons that panels which recolor
 //! icons (KDE Plasma) match to their own colors, as the main icon's one-color
@@ -44,7 +44,7 @@ fn icon_path(data_dir: &Path, g: Glyph) -> PathBuf {
 }
 
 /// Puts the glyphs in the user's hicolor theme, where the panel finds them
-/// by name whatever way NectarLink was installed. Each one's path, or `None`
+/// by name whatever way Duoverse was installed. Each one's path, or `None`
 /// where it couldn't be written.
 fn install_icons() -> Vec<(Glyph, Option<PathBuf>)> {
     let data = dirs::data_dir().filter(|p| p.is_absolute());
@@ -460,7 +460,7 @@ impl MediaTray {
                 .map(|p| p.join("icons").to_string_lossy().into_owned())
                 .unwrap_or_default(),
             glyph: view.glyph,
-            title: tr!("MediaTray", "NectarLink media"),
+            title: tr!("MediaTray", "Duoverse media"),
             tooltip: view.tooltip.clone(),
             right_to_left: crate::bridge::native::ffi::app_layout_right_to_left(),
             menu: view.menu.clone(),
@@ -576,7 +576,7 @@ mod tests {
                 icon_name: icon_name(view.glyph).into(),
                 icon_theme_path: String::new(),
                 glyph: view.glyph,
-                title: "NectarLink media".into(),
+                title: "Duoverse media".into(),
                 tooltip: tooltip.into(),
                 right_to_left: false,
                 menu: view.menu,

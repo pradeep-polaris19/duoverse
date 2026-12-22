@@ -533,7 +533,7 @@ pub fn on_event(event: &NodeEvent) {
             title: tr!("Transfers", "%1 wants to send %2", device, title(t)),
             body: tr!(
                 "Transfers",
-                "Accept in NectarLink to save to %1",
+                "Accept in Duoverse to save to %1",
                 core_host::folder_label(&core_host::downloads_dir())
             ),
             attribution: "LocalSend".into(),
@@ -594,7 +594,7 @@ pub fn on_event(event: &NodeEvent) {
         } else {
             tr!("Transfers", "From %1, saved in %2", device, folder)
         },
-        attribution: "NectarLink".into(),
+        attribution: "Duoverse".into(),
         icon: None,
         image: None,
         actions: vec![

@@ -28,7 +28,7 @@ use windows::{
     Storage::Streams::DataWriter,
 };
 
-/// Bluetooth SIG test/internal company identifier used for NectarLink beacon frames.
+/// Bluetooth SIG test/internal company identifier used for Duoverse beacon frames.
 pub const COMPANY_ID: u16 = 0xFFFF;
 /// How often the frame is checked while starting or recovering from an error.
 const CHECK_EVERY: Duration = Duration::from_secs(5);

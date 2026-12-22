@@ -171,7 +171,7 @@ unsafe extern "C" {
 pub const ACCESSIBILITY_SETTINGS_URL: &str =
     "x-apple.systempreferences:com.apple.preference.security?Privacy_Accessibility";
 
-/// Prompts macOS so NectarLink appears in Privacy & Security › Accessibility,
+/// Prompts macOS so Duoverse appears in Privacy & Security › Accessibility,
 /// then opens that System Settings pane.
 #[allow(unsafe_code)]
 pub fn open_accessibility_settings() {

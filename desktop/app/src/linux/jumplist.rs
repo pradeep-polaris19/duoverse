@@ -10,13 +10,13 @@ use std::path::{Path, PathBuf};
 
 use crate::i18n::tr;
 
-/// The command-line flag Jump List tasks pass back to NectarLink.
+/// The command-line flag Jump List tasks pass back to Duoverse.
 pub const ARG: &str = "--task";
 
 /// Jump-list tasks exposed on the launcher / dock right-click menu, in the
 /// app's language when the launcher file is written (at start).
 /// Kept in parity with the Windows Jump List (`win/jumplist.rs`) and
-/// `bridge::app::NectarLinkApp::dispatch_jump_task`.
+/// `bridge::app::DuoverseApp::dispatch_jump_task`.
 pub fn tasks() -> [(&'static str, String, String); 5] {
     [
         (
@@ -38,7 +38,7 @@ pub fn tasks() -> [(&'static str, String, String); 5] {
         (
             "open-timeline",
             tr!("JumpList", "Open Timeline"),
-            tr!("JumpList", "Open the chronological activity feed in NectarLink"),
+            tr!("JumpList", "Open the chronological activity feed in Duoverse"),
         ),
     ]
 }
@@ -95,7 +95,7 @@ pub fn build_desktop_file(exe: &Path, icon_path: &Path, custom_data_dir: Option<
         "[Desktop Entry]\n\
          Type=Application\n\
          Version=1.1\n\
-         Name=NectarLink\n\
+         Name=Duoverse\n\
          GenericName=Phone Companion\n\
          Comment=Connect your Android phone and Linux PC\n\
          Exec=\"{exe_str}\" %U\n\
@@ -187,9 +187,9 @@ mod tests {
 
     #[test]
     fn custom_profile_quotes_data_dir() {
-        let p = Path::new("/home/Alice Smith/.local/share/NectarLink Dev");
+        let p = Path::new("/home/Alice Smith/.local/share/Duoverse Dev");
         let args = build_task_arguments("find-phone", Some(p));
-        assert_eq!(args, "--data-dir \"/home/Alice Smith/.local/share/NectarLink Dev\" --task find-phone");
+        assert_eq!(args, "--data-dir \"/home/Alice Smith/.local/share/Duoverse Dev\" --task find-phone");
     }
 
     #[test]

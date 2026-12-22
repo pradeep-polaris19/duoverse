@@ -1464,7 +1464,7 @@ fn pc_scan_and_fingerprint_apply_ignore_patterns_and_always_skip_internal_files(
         read_pc_entries_filtered(dir.path(), &matcher).into_iter().map(|e| e.rel_path).collect();
     assert_eq!(paths, vec![".config/settings.json", ".env", "keep.txt"]);
 
-    // Even with include_dotfiles = true, NectarLink temp and conflict files stay skipped.
+    // Even with include_dotfiles = true, Duoverse temp and conflict files stay skipped.
     let all_dots = IgnoreMatcher::new(&pats(&[".git/"]), true);
     let paths: Vec<String> =
         read_pc_entries_filtered(dir.path(), &all_dots).into_iter().map(|e| e.rel_path).collect();

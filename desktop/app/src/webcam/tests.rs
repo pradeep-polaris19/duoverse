@@ -116,7 +116,7 @@ fn win(id: &str, title: &str) -> WindowEntry {
 #[test]
 fn a_fresh_window_list_replaces_the_old_one_and_says_when_it_changed() {
     let mut s = State::default();
-    // Listed before any window was open (NectarLink started at sign-in).
+    // Listed before any window was open (Duoverse started at sign-in).
     assert!(!take_window_list(&mut s, Vec::new()));
     assert!(s.pc_windows.is_empty());
 

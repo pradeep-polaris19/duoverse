@@ -202,7 +202,7 @@ pub fn start() -> io::Result<()> {
             tokio::spawn(async move {
                 let _client = client;
                 let _ = serve(stream, &signing, &enrolling, |request| async move {
-                    let node = crate::core_host::node().ok_or("NectarLink is still starting")?;
+                    let node = crate::core_host::node().ok_or("Duoverse is still starting")?;
                     process(&node, request).await
                 })
                 .await;
@@ -289,7 +289,7 @@ async fn process(node: &Node, request: Request) -> Result<Value, String> {
 fn enroll_denied(refusal: nectarlink_core::Result<Option<Refusal>>) -> String {
     match refusal {
         Ok(Some(Refusal::Off)) => "refused by this PC: Unlock this PC with the phone is off for this phone.\n\
-             In NectarLink on this PC, open the phone's card under Settings and turn it on, then run this again."
+             In Duoverse on this PC, open the phone's card under Settings and turn it on, then run this again."
             .into(),
         Ok(Some(Refusal::NotDirect)) => "refused by this PC: the phone isn't on a direct connection with it.\n\
              Unlock only works over the same Wi-Fi or a USB cable, not over mobile data or through a VPN. \
@@ -301,7 +301,7 @@ fn enroll_denied(refusal: nectarlink_core::Result<Option<Refusal>>) -> String {
              or a VPN. Then run this again."
             .into(),
         Err(_) => "refused on the phone or this PC.\n\
-             Check that Unlock this PC with the phone is on in NectarLink on this PC (the phone's card under \
+             Check that Unlock this PC with the phone is on in Duoverse on this PC (the phone's card under \
              Settings), that Unlock this PC with your fingerprint is on for this PC on the phone, and that both \
              are on the same Wi-Fi or a USB cable. Then run this again."
             .into(),
