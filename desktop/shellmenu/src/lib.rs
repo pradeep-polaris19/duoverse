@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-//! `nectarlink_shellmenu`: "Send with NectarLink" in the first level of File
+//! `nectarlink_shellmenu`: "Send with Duoverse" in the first level of File
 //! Explorer's right-click menu (#451). Windows 11 only shows apps there through
 //! an `IExplorerCommand` in a package, so this DLL is declared in the app's
 //! sparse package (`desktop/installer/AppxManifest.xml`) and Explorer loads it.
@@ -100,7 +100,7 @@ mod com {
             let title = reg_value(menu::TITLE, false)
                 .and_then(|v| v.into_iter().next())
                 .filter(|t| !t.trim().is_empty())
-                .unwrap_or_else(|| "Send with NectarLink".into());
+                .unwrap_or_else(|| "Send with Duoverse".into());
             Menu { title, phones }
         }
     }
@@ -460,12 +460,12 @@ mod com {
         use super::*;
 
         fn phone(id: &str, name: &str) -> Phone {
-            Phone { id: id.into(), name: name.into(), title: format!("Send to {name} with NectarLink") }
+            Phone { id: id.into(), name: name.into(), title: format!("Send to {name} with Duoverse") }
         }
 
         fn root(phones: Vec<Phone>) -> IExplorerCommand {
             Root {
-                fixed: Some(Menu { title: "Send with NectarLink".into(), phones }),
+                fixed: Some(Menu { title: "Send with Duoverse".into(), phones }),
                 _guard: ObjectGuard::new(),
             }
             .into()
@@ -522,7 +522,7 @@ mod com {
             // SAFETY: plain COM calls.
             unsafe {
                 assert_eq!(command.GetState(None, false).unwrap(), ECS_ENABLED.0 as u32);
-                assert_eq!(text(command.GetTitle(None).unwrap()), "Send to Pixel 8 with NectarLink");
+                assert_eq!(text(command.GetTitle(None).unwrap()), "Send to Pixel 8 with Duoverse");
                 assert_eq!(command.GetFlags().unwrap(), ECF_DEFAULT.0 as u32);
                 assert!(command.EnumSubCommands().is_err());
             }
@@ -533,7 +533,7 @@ mod com {
             let command = root(vec![phone("0a", "Pixel 8"), phone("0b", "Galaxy Tab")]);
             // SAFETY: plain COM calls; Next gets room for as many as it's asked.
             unsafe {
-                assert_eq!(text(command.GetTitle(None).unwrap()), "Send with NectarLink");
+                assert_eq!(text(command.GetTitle(None).unwrap()), "Send with Duoverse");
                 assert_eq!(command.GetFlags().unwrap(), ECF_HASSUBCOMMANDS.0 as u32);
                 let list = command.EnumSubCommands().unwrap();
                 let mut got: [Option<IExplorerCommand>; 3] = Default::default();
@@ -548,7 +548,7 @@ mod com {
                 let mut one: [Option<IExplorerCommand>; 1] = Default::default();
                 assert_eq!(list.Next(&mut one, None), S_OK);
                 let tip = text(one[0].as_ref().unwrap().GetToolTip(None).unwrap());
-                assert_eq!(tip, "Send to Pixel 8 with NectarLink");
+                assert_eq!(tip, "Send to Pixel 8 with Duoverse");
                 let _ = list.Skip(u32::MAX);
                 assert_eq!(list.Next(&mut one, None), S_FALSE);
             }

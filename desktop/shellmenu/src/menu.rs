@@ -17,7 +17,7 @@ pub struct Phone {
     pub id: String,
     /// Its name, its entry in the list of phones.
     pub name: String,
-    /// The entry's title when it's the only phone ("Send to Pixel with NectarLink").
+    /// The entry's title when it's the only phone ("Send to Pixel with Duoverse").
     pub title: String,
 }
 
@@ -63,7 +63,7 @@ mod tests {
     use super::*;
 
     fn phone(id: &str, name: &str) -> Phone {
-        Phone { id: id.into(), name: name.into(), title: format!("Send to {name} with NectarLink") }
+        Phone { id: id.into(), name: name.into(), title: format!("Send to {name} with Duoverse") }
     }
 
     #[test]

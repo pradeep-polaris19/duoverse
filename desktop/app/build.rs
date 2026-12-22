@@ -13,10 +13,6 @@ use cxx_qt_build::{CxxQtBuilder, QmlFile, QmlModule};
 #[cfg(windows)]
 use windows::{Win32::Graphics::Direct3D::Fxc::D3DCompile, core::s};
 
-// The mark the app draws at runtime, rendered here for the .exe's icon.
-#[path = "src/mark.rs"]
-mod mark;
-
 const QML: &[&str] = &[
     "qml/App.qml",
     "qml/CameraWindow.qml",
@@ -360,63 +356,6 @@ fn controls_conf_qrc() -> PathBuf {
     qrc_path
 }
 
-/// Icon sizes in the .exe: every size Explorer, the taskbar, Start and
-/// Alt+Tab ask for at 100 to 200% scale. Windows takes an exact match, or
-/// scales down the next size up, so each missing one comes out soft.
-const ICON_SIZES: &[u32] = &[16, 20, 24, 30, 32, 36, 40, 48, 60, 64, 72, 80, 96, 128, 256];
-
-/// An .ico file with the mark at every size: 32-bit bitmaps (alpha used,
-/// AND mask empty), and the 256 px frame as a PNG, which Windows reads since
-/// Vista and which keeps the file small.
-fn icon_file() -> Vec<u8> {
-    let images: Vec<Vec<u8>> = ICON_SIZES
-        .iter()
-        .map(|&size| {
-            if size >= 256 {
-                return mark::render_png(size as usize);
-            }
-            let rgba = mark::render(size as usize);
-            let mask_row = size.div_ceil(32) * 4;
-            let mut image = Vec::new();
-            // BITMAPINFOHEADER; the height counts the color and mask halves.
-            for field in [40, size, size * 2] {
-                image.extend_from_slice(&field.to_le_bytes());
-            }
-            image.extend_from_slice(&1u16.to_le_bytes());
-            image.extend_from_slice(&32u16.to_le_bytes());
-            image.extend_from_slice(&[0; 24]);
-            // Bottom-up BGRA rows.
-            for row in rgba.chunks_exact(size as usize * 4).rev() {
-                for p in row.as_chunks::<4>().0 {
-                    image.extend_from_slice(&[p[2], p[1], p[0], p[3]]);
-                }
-            }
-            image.resize(image.len() + (mask_row * size) as usize, 0);
-            image
-        })
-        .collect();
-    let count = u16::try_from(images.len()).expect("a few sizes");
-    let mut ico = Vec::new();
-    for field in [0u16, 1, count] {
-        ico.extend_from_slice(&field.to_le_bytes());
-    }
-    let mut offset = 6 + 16 * images.len();
-    for (&size, image) in ICON_SIZES.iter().zip(&images) {
-        // 256 is written as 0.
-        let side = u8::try_from(size).unwrap_or(0);
-        ico.extend_from_slice(&[side, side, 0, 0]);
-        ico.extend_from_slice(&1u16.to_le_bytes());
-        ico.extend_from_slice(&32u16.to_le_bytes());
-        ico.extend_from_slice(&u32::try_from(image.len()).expect("small").to_le_bytes());
-        ico.extend_from_slice(&u32::try_from(offset).expect("small").to_le_bytes());
-        offset += image.len();
-    }
-    for image in images {
-        ico.extend_from_slice(&image);
-    }
-    ico
-}
-
 /// Fragment shaders, served under `qrc:/shaders/`.
 const SHADERS: &[&str] = &["darken.frag", "glassrim.frag", "hive.frag"];
 
@@ -457,7 +396,8 @@ fn shaders_qrc() -> PathBuf {
 fn windows_resources() {
     let out = PathBuf::from(std::env::var_os("OUT_DIR").expect("OUT_DIR"));
     let ico = out.join("nectarlink.ico");
-    write_if_changed(&ico, icon_file());
+    println!("cargo::rerun-if-changed=duoverse.ico");
+    write_if_changed(&ico, include_bytes!("duoverse.ico"));
     let version = std::env::var("CARGO_PKG_VERSION").expect("version");
     let numbers: Vec<&str> = version.split(['.', '-', '+']).take(3).collect();
     let numeric = format!("{},0", numbers.join(","));
@@ -477,13 +417,13 @@ BEGIN
   BEGIN
     BLOCK "040904B0"
     BEGIN
-      VALUE "CompanyName", "The NectarLink contributors"
-      VALUE "FileDescription", "NectarLink"
+      VALUE "CompanyName", "Duoverse"
+      VALUE "FileDescription", "Duoverse"
       VALUE "FileVersion", "{version}"
       VALUE "InternalName", "nectarlink-desktop"
       VALUE "LegalCopyright", "GPL-3.0-or-later"
       VALUE "OriginalFilename", "nectarlink-desktop.exe"
-      VALUE "ProductName", "NectarLink"
+      VALUE "ProductName", "Duoverse"
       VALUE "ProductVersion", "{version}"
     END
   END

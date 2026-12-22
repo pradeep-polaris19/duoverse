@@ -16,7 +16,7 @@ namespace {
 using Reader = std::unique_ptr<void, void (*)(void*)>;
 using ReadFrame = void (*)(void*, unsigned char*, int, int);
 
-constexpr wchar_t CameraName[] = L"NectarLink Webcam";
+constexpr wchar_t CameraName[] = L"Duoverse Webcam";
 constexpr REFERENCE_TIME FrameDuration = 333333;
 
 // The performance counter's ticks per second; fixed at boot.
@@ -106,7 +106,7 @@ int mode_index(const AM_MEDIA_TYPE& media)
 class CapturePin final : public CSourceStream, public IAMStreamConfig, public IKsPropertySet {
 public:
     CapturePin(HRESULT* result, CSource* source, Reader reader, ReadFrame read)
-        : CSourceStream(L"NectarLink Capture", result, source, L"Capture"),
+        : CSourceStream(L"Duoverse Capture", result, source, L"Capture"),
           reader_(std::move(reader)), read_(read) {}
 
     DECLARE_IUNKNOWN;
