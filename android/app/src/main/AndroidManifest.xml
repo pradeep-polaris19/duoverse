@@ -170,7 +170,7 @@
          installers show an APK's label without loading its resources, and then
          fell back to the class name below. -->
     <application
-        android:name=".DuoverseApplication"
+        android:name=".NectarlinkApplication"
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
