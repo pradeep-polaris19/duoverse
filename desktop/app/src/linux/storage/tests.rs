@@ -89,8 +89,8 @@ fn finds_a_mount_left_by_an_earlier_run() {
     let mounts = "sysfs /sys sysfs rw 0 0\n\
                       nectarlink /home/bee/Nectarlink/Pixel\\0409 fuse.nectarlink rw,nosuid,nodev 0 0\n\
                       portal /run/user/1000/doc fuse.portal rw 0 0\n";
-    assert!(is_listed_mount(mounts, Path::new("/home/bee/Nectarlink/Pixel 9")));
-    assert!(!is_listed_mount(mounts, Path::new("/home/bee/Nectarlink/Galaxy")));
+    assert!(is_listed_mount(mounts, Path::new("/home/bee/Duoverse/Pixel 9")));
+    assert!(!is_listed_mount(mounts, Path::new("/home/bee/Duoverse/Galaxy")));
     assert!(!is_listed_mount(mounts, Path::new("/run/user/1000/doc")), "only Duoverse's own mounts");
 }
 
@@ -198,7 +198,7 @@ fn sanitizes_device_folder_names() {
 
 #[test]
 fn maintains_gtk_bookmarks_idempotently_and_preserves_user_entries() {
-    let mount = Path::new("/home/alice/Nectarlink/Galaxy S24");
+    let mount = Path::new("/home/alice/Duoverse/Galaxy S24");
     let existing = "file:///home/alice/Music Music\n";
     let once = upsert_gtk_bookmarks_content(existing, mount, "Galaxy S24");
     let twice = upsert_gtk_bookmarks_content(&once, mount, "Galaxy S24");

@@ -257,18 +257,18 @@ mod tests {
     #[test]
     fn the_app_goes_in_its_own_folder() {
         assert_eq!(target_dir(Path::new(r"D:\")), Path::new(r"D:\Nectarlink"));
-        assert_eq!(target_dir(Path::new(r"D:\Apps")), Path::new(r"D:\Apps\Nectarlink"));
+        assert_eq!(target_dir(Path::new(r"D:\Apps")), Path::new(r"D:\Apps\Duoverse"));
         assert_eq!(target_dir(Path::new(r"D:\Apps\nectarlink")), Path::new(r"D:\Apps\nectarlink"));
         assert!(default_dir().ends_with(FOLDER_NAME));
     }
 
     #[test]
     fn only_local_drive_paths_have_a_letter() {
-        assert_eq!(drive_letter(Path::new(r"d:\Apps\Nectarlink")), Some('D'));
-        assert_eq!(drive_letter(Path::new(r"\\server\share\Nectarlink")), None);
-        assert_eq!(drive_letter(Path::new(r"\\?\D:\Nectarlink")), None);
-        assert_eq!(drive_letter(Path::new(r"D:Nectarlink")), None);
-        assert_eq!(drive_letter(Path::new(r"Apps\Nectarlink")), None);
+        assert_eq!(drive_letter(Path::new(r"d:\Apps\Duoverse")), Some('D'));
+        assert_eq!(drive_letter(Path::new(r"\\server\share\Duoverse")), None);
+        assert_eq!(drive_letter(Path::new(r"\\?\D:\Duoverse")), None);
+        assert_eq!(drive_letter(Path::new(r"D:Duoverse")), None);
+        assert_eq!(drive_letter(Path::new(r"Apps\Duoverse")), None);
     }
 
     #[test]

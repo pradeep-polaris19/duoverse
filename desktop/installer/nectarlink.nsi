@@ -180,7 +180,7 @@ Function .onInit
     ${EndIf}
   ${Else}
     StrCpy $Interactive 1
-    ; No NSIS window: the window is NectarLink's own.
+    ; No NSIS window: the window is Duoverse's own.
     SetSilent silent
   ${EndIf}
 FunctionEnd
@@ -571,7 +571,7 @@ Section "Install"
   ${EndIf}
 
   ; Phones reach this PC over UDP (QUIC) and find it with mDNS. An older
-  ; setup's rule (Nectarlink) stays until uninstall: removing it by name could
+  ; setup's rule (Duoverse) stays until uninstall: removing it by name could
   ; remove the prompt's rules too.
   !insertmacro Progress "step firewall"
   nsExec::Exec '"$SYSDIR\netsh.exe" advfirewall firewall delete rule name="${FIREWALL_RULE}" dir=in'
@@ -777,7 +777,7 @@ Section "Uninstall"
   Pop $0
   nsExec::Exec '"$SYSDIR\netsh.exe" advfirewall firewall delete rule name="${FIREWALL_RULE}" dir=in'
   ; With the app gone, every other rule for it goes too: an older setup's
-  ; (Nectarlink) and the ones Windows made from its prompt.
+  ; (Duoverse) and the ones Windows made from its prompt.
   nsExec::Exec '"$SYSDIR\netsh.exe" advfirewall firewall delete rule name=all dir=in program="$INSTDIR\${EXE}"'
   nsExec::Exec '"$SYSDIR\schtasks.exe" /Delete /TN "Duoverse Update" /F'
     nsExec::Exec '"$SYSDIR\schtasks.exe" /Delete /TN "Nectarlink Update" /F'
@@ -819,7 +819,7 @@ Section "Uninstall"
   DeleteRegValue HKLM "Software\RegisteredApplications" "${DISPLAY}"
   DeleteRegKey HKLM "Software\Classes\${TEL_PROGID}"
   ; File Explorer thumbnail provider: remove its COM class and any leftover
-  ; ThumbnailProvider value on NectarLink sync roots (even for other users).
+  ; ThumbnailProvider value on Duoverse sync roots (even for other users).
   DeleteRegKey HKLM "SOFTWARE\Classes\CLSID\${THUMBPROV_CLSID}"
   StrCpy $0 0
   ${Do}

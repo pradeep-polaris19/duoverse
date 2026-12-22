@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <resources>
-    <string name="app_name">NectarLink</string>
+    <string name="app_name">Duoverse</string>
 
     <!-- Pairing -->
     <string name="pair_title">Emparejar con tu PC</string>
     <string name="pair_show_title">Emparejar un teléfono o tableta</string>
-    <string name="pair_show_hint">En el otro teléfono o tableta, abre NectarLink, toca Emparejar y escanea este código.</string>
+    <string name="pair_show_hint">En el otro teléfono o tableta, abre Duoverse, toca Emparejar y escanea este código.</string>
     <string name="pair_show_qr_desc">Código de emparejamiento para otro teléfono o tableta</string>
     <string name="action_show_code">Emparejar un teléfono o tableta en su lugar</string>
-    <string name="pair_scan_hint">Abre NectarLink en tu PC y apunta la cámara al código que aparece. En otro teléfono o tableta encontrarás el código en Emparejar un teléfono o tableta.</string>
+    <string name="pair_scan_hint">Abre Duoverse en tu PC y apunta la cámara al código que aparece. En otro teléfono o tableta encontrarás el código en Emparejar un teléfono o tableta.</string>
     <string name="pair_nearby_title">Emparejar cerca</string>
-    <string name="pair_nearby_hint">Abre NectarLink en tu PC y mantén abierta la pantalla de emparejamiento. Aparecerá aquí.</string>
+    <string name="pair_nearby_hint">Abre Duoverse en tu PC y mantén abierta la pantalla de emparejamiento. Aparecerá aquí.</string>
     <string name="pair_looking">Buscando PC…</string>
     <string name="pair_joining">Emparejando…</string>
     <string name="pair_connecting">Conectándose a %1$s…</string>
@@ -24,11 +24,11 @@
     <string name="pair_failed_rejected">Los códigos no coincidían, por lo que no se emparejó nada.</string>
     <string name="pair_failed_declined">Se rechazó el emparejamiento en uno de los dispositivos.</string>
     <string name="pair_failed_expired">El código expiró. Muestra uno nuevo en tu PC.</string>
-    <string name="pair_failed_unreachable">No se pudo conectar con el PC. Comprueba que ambos dispositivos estén en la misma red. Si el PC nunca muestra este teléfono, abre Diagnóstico de conexión en NectarLink del PC.</string>
+    <string name="pair_failed_unreachable">No se pudo conectar con el PC. Comprueba que ambos dispositivos estén en la misma red. Si el PC nunca muestra este teléfono, abre Diagnóstico de conexión en Duoverse del PC.</string>
     <string name="pair_failed_not_pairing">El otro dispositivo no está listo para emparejarse. Abre su pantalla de emparejamiento y vuelve a intentarlo.</string>
-    <string name="pair_failed_other">Ese no es un código de emparejamiento NectarLink o algo salió mal.</string>
+    <string name="pair_failed_other">Ese no es un código de emparejamiento Duoverse o algo salió mal.</string>
     <string name="your_pc">tu PC</string>
-    <string name="camera_permission_needed">NectarLink necesita acceso a la cámara para escanear el código de emparejamiento. No se graba nada.</string>
+    <string name="camera_permission_needed">Duoverse necesita acceso a la cámara para escanear el código de emparejamiento. No se graba nada.</string>
 
     <!-- Home -->
     <string name="home_title">Inicio</string>
@@ -67,10 +67,10 @@
     <string name="settings_about">Acerca de</string>
     <string name="settings_notifications">Notificaciones</string>
     <string name="notifications_title">Mostrar notificaciones en tu PC</string>
-    <string name="notifications_off">NectarLink necesita acceso a las notificaciones para mostrarlas en tu PC.</string>
+    <string name="notifications_off">Duoverse necesita acceso a las notificaciones para mostrarlas en tu PC.</string>
     <string name="notifications_restricted">¿El interruptor aparece atenuado? Abre Información de la aplicación, toca ⋮, selecciona “Permitir ajustes restringidos” y vuelve a intentarlo.</string>
     <string name="action_allow">Permitir</string>
-    <string name="clip_share_label">Enviar con NectarLink</string>
+    <string name="clip_share_label">Enviar con Duoverse</string>
     <string name="process_text_send">Enviar al PC</string>
     <string name="drop_send_to">Suelta para enviar a %1$s</string>
     <string name="drop_send">Suelta para enviar</string>
@@ -85,10 +85,10 @@
     <string name="media_seek">Posición en la pista</string>
     <string name="action_send_files">Enviar archivos</string>
     <string name="action_send_folder">Enviar una carpeta</string>
-    <string name="input_service_label">NectarLink: control desde tu PC</string>
+    <string name="input_service_label">Duoverse: control desde tu PC</string>
     <string name="input_service_description">Permite que el ratón y el teclado de tu PC toquen, deslicen y escriban en este teléfono mientras compartes su pantalla con un PC emparejado o escribes en él desde el PC. No lee nada más.</string>
     <string name="control_title">Usar el ratón y el teclado del PC</string>
-    <string name="control_off">Toca, desliza y escribe desde tu PC mientras se muestra esta pantalla. Activa NectarLink en Accesibilidad.</string>
+    <string name="control_off">Toca, desliza y escribe desde tu PC mientras se muestra esta pantalla. Activa Duoverse en Accesibilidad.</string>
     <string name="control_harmony_blocked">No disponible en HarmonyOS. HarmonyOS no deja que las aplicaciones de Android controlen la pantalla.</string>
     <string name="elevated_harmony_unavailable">Necesita la depuración inalámbrica de Android, que HarmonyOS no ofrece a las aplicaciones de Android.</string>
     <string name="dnd_access_title">No molestar y modo silencio</string>
@@ -96,19 +96,19 @@
     <string name="write_settings_title">Brillo de la pantalla</string>
     <string name="write_settings_off">Permite que tu PC ajuste el brillo de la pantalla de este teléfono.</string>
     <string name="local_network_title">Conectar con tu PC en esta red</string>
-    <string name="local_network_text">Android pide permiso antes de que una aplicación se comunique con los dispositivos de tu red. NectarLink lo necesita para conectar con tu PC.</string>
+    <string name="local_network_text">Android pide permiso antes de que una aplicación se comunique con los dispositivos de tu red. Duoverse lo necesita para conectar con tu PC.</string>
     <string name="channel_elevated">Configuración de depuración inalámbrica</string>
     <string name="elevated_title">Elevated</string>
     <string name="elevated_not_set_up">Control táctil en tiempo real, todas las teclas y controles para silenciar, poner en espera y usar el teclado en las llamadas desde tu PC.</string>
     <string name="elevated_turn_on_wireless">Activar automáticamente la depuración inalámbrica</string>
     <string name="elevated_turn_on_wireless_hint">Elevated la necesita, así que la vuelve a activar cuando la encuentra desactivada, pero solo en redes donde ya ha funcionado. Desactiva esto para activarla tú en Opciones de desarrollador.</string>
-    <string name="elevated_watchdog_title">Volver a abrir NectarLink si el teléfono lo cierra</string>
-    <string name="elevated_watchdog_hint">Mientras Elevated está en marcha, vuelve a iniciar NectarLink si el teléfono lo cierra en segundo plano. Si sales de NectarLink o fuerzas su detención, permanece cerrado.</string>
+    <string name="elevated_watchdog_title">Volver a abrir Duoverse si el teléfono lo cierra</string>
+    <string name="elevated_watchdog_hint">Mientras Elevated está en marcha, vuelve a iniciar Duoverse si el teléfono lo cierra en segundo plano. Si sales de Duoverse o fuerzas su detención, permanece cerrado.</string>
     <string name="elevated_waiting">Esperando la depuración inalámbrica. Actívala en Opciones de desarrollador.</string>
     <string name="elevated_starting">Iniciando…</string>
     <string name="elevated_running">Activado: el ratón y el teclado de tu PC funcionan como una pantalla táctil y un teclado reales.</string>
     <string name="elevated_failed">No se pudo iniciar. Comprueba que la depuración inalámbrica esté activada e inténtalo de nuevo.</string>
-    <string name="elevated_not_paired">El teléfono ha olvidado el emparejamiento de NectarLink. Configúralo de nuevo.</string>
+    <string name="elevated_not_paired">El teléfono ha olvidado el emparejamiento de Duoverse. Configúralo de nuevo.</string>
     <string name="elevated_start_with">Iniciar con</string>
     <string name="elevated_method_wireless">Inalámbrico</string>
 
@@ -116,21 +116,21 @@
     <string name="elevated_set_up">Configurar</string>
     <string name="elevated_root_hint">Este teléfono tiene acceso root, por lo que Elevated puede iniciarse mediante root: sin emparejamiento y con reinicio automático después de reiniciar o al salir de la red Wi-Fi. Recibe los mismos permisos que con la depuración inalámbrica.</string>
     <string name="elevated_running_root">Activado mediante root: el ratón y el teclado de tu PC funcionan como una pantalla táctil y un teclado reales.</string>
-    <string name="elevated_root_failed">No se ha concedido acceso root o tu gestor de root no puede iniciar el componente auxiliar de NectarLink como usuario shell. En KernelSU o APatch, añade primero NectarLink a la lista de superusuarios e inténtalo de nuevo. También puedes configurarlo mediante depuración inalámbrica.</string>
-    <string name="elevated_root_no_groups">Tu gestor de root inició el componente auxiliar de NectarLink como usuario shell, pero sin los grupos del usuario shell, así que no pudo abrir su conexión. Magisk 26 o posterior se los da: actualiza Magisk e inténtalo de nuevo. También puedes configurarlo mediante depuración inalámbrica.</string>
+    <string name="elevated_root_failed">No se ha concedido acceso root o tu gestor de root no puede iniciar el componente auxiliar de Duoverse como usuario shell. En KernelSU o APatch, añade primero Duoverse a la lista de superusuarios e inténtalo de nuevo. También puedes configurarlo mediante depuración inalámbrica.</string>
+    <string name="elevated_root_no_groups">Tu gestor de root inició el componente auxiliar de Duoverse como usuario shell, pero sin los grupos del usuario shell, así que no pudo abrir su conexión. Magisk 26 o posterior se los da: actualiza Magisk e inténtalo de nuevo. También puedes configurarlo mediante depuración inalámbrica.</string>
     <string name="elevated_shizuku_hint">Shizuku está instalado, por lo que Elevated puede iniciarse mediante él: no necesita un emparejamiento propio y sigue funcionando fuera de la red Wi-Fi mientras Shizuku esté activo. Recibe los mismos permisos que con la depuración inalámbrica.</string>
     <string name="elevated_running_shizuku">Activado mediante Shizuku: el ratón y el teclado de tu PC funcionan como una pantalla táctil y un teclado reales.</string>
-    <string name="elevated_shizuku_waiting">Esperando a Shizuku. Inícialo en la aplicación Shizuku y abre NectarLink.</string>
+    <string name="elevated_shizuku_waiting">Esperando a Shizuku. Inícialo en la aplicación Shizuku y abre Duoverse.</string>
     <string name="elevated_shizuku_not_running">Shizuku no está activo. Inícialo en la aplicación Shizuku e inténtalo de nuevo.</string>
-    <string name="elevated_shizuku_denied">Shizuku no ha permitido el acceso a NectarLink. Concédelo en Shizuku (y actualiza Shizuku si es antiguo) e inténtalo de nuevo.</string>
+    <string name="elevated_shizuku_denied">Shizuku no ha permitido el acceso a Duoverse. Concédelo en Shizuku (y actualiza Shizuku si es antiguo) e inténtalo de nuevo.</string>
     <string name="elevated_shizuku_root">Shizuku se ejecuta con root y Elevated solo inicia su componente auxiliar como usuario shell. Inicia Shizuku mediante depuración inalámbrica o usa root.</string>
     <string name="elevated_open_shizuku">Abrir Shizuku</string>
     <string name="elevated_turn_off">Desactivar</string>
     <string name="elevated_try_again">Reintentar</string>
     <string name="elevated_steps_title">Configurar la depuración inalámbrica</string>
-    <string name="elevated_steps">Los códigos únicos en las notificaciones que Android oculta como sensibles también llegan a tu PC.\n\n1. Activa Opciones de desarrollador: en Ajustes › Acerca del teléfono, toca Número de compilación 7 veces.\n2. En Opciones de desarrollador, activa la depuración inalámbrica (con Wi-Fi), ábrela y toca Emparejar dispositivo con código de emparejamiento.\n3. Escribe el código de 6 dígitos en la notificación de NectarLink, sin cerrar el código.</string>
+    <string name="elevated_steps">Los códigos únicos en las notificaciones que Android oculta como sensibles también llegan a tu PC.\n\n1. Activa Opciones de desarrollador: en Ajustes › Acerca del teléfono, toca Número de compilación 7 veces.\n2. En Opciones de desarrollador, activa la depuración inalámbrica (con Wi-Fi), ábrela y toca Emparejar dispositivo con código de emparejamiento.\n3. Escribe el código de 6 dígitos en la notificación de Duoverse, sin cerrar el código.</string>
     <string name="elevated_open_developer">Abrir opciones de desarrollador</string>
-    <string name="elevated_pair_title">Emparejar NectarLink con depuración inalámbrica</string>
+    <string name="elevated_pair_title">Emparejar Duoverse con depuración inalámbrica</string>
     <string name="elevated_pair_text">En Depuración inalámbrica, toca Emparejar dispositivo con código de emparejamiento y escribe el código aquí.</string>
     <string name="elevated_pair_action">Introducir código</string>
     <string name="elevated_pair_collapsed">Desliza esta notificación hacia abajo (en teléfonos Xiaomi, mantenla pulsada) y toca Introducir código.</string>
@@ -138,7 +138,7 @@
     <string name="elevated_pair_hint">Código de emparejamiento de 6 dígitos</string>
     <string name="elevated_pair_type">Escribir en la aplicación</string>
     <string name="elevated_pair_type_code">Escribir el código</string>
-    <string name="elevated_pair_no_reply">No llegó ningún código. Toca Escribir en la aplicación para escribirlo en NectarLink.</string>
+    <string name="elevated_pair_no_reply">No llegó ningún código. Toca Escribir en la aplicación para escribirlo en Duoverse.</string>
     <string name="elevated_pair_beside">Escribe el código de 6 dígitos de Emparejar dispositivo con código de emparejamiento. Ajustes descarta el código cuando queda tapado, así que mantenlo abierto junto a esta ventana: en una tableta, en pantalla dividida.</string>
     <string name="elevated_pair_open_beside">Abrir Ajustes al lado</string>
     <string name="elevated_pair_button">Emparejar</string>
@@ -184,7 +184,7 @@
     <string name="transfer_pause">Pausar</string>
     <string name="transfer_resume">Reanudar</string>
     <string name="transfer_paused_progress">En pausa · %1$s / %2$s</string>
-    <string name="transfer_received_from">De %1$s · en Download/Nectarlink</string>
+    <string name="transfer_received_from">De %1$s · en Download/Duoverse</string>
     <string name="transfer_app_received_from">De %1$s · toca para instalar</string>
     <string name="transfer_install">Instalar</string>
     <string name="transfer_sent_to">Enviado a %1$s</string>
@@ -209,7 +209,7 @@
     <string name="clip_auto_image_too_large_title">Imagen copiada no enviada</string>
     <string name="clip_auto_image_too_large">Las imágenes de más de %1$d MB no se envían automáticamente.</string>
     <string name="clip_image_unreadable">Esa imagen no se puede leer.</string>
-    <string name="clip_image_unsupported">Actualiza NectarLink en %1$s para enviarle imágenes.</string>
+    <string name="clip_image_unsupported">Actualiza Duoverse en %1$s para enviarle imágenes.</string>
     <string name="clip_nothing_shared">No hay texto para enviar.</string>
     <string name="clipboard_history_title">Historial del portapapeles</string>
     <string name="clipboard_history_subtitle">Tus últimos 50 elementos del portapapeles compartidos con tus PC, más los que fijes, guardados cifrados en este teléfono.</string>
@@ -248,22 +248,22 @@
     <string name="clip_image_received_from">Imagen copiada de %1$s</string>
     <string name="clip_image_save_prompt">Toca Guardar para conservar una copia en Fotos</string>
     <string name="settings_clipboard_save_images">Guardar imágenes copiadas automáticamente</string>
-    <string name="settings_clipboard_save_images_hint">Guarda una copia de las imágenes copiadas desde tu PC en Pictures/Nectarlink, para poder compartirlas en cualquier aplicación.</string>
+    <string name="settings_clipboard_save_images_hint">Guarda una copia de las imágenes copiadas desde tu PC en Pictures/Duoverse, para poder compartirlas en cualquier aplicación.</string>
     <string name="background_title">Mantente accesible en segundo plano</string>
-    <string name="background_text">Android está pausando NectarLink para ahorrar batería, por lo que el PC no puede conectar con él. Permite que se ejecute en segundo plano.</string>
+    <string name="background_text">Android está pausando Duoverse para ahorrar batería, por lo que el PC no puede conectar con él. Permite que se ejecute en segundo plano.</string>
     <string name="background_on">Conexión en segundo plano permitida</string>
     <string name="settings_run_in_background">Ejecutar en segundo plano</string>
-    <string name="settings_run_in_background_hint">Mantiene este teléfono accesible desde tu PC. Si lo desactivas, NectarLink solo se conecta mientras está abierto y desaparece la notificación.</string>
+    <string name="settings_run_in_background_hint">Mantiene este teléfono accesible desde tu PC. Si lo desactivas, Duoverse solo se conecta mientras está abierto y desaparece la notificación.</string>
     <string name="home_background_off_title">La conexión en segundo plano está desactivada</string>
-    <string name="home_background_off_text">NectarLink solo se conecta mientras la aplicación está abierta. Actívalo para que tu PC pueda conectar con este teléfono.</string>
+    <string name="home_background_off_text">Duoverse solo se conecta mientras la aplicación está abierta. Actívalo para que tu PC pueda conectar con este teléfono.</string>
     <string name="battery_open_oem_settings">Ajustes de batería</string>
-    <string name="battery_guide_samsung">En Samsung: abre Información de la aplicación › Batería › selecciona Sin restricciones y, en Cuidado del dispositivo › Batería › Límites de uso en segundo plano, asegúrate de que NectarLink nunca se ponga en suspensión.</string>
-    <string name="battery_guide_xiaomi">En Xiaomi / HyperOS / MIUI: activa Inicio automático para NectarLink y, en Información de la aplicación › Ahorro de batería, selecciona Sin restricciones.</string>
+    <string name="battery_guide_samsung">En Samsung: abre Información de la aplicación › Batería › selecciona Sin restricciones y, en Cuidado del dispositivo › Batería › Límites de uso en segundo plano, asegúrate de que Duoverse nunca se ponga en suspensión.</string>
+    <string name="battery_guide_xiaomi">En Xiaomi / HyperOS / MIUI: activa Inicio automático para Duoverse y, en Información de la aplicación › Ahorro de batería, selecciona Sin restricciones.</string>
     <string name="battery_guide_oneplus">En OnePlus / OxygenOS: abre Información de la aplicación › Uso de la batería › activa Permitir actividad en segundo plano y Permitir inicio automático.</string>
     <string name="battery_guide_oppo_realme">En Oppo / Realme: abre Información de la aplicación › Uso de la batería › activa Permitir actividad en segundo plano y Permitir inicio automático.</string>
     <string name="battery_guide_vivo">En Vivo / Funtouch / OriginOS: abre Información de la aplicación › Batería › selecciona Sin restricciones (alto uso de energía en segundo plano) y permite el inicio automático.</string>
-    <string name="battery_guide_huawei">En Huawei / Honor: abre Inicio de aplicaciones (Administrador del teléfono) › desactiva Administrar automáticamente para NectarLink y mantén activados Inicio automático, Inicio secundario y Ejecutar en segundo plano.</string>
-    <string name="battery_guide_transsion">En Infinix / Tecno / itel: abre Información de la aplicación › Batería y elige Sin restricciones; luego abre Ajustes › Batería › Power Consumption Ranking › NectarLink y elige No Restrictions en Power Consumption Behavior Control. Activa también el inicio automático en Phone Master si tu teléfono lo tiene, o añade un widget de NectarLink a la pantalla de inicio.</string>
+    <string name="battery_guide_huawei">En Huawei / Honor: abre Inicio de aplicaciones (Administrador del teléfono) › desactiva Administrar automáticamente para Duoverse y mantén activados Inicio automático, Inicio secundario y Ejecutar en segundo plano.</string>
+    <string name="battery_guide_transsion">En Infinix / Tecno / itel: abre Información de la aplicación › Batería y elige Sin restricciones; luego abre Ajustes › Batería › Power Consumption Ranking › Duoverse y elige No Restrictions en Power Consumption Behavior Control. Activa también el inicio automático en Phone Master si tu teléfono lo tiene, o añade un widget de Duoverse a la pantalla de inicio.</string>
     <string name="battery_guide_pixel">En Pixel: abre Información de la aplicación › Uso de batería de la aplicación › toca Permitir uso en segundo plano y selecciona Sin restricciones.</string>
     <string name="action_manage">Administrar</string>
     <string name="action_app_info">Información de la aplicación</string>
@@ -272,11 +272,11 @@
     <string name="hive_invite_text">Miel sobre carbón o cera cálida, con un panal animado detrás de la aplicación. Puedes cambiarlo cuando quieras en Ajustes.</string>
     <string name="hive_invite_try">Probar Hive</string>
     <string name="hive_invite_dismiss">Ahora no</string>
-    <string name="star_channel">Proyecto NectarLink</string>
-    <string name="star_title">¿Estás disfrutando de NectarLink?</string>
+    <string name="star_channel">Proyecto Duoverse</string>
+    <string name="star_title">¿Estás disfrutando de Duoverse?</string>
     <string name="star_text">Toca para darle una estrella en GitHub. Ayudará a que otras personas lo encuentren.</string>
-    <string name="support_title">Apoyar NectarLink</string>
-    <string name="support_body">NectarLink es gratuito y de código abierto. Si te hace los días un poco más fáciles, puedes ayudar a que siga adelante. ¡Gracias!</string>
+    <string name="support_title">Apoyar Duoverse</string>
+    <string name="support_body">Duoverse es gratuito y de código abierto. Si te hace los días un poco más fáciles, puedes ayudar a que siga adelante. ¡Gracias!</string>
     <string name="support_action">Apoyar</string>
     <string name="settings_comb_motion">Panal animado</string>
     <string name="settings_comb_motion_hint">El panal respira y pulsa. Se queda inmóvil cuando están activados Quitar animaciones o el ahorro de batería.</string>
@@ -285,10 +285,10 @@
     <string name="mode_system">Sistema</string>
     <string name="mode_light">Claro</string>
     <string name="mode_dark">Oscuro</string>
-    <string name="about_version">NectarLink %1$s</string>
+    <string name="about_version">Duoverse %1$s</string>
     <string name="unpair_title">¿Desemparejar %1$s?</string>
     <string name="unpair_text">Ambos dispositivos dejarán de estar emparejados. Puedes volver a emparejarlos cuando quieras.</string>
-    <string name="core_failed">NectarLink no pudo iniciarse: %1$s</string>
+    <string name="core_failed">Duoverse no pudo iniciarse: %1$s</string>
 
     <!-- Actions -->
     <string name="action_pair">Emparejar</string>
@@ -310,32 +310,32 @@
     <string name="action_pair_new">Emparejar otro PC</string>
     <string name="action_refresh">Actualizar</string>
     <string name="action_update">Actualizar</string>
-    <string name="update_title">NectarLink %1$s está disponible</string>
+    <string name="update_title">Duoverse %1$s está disponible</string>
     <string name="update_text">Obtén las últimas mejoras y correcciones.</string>
     <string name="update_downloading">Descargando…</string>
     <string name="update_downloading_progress">Descargando · %1$s de %2$s</string>
     <string name="update_waiting_network">Esperando una conexión. La descarga continúa donde se detuvo.</string>
     <string name="update_installing">Instalando. Es posible que Android te pida confirmación.</string>
-    <string name="update_not_allowed">Permite que NectarLink instale sus actualizaciones. La actualización continuará cuando vuelvas.</string>
+    <string name="update_not_allowed">Permite que Duoverse instale sus actualizaciones. La actualización continuará cuando vuelvas.</string>
     <string name="update_damaged">La descarga estaba dañada y no se instaló. Inténtalo de nuevo.</string>
     <string name="update_offline">No se pudo descargar la actualización. Inténtalo de nuevo cuando estés en línea.</string>
     <string name="update_install_failed">Android no instaló la actualización. Inténtalo de nuevo.</string>
     <string name="update_whats_new">Novedades</string>
     <string name="update_check">Buscar actualizaciones</string>
     <string name="update_checking">Buscando actualizaciones…</string>
-    <string name="update_up_to_date_version">NectarLink %1$s está actualizado.</string>
-    <string name="update_current_version">Tienes NectarLink %1$s.</string>
+    <string name="update_up_to_date_version">Duoverse %1$s está actualizado.</string>
+    <string name="update_current_version">Tienes Duoverse %1$s.</string>
     <string name="update_check_failed">No se pudieron buscar actualizaciones. Comprueba tu conexión a Internet.</string>
-    <string name="update_unverified">No se pudieron buscar actualizaciones: la lista de actualizaciones no estaba firmada por NectarLink. Inténtalo más tarde.</string>
+    <string name="update_unverified">No se pudieron buscar actualizaciones: la lista de actualizaciones no estaba firmada por Duoverse. Inténtalo más tarde.</string>
     <string name="action_lock_pc">Bloquear PC</string>
     <string name="action_unlock_pc">Desbloquear PC</string>
     <string name="pc_unlock_unavailable">Bloquea el PC y vuelve a intentarlo cuando ambos dispositivos estén conectados a la misma red.</string>
-    <string name="pc_unlock_off">El desbloqueo está desactivado para %1$s. Actívalo en NectarLink del PC y en este teléfono.</string>
+    <string name="pc_unlock_off">El desbloqueo está desactivado para %1$s. Actívalo en Duoverse del PC y en este teléfono.</string>
     <string name="pc_unlock_away">Conecta este teléfono a la misma red que %1$s y vuelve a intentarlo.</string>
     <string name="pc_unlock_not_locked">%1$s no está bloqueado, así que no hay nada que desbloquear.</string>
     <string name="pc_unlock_password_first">Inicia sesión una vez en %1$s con tu contraseña. Después de un reinicio, la necesita antes de que este teléfono pueda desbloquearlo.</string>
-    <string name="pc_unlock_not_enrolled">El desbloqueo con este teléfono no está configurado para la cuenta de %1$s. Actívalo en NectarLink del PC.</string>
-    <string name="pc_unlock_not_ready">%1$s no se puede desbloquear desde aquí ahora mismo. Reinicia NectarLink en el PC y vuelve a intentarlo.</string>
+    <string name="pc_unlock_not_enrolled">El desbloqueo con este teléfono no está configurado para la cuenta de %1$s. Actívalo en Duoverse del PC.</string>
+    <string name="pc_unlock_not_ready">%1$s no se puede desbloquear desde aquí ahora mismo. Reinicia Duoverse en el PC y vuelve a intentarlo.</string>
     <string name="pc_unlock_busy">%1$s ya se está desbloqueando. Vuelve a intentarlo en unos segundos.</string>
     <string name="action_sleep_pc">Suspender</string>
     <string name="action_hibernate_pc">Hibernar</string>
@@ -406,12 +406,12 @@
     </plurals>
     <string name="reconnect_forget">Olvidarlas</string>
     <string name="reconnect_give_up_title">Dejar de buscar tras</string>
-    <string name="reconnect_give_up_body">Si ningún PC está disponible durante ese tiempo, el teléfono deja de buscar hasta que cambie la red o abras NectarLink. Con Seguir buscando, nunca deja de buscar.</string>
+    <string name="reconnect_give_up_body">Si ningún PC está disponible durante ese tiempo, el teléfono deja de buscar hasta que cambie la red o abras Duoverse. Con Seguir buscando, nunca deja de buscar.</string>
     <string name="reconnect_give_up_never_stop">Seguir buscando</string>
     <string name="reconnect_give_up_15_min">15 min</string>
     <string name="reconnect_give_up_1_hour">1 hora</string>
     <string name="reconnect_give_up_4_hours">4 horas</string>
-    <string name="notification_stopped_looking">Se dejó de buscar tu PC. Abre NectarLink para buscar de nuevo</string>
+    <string name="notification_stopped_looking">Se dejó de buscar tu PC. Abre Duoverse para buscar de nuevo</string>
     <string name="notification_unknown_network">No se busca tu PC en esta red</string>
     <string name="notification_not_paired">Aún no se ha emparejado con un PC</string>
     <plurals name="transfer_files">
@@ -447,11 +447,11 @@
     <string name="settings_ring_sound_unnamed">el sonido que elegiste</string>
     <string name="settings_ring_sound_picker">Sonido cuando un PC hace sonar este teléfono</string>
     <string name="settings_hide_from_recents">Ocultar de aplicaciones recientes</string>
-    <string name="settings_hide_from_recents_hint">NectarLink no aparece en la pantalla de aplicaciones recientes, así que al borrarla no se cierra por error.</string>
+    <string name="settings_hide_from_recents_hint">Duoverse no aparece en la pantalla de aplicaciones recientes, así que al borrarla no se cierra por error.</string>
     <string name="settings_assist_on_demand">Assist solo mientras un PC usa el teléfono</string>
     <string name="settings_assist_on_demand_hint">Con Elevated, Assist se activa mientras un PC muestra este teléfono o escribe en él, y se desactiva poco después. Para aplicaciones que no se abren con un servicio de accesibilidad activo.</string>
     <string name="settings_assist_always_listed">Mostrar siempre Assist en Accesibilidad de Android</string>
-    <string name="settings_assist_always_listed_hint">Mientras Assist está desactivado, NectarLink lo oculta de Android para que las aplicaciones bancarias no lo vean. Actívalo si NectarLink no aparece en los ajustes de Accesibilidad de Android. Las aplicaciones bancarias también podrán verlo.</string>
+    <string name="settings_assist_always_listed_hint">Mientras Assist está desactivado, Duoverse lo oculta de Android para que las aplicaciones bancarias no lo vean. Actívalo si Duoverse no aparece en los ajustes de Accesibilidad de Android. Las aplicaciones bancarias también podrán verlo.</string>
     <string name="settings_hide_phone_keyboard">Ocultar el teclado del teléfono al escribir desde el PC</string>
     <string name="settings_hide_phone_keyboard_hint">Mantiene oculto el teclado en pantalla mientras un PC escribe en este teléfono y lo vuelve a mostrar en cuanto dejas de escribir. Requiere Assist.</string>
     <string name="settings_touchpad_sensitivity">Velocidad del panel táctil</string>
@@ -517,11 +517,11 @@
     <string name="remote_dictate_no_recognizer">Este teléfono no tiene instalado el reconocimiento de voz.</string>
     <string name="remote_dictate_no_speech">No se ha detectado voz. Toca o mantén pulsado Dictar para intentarlo de nuevo.</string>
     <string name="remote_dictate_error">No se pudo completar el reconocimiento de voz. Toca o mantén pulsado Dictar para intentarlo de nuevo.</string>
-    <string name="remote_dictate_permission_needed">NectarLink necesita acceso al micrófono para dictar en %1$s.</string>
+    <string name="remote_dictate_permission_needed">Duoverse necesita acceso al micrófono para dictar en %1$s.</string>
     <string name="remote_denied_title">Permitir control en %1$s</string>
-    <string name="remote_denied_text">En %1$s, permite el control desde este teléfono en el aviso de NectarLink o en Ajustes › Control › Ratón, teclado y Deck remotos.</string>
+    <string name="remote_denied_text">En %1$s, permite el control desde este teléfono en el aviso de Duoverse o en Ajustes › Control › Ratón, teclado y Deck remotos.</string>
     <string name="remote_offline_text">%1$s no está conectado en este momento.</string>
-    <string name="remote_unsupported_text">Actualiza NectarLink en %1$s para controlarlo desde este teléfono.</string>
+    <string name="remote_unsupported_text">Actualiza Duoverse en %1$s para controlarlo desde este teléfono.</string>
     <string name="remote_slide_next">Siguiente diapositiva</string>
     <string name="remote_slide_prev">Anterior</string>
     <string name="remote_slide_start">Iniciar presentación</string>
@@ -581,7 +581,7 @@
     <string name="screen_controls_monitor">Cambiar de monitor</string>
     <string name="screen_controls_quality">Calidad de transmisión</string>
     <string name="screen_controls_missing_tile">Mosaico de Deck no disponible</string>
-    <string name="screen_controls_update_deck">Actualiza NectarLink en el PC para añadir mosaicos de Deck creados anteriormente.</string>
+    <string name="screen_controls_update_deck">Actualiza Duoverse en el PC para añadir mosaicos de Deck creados anteriormente.</string>
 
     <!-- Voice recorder to PC -->
     <string name="action_record_pc">Grabar</string>
@@ -596,7 +596,7 @@
     <string name="call_audio_notification_text">Hablas y escuchas en el PC.</string>
     <string name="call_audio_back">Volver al teléfono</string>
     <string name="call_audio_lost_title">El sonido de la llamada volvió al teléfono</string>
-    <string name="call_audio_lost_text">Este teléfono dejó de permitir que NectarLink envíe el sonido de la llamada a %1$s, así que esta llamada sigue en el teléfono.</string>
+    <string name="call_audio_lost_text">Este teléfono dejó de permitir que Duoverse envíe el sonido de la llamada a %1$s, así que esta llamada sigue en el teléfono.</string>
     <string name="mic_request_title">%1$s quiere el micrófono de este teléfono</string>
     <string name="mic_request_text">Toca para iniciar. Permanecerá activo hasta que tú o el PC lo detengáis.</string>
     <string name="mic_request_start">Iniciar</string>
@@ -614,10 +614,10 @@
     <string name="unlock_prompt_text">Confirma solo si estás ahora mismo frente a este PC.</string>
     <string name="unlock_pc_toggle">Desbloquear este PC con tu huella</string>
     <string name="unlock_pc_toggle_hint">Actívalo aquí y en el PC. Cada desbloqueo pide tu huella.</string>
-    <string name="unlock_prompt_directly_hint">Para que la huella se pida al momento en lugar de con una notificación que tocar, permite que NectarLink se muestre sobre otras aplicaciones.</string>
+    <string name="unlock_prompt_directly_hint">Para que la huella se pida al momento en lugar de con una notificación que tocar, permite que Duoverse se muestre sobre otras aplicaciones.</string>
     <string name="unlock_prompt_directly_action">Permitir</string>
     <string name="unlock_key_refused_title">No se puede configurar el desbloqueo de %1$s</string>
-    <string name="unlock_key_refused_text">El almacén seguro de claves de este teléfono rechazó la clave, así que no puede desbloquear tu PC. Envía un informe desde NectarLink para que podamos revisarlo.</string>
+    <string name="unlock_key_refused_text">El almacén seguro de claves de este teléfono rechazó la clave, así que no puede desbloquear tu PC. Envía un informe desde Duoverse para que podamos revisarlo.</string>
     <string name="mic_pc_toggle_hint_auto">Activado de forma predeterminada. Este PC puede solicitar el micrófono, que se activa de inmediato.</string>
     <string name="start_without_asking_toggle">Iniciar la cámara y el micrófono sin preguntar</string>
     <string name="start_without_asking_hint">Cuando este PC lo solicite, se activarán de inmediato, sin necesidad de tocar el teléfono. Requiere Elevated. Sin él, el teléfono pedirá permiso como siempre.</string>
@@ -632,7 +632,7 @@
     <string name="recorder_notification_recording">Grabando para %1$s</string>
     <string name="recorder_notification_paused">Grabación en pausa (%1$s)</string>
     <string name="recorder_permission_title">Permitir acceso al micrófono</string>
-    <string name="recorder_permission_text">NectarLink solo usa el micrófono mientras grabas una nota de voz para enviarla a %1$s.</string>
+    <string name="recorder_permission_text">Duoverse solo usa el micrófono mientras grabas una nota de voz para enviarla a %1$s.</string>
     <string name="recorder_allow_mic">Permitir micrófono</string>
     <string name="recorder_offline_hint">Las grabaciones se guardan en este teléfono y se envían automáticamente cuando se conecta %1$s.</string>
     <string name="recorder_status_ready">Listo para grabar y enviar a %1$s</string>
@@ -665,9 +665,9 @@
     <string name="deck_muted">Silenciado</string>
     <string name="deck_live">En directo</string>
     <string name="deck_volume_percent">%1$d%%</string>
-    <string name="deck_empty_page">Aún no hay mosaicos en esta página. Añádelos en NectarLink en %1$s.</string>
+    <string name="deck_empty_page">Aún no hay mosaicos en esta página. Añádelos en Duoverse en %1$s.</string>
     <string name="deck_commands_denied_title">Permitir comandos en %1$s</string>
-    <string name="deck_commands_denied_text">Para ejecutar comandos de shell desde este teléfono, activa “Ejecutar comandos de shell de Deck” para este teléfono en NectarLink › Ajustes › Control en %1$s.</string>
+    <string name="deck_commands_denied_text">Para ejecutar comandos de shell desde este teléfono, activa “Ejecutar comandos de shell de Deck” para este teléfono en Duoverse › Ajustes › Control en %1$s.</string>
     <string name="deck_hint">Personaliza los mosaicos en Deck en %1$s</string>
     <string name="pc_audio_volume">Volumen</string>
     <string name="pc_audio_mute">Silenciar</string>
@@ -706,7 +706,7 @@
     <string name="webcam_request_title">%1$s quiere usar tu cámara</string>
     <string name="webcam_request_text">Toca para abrir los controles de la cámara web e iniciar la transmisión.</string>
     <string name="webcam_permission_title">Permitir acceso a la cámara</string>
-    <string name="webcam_permission_text">NectarLink solo usa la cámara mientras transmites vídeo a %1$s como cámara web.</string>
+    <string name="webcam_permission_text">Duoverse solo usa la cámara mientras transmites vídeo a %1$s como cámara web.</string>
     <string name="webcam_allow_camera">Permitir cámara</string>
     <string name="webcam_status_connecting">Conectando la cámara a %1$s…</string>
     <string name="webcam_status_ready">Listo para transmitir a %1$s</string>
@@ -784,7 +784,7 @@
     <string name="settings_localsend_subtitle">Envía y recibe archivos de dispositivos LocalSend cercanos. Está desactivado de forma predeterminada. Siempre se pide confirmación antes de recibir archivos.</string>
     <string name="localsend_card_title">Dispositivos LocalSend cercanos</string>
     <string name="localsend_card_empty">Aún no se han encontrado dispositivos LocalSend en esta red Wi-Fi.</string>
-    <string name="localsend_card_paired_note">Tus dispositivos emparejados envían a través de NectarLink y no aparecen aquí.</string>
+    <string name="localsend_card_paired_note">Tus dispositivos emparejados envían a través de Duoverse y no aparecen aquí.</string>
     <string name="localsend_nearby_device">Dispositivo cercano</string>
     <string name="action_accept">Aceptar</string>
     <string name="action_decline">Rechazar</string>
@@ -934,7 +934,7 @@
     <string name="widget_choose_pc">Elige un PC</string>
     <string name="widget_power_offline">Las opciones de energía aparecen mientras %1$s está conectado.</string>
     <string name="widget_pc_no_pc">No hay ningún PC emparejado</string>
-    <string name="widget_pc_tap_to_pair">Toca para abrir NectarLink y emparejar un PC</string>
+    <string name="widget_pc_tap_to_pair">Toca para abrir Duoverse y emparejar un PC</string>
     <string name="widget_pc_connected">Conectado</string>
     <string name="widget_pc_offline">Desconectado</string>
     <string name="widget_pc_waking">Despertando…</string>
@@ -949,8 +949,8 @@
 
     <!-- Companion Device Manager proximity wake -->
     <string name="companion_wake_title">Activar cuando el PC esté cerca (dispositivo complementario)</string>
-    <string name="companion_wake_on">Asociado · Android activa NectarLink cuando tu PC está cerca</string>
-    <string name="companion_wake_off">Asocia tu PC para que Android active NectarLink cuando su baliza BLE esté dentro del alcance</string>
+    <string name="companion_wake_on">Asociado · Android activa Duoverse cuando tu PC está cerca</string>
+    <string name="companion_wake_off">Asocia tu PC para que Android active Duoverse cuando su baliza BLE esté dentro del alcance</string>
     <string name="companion_wake_associate">Asociar</string>
 
     <!-- Flick to Send sheet -->
@@ -967,9 +967,9 @@
     <string name="pc_files_downloading">Descargando %1$s…</string>
     <string name="pc_files_saved">%1$s guardado en Descargas</string>
     <string name="pc_files_failed">No se pudo descargar %1$s</string>
-    <string name="pc_files_not_shared">Activa “Tu PC en tu bolsillo” en los ajustes de NectarLink en %1$s.</string>
+    <string name="pc_files_not_shared">Activa “Tu PC en tu bolsillo” en los ajustes de Duoverse en %1$s.</string>
     <string name="pc_files_offline">%1$s no está conectado.</string>
-    <string name="pc_files_update">Actualiza NectarLink en %1$s para explorar sus archivos.</string>
+    <string name="pc_files_update">Actualiza Duoverse en %1$s para explorar sus archivos.</string>
     <string name="pc_files_not_found">Esta carpeta ya no está en %1$s.</string>
     <string name="pc_files_error">No se pudo mostrar el contenido de esta carpeta en %1$s. Inténtalo de nuevo.</string>
     <string name="pc_files_folder_downloads">Descargas</string>
@@ -985,7 +985,7 @@
     <string name="mirror_allow_pc_control">Permitir el control con el ratón del PC</string>
     <string name="action_open_controls">Controles</string>
     <string name="remote_input_requested_title">Tu PC intentó controlar este teléfono</string>
-    <string name="remote_input_requested_text">Activa “NectarLink: control desde tu PC” en Accesibilidad para usar el ratón y el teclado del PC en este teléfono.</string>
+    <string name="remote_input_requested_text">Activa “Duoverse: control desde tu PC” en Accesibilidad para usar el ratón y el teclado del PC en este teléfono.</string>
     <string name="permissions_setup_title">Permisos y configuración (quedan %1$d)</string>
     <string name="permissions_setup_subtitle">Notificaciones, llamadas, mensajes de texto, fotos y acceso en segundo plano</string>
     <string name="permissions_setup_hide">Ocultar la tarjeta de configuración</string>
@@ -1100,10 +1100,10 @@
 
     <string name="walkthrough_perm_access_title">Assist</string>
     <string name="walkthrough_perm_access_does">Controla la pantalla duplicada de tu teléfono desde tu PC con el ratón y el teclado.</string>
-    <string name="walkthrough_perm_access_requires">Android requiere el servicio de accesibilidad de NectarLink o Elevated.</string>
+    <string name="walkthrough_perm_access_requires">Android requiere el servicio de accesibilidad de Duoverse o Elevated.</string>
 
     <string name="walkthrough_pair_title">Emparejar con tu PC</string>
-    <string name="walkthrough_pair_subtitle">Abre NectarLink en tu PC. Escanea su código QR o elige tu PC a continuación.</string>
+    <string name="walkthrough_pair_subtitle">Abre Duoverse en tu PC. Escanea su código QR o elige tu PC a continuación.</string>
     <string name="walkthrough_pair_ready_title">PC emparejado</string>
     <string name="walkthrough_pair_badge_paired">Emparejado</string>
     <string name="walkthrough_pair_device_online">%1$s · Conectado</string>
@@ -1142,7 +1142,7 @@
     <string name="walkthrough_power_elevated_step3">3. Activa la depuración inalámbrica, toca Emparejar dispositivo con código de emparejamiento e introduce el código de 6 dígitos en la notificación.</string>
 
     <string name="walkthrough_done_title">Configuración completa</string>
-    <string name="walkthrough_done_subtitle">NectarLink está listo. Vuelve a abrir este tutorial cuando quieras desde Ajustes › Ayuda e información.</string>
+    <string name="walkthrough_done_subtitle">Duoverse está listo. Vuelve a abrir este tutorial cuando quieras desde Ajustes › Ayuda e información.</string>
     <string name="walkthrough_done_summary_heading">Tu configuración</string>
     <string name="walkthrough_done_paired_label">PC emparejado</string>
     <string name="walkthrough_done_no_pc">Todavía ninguno · puedes emparejarlo en Inicio cuando quieras</string>
@@ -1154,7 +1154,7 @@
     <string name="walkthrough_done_no_permissions">Ninguno concedido todavía</string>
     <string name="walkthrough_done_try_heading">Prueba primero</string>
     <string name="walkthrough_done_try_1">1. Copia texto y toca el recuadro Enviar portapapeles para pegarlo en tu PC.</string>
-    <string name="walkthrough_done_try_2">2. Comparte cualquier archivo o enlace con NectarLink desde el menú Compartir de Android.</string>
+    <string name="walkthrough_done_try_2">2. Comparte cualquier archivo o enlace con Duoverse desde el menú Compartir de Android.</string>
 
     <!-- Features Guide Chrome -->
     <string name="guide_back">Atrás</string>
@@ -1216,12 +1216,12 @@
     <string name="guide_notif_summary">Mira las notificaciones del teléfono en tu PC, descártalas o responde directamente.</string>
     <string name="guide_notif_where">Ajustes › Notificaciones</string>
     <string name="guide_notif_needs">Acceso a notificaciones e interruptor Notificaciones activado para el PC</string>
-    <string name="guide_notif_need_1">Acceso a notificaciones de Android habilitado para NectarLink.</string>
+    <string name="guide_notif_need_1">Acceso a notificaciones de Android habilitado para Duoverse.</string>
     <string name="guide_notif_need_2">En Android 13 o posterior, activa Permitir ajustes restringidos en Información de la aplicación si se instaló desde un archivo.</string>
     <string name="guide_notif_need_3">PC emparejado y conectado.</string>
     <string name="guide_notif_phone_1">Abre Ajustes › Notificaciones y toca Permitir.</string>
-    <string name="guide_notif_phone_2">Activa NectarLink en Acceso a notificaciones de Android.</string>
-    <string name="guide_notif_pc_1">Consulta las notificaciones del teléfono en el centro de notificaciones del PC o en la ventana de NectarLink.</string>
+    <string name="guide_notif_phone_2">Activa Duoverse en Acceso a notificaciones de Android.</string>
+    <string name="guide_notif_pc_1">Consulta las notificaciones del teléfono en el centro de notificaciones del PC o en la ventana de Duoverse.</string>
     <string name="guide_notif_pc_2">Escribe una respuesta en la tarjeta y pulsa Enviar, o descártala para borrarla en ambos dispositivos.</string>
     <string name="guide_notif_opt_1">Permitir/Administrar: abre los ajustes de acceso a notificaciones de Android.</string>
     <string name="guide_notif_opt_2">Notificaciones por PC: controla si un PC emparejado recibe notificaciones.</string>
@@ -1280,7 +1280,7 @@
     <string name="guide_clip_needs">PC emparejado; Elevated para sincronizar automáticamente del teléfono al PC en segundo plano</string>
     <string name="guide_clip_need_1">La sincronización del portapapeles de PC a teléfono y el recuadro Enviar portapapeles funcionan de inmediato.</string>
     <string name="guide_clip_need_2">Elevated añade la sincronización automática del portapapeles del teléfono al PC.</string>
-    <string name="guide_clip_phone_1">Copia texto o una imagen en tu teléfono y luego abre NectarLink o toca el recuadro Enviar portapapeles.</string>
+    <string name="guide_clip_phone_1">Copia texto o una imagen en tu teléfono y luego abre Duoverse o toca el recuadro Enviar portapapeles.</string>
     <string name="guide_clip_phone_2">Toca Historial del portapapeles en Inicio para ver, fijar, copiar o eliminar elementos recientes.</string>
     <string name="guide_clip_pc_1">Copia texto o una imagen en tu PC para enviarlos al portapapeles de tu teléfono.</string>
     <string name="guide_clip_opt_1">Mostrar/Ocultar: oculta o muestra la vista previa del último elemento copiado en Inicio.</string>
@@ -1312,10 +1312,10 @@
     <string name="guide_files_need_1">PC emparejado (los archivos esperan en la cola de envíos hasta 7 días si está desconectado).</string>
     <string name="guide_files_phone_1">En Inicio, toca Enviar archivos o Enviar una carpeta en la tarjeta de tu PC emparejado.</string>
     <string name="guide_files_phone_2">Pausa, reanuda o cancela las transferencias activas en la tarjeta Transferencias de Inicio.</string>
-    <string name="guide_files_pc_1">Arrastra archivos a la ventana de NectarLink o al indicador superior de tu PC.</string>
+    <string name="guide_files_pc_1">Arrastra archivos a la ventana de Duoverse o al indicador superior de tu PC.</string>
     <string name="guide_files_opt_1">Enviar archivos/Enviar una carpeta: transfiere archivos individuales o árboles de carpetas completos.</string>
     <string name="guide_files_opt_2">Pausar/Reanudar: reanuda las transferencias interrumpidas sin volver a enviar los bytes completados.</string>
-    <string name="guide_files_privacy">Los archivos se transmiten a través de QUIC TLS 1.3 con verificación de integridad BLAKE3 en Download/Nectarlink.</string>
+    <string name="guide_files_privacy">Los archivos se transmiten a través de QUIC TLS 1.3 con verificación de integridad BLAKE3 en Download/Duoverse.</string>
     <string name="guide_files_limits">Hasta 5000 archivos por lote.</string>
 
     <!-- 8. Send queue -->
@@ -1334,10 +1334,10 @@
     <!-- 9. Send to PC -->
     <string name="guide_share_title">Enviar a PC</string>
     <string name="guide_share_summary">Comparte enlaces, texto, fotos o documentos desde cualquier aplicación de Android con tu PC mediante el menú Compartir del sistema.</string>
-    <string name="guide_share_where">Menú Compartir de Android › Enviar con NectarLink</string>
+    <string name="guide_share_where">Menú Compartir de Android › Enviar con Duoverse</string>
     <string name="guide_share_needs">PC emparejado</string>
     <string name="guide_share_ext_1">1. Toca Compartir en cualquier navegador, galería o aplicación de documentos de tu teléfono.</string>
-    <string name="guide_share_ext_2">2. Selecciona NectarLink (Enviar con NectarLink o Abrir en PC).</string>
+    <string name="guide_share_ext_2">2. Selecciona Duoverse (Enviar con Duoverse o Abrir en PC).</string>
     <string name="guide_share_need_1">Al menos un PC emparejado.</string>
     <string name="guide_share_phone_1">Comparte cualquier enlace o archivo desde el menú Compartir de Android y elige el PC de destino.</string>
     <string name="guide_share_pc_1">Los enlaces se abren en el navegador predeterminado de tu PC; los archivos se guardan en Descargas.</string>
@@ -1354,7 +1354,7 @@
     <string name="guide_storage_need_2">Explorar el almacenamiento de este teléfono en el Explorador de archivos activado para el PC en Ajustes › Tus dispositivos.</string>
     <string name="guide_storage_phone_1">Concede acceso a todos los archivos o elige carpetas en Ajustes › Archivos y fotos.</string>
     <string name="guide_storage_phone_2">Activa el interruptor de almacenamiento para tu PC en Ajustes › Tus dispositivos.</string>
-    <string name="guide_storage_pc_1">Abre el almacenamiento de tu teléfono desde NectarLink o el Explorador de archivos de Windows en tu PC.</string>
+    <string name="guide_storage_pc_1">Abre el almacenamiento de tu teléfono desde Duoverse o el Explorador de archivos de Windows en tu PC.</string>
     <string name="guide_storage_opt_1">Acceso a todos los archivos/Solo carpetas seleccionadas: comparte el almacenamiento completo o solo las carpetas SAF elegidas.</string>
     <string name="guide_storage_privacy">El acceso al almacenamiento está desactivado de forma predeterminada para cada PC hasta que lo actives.</string>
     <string name="guide_storage_limits">Android bloquea el acceso a los directorios privados de las aplicaciones en /Android/data.</string>
@@ -1366,7 +1366,7 @@
     <string name="guide_pc_files_needs">PC emparejado y conectado con el acceso a archivos activado</string>
     <string name="guide_pc_files_need_1">PC emparejado y conectado que comparta sus carpetas (Tu PC en tu bolsillo).</string>
     <string name="guide_pc_files_phone_1">En Inicio, toca Explorar archivos del PC en la tarjeta del PC emparejado y selecciona un archivo para descargarlo.</string>
-    <string name="guide_pc_files_pc_1">Activa Tu PC en tu bolsillo en los ajustes de NectarLink en el PC.</string>
+    <string name="guide_pc_files_pc_1">Activa Tu PC en tu bolsillo en los ajustes de Duoverse en el PC.</string>
     <string name="guide_pc_files_opt_1">Explorar archivos del PC: navega por las carpetas del PC y descarga archivos en Descargas.</string>
     <string name="guide_pc_files_privacy">Los archivos descargados se guardan localmente en la carpeta Descargas de tu teléfono.</string>
     <string name="guide_pc_files_limits">Requiere que el PC emparejado esté conectado.</string>
@@ -1441,7 +1441,7 @@
     <string name="guide_webcam_needs">Permiso de cámara y PC emparejado y conectado</string>
     <string name="guide_webcam_need_1">Permiso de cámara en Android y un PC emparejado y conectado.</string>
     <string name="guide_webcam_phone_1">En Inicio, toca Cámara web en la tarjeta de tu PC emparejado, elige la resolución y el objetivo, y toca Iniciar cámara web.</string>
-    <string name="guide_webcam_pc_1">Visualiza o graba la transmisión de la cámara en NectarLink en tu PC.</string>
+    <string name="guide_webcam_pc_1">Visualiza o graba la transmisión de la cámara en Duoverse en tu PC.</string>
     <string name="guide_webcam_opt_1">Cambiar de cámara / Linterna / Zoom / Resolución (720p, 1080p, 4K): controles de la cámara durante la transmisión.</string>
     <string name="guide_webcam_privacy">Nunca se inicia sin avisar; muestra una notificación permanente durante la transmisión.</string>
     <string name="guide_webcam_limits">1080p 60 fps y 4K requieren compatibilidad con codificador de hardware y Wi-Fi o USB rápidos.</string>
@@ -1453,7 +1453,7 @@
     <string name="guide_continuity_needs">Permiso de cámara y PC emparejado y conectado</string>
     <string name="guide_continuity_need_1">Permiso de cámara en Android y un PC emparejado y conectado.</string>
     <string name="guide_continuity_phone_1">Toca la notificación o el banner de solicitud, haz una foto o ajusta las esquinas del documento y toca Enviar.</string>
-    <string name="guide_continuity_pc_1">Inicia Hacer foto o Escanear documento desde NectarLink en tu PC.</string>
+    <string name="guide_continuity_pc_1">Inicia Hacer foto o Escanear documento desde Duoverse en tu PC.</string>
     <string name="guide_continuity_opt_1">Ajustar las esquinas/Mejorar documento: recorte de perspectiva y mejora del contraste para escaneos.</string>
     <string name="guide_continuity_privacy">Las capturas se envían solo cuando tocas Usar foto o Enviar escaneo.</string>
     <string name="guide_continuity_limits">Las solicitudes de cámara caducan después de 2 minutos si no se responden.</string>
@@ -1489,7 +1489,7 @@
     <string name="guide_assist_summary">Permite que el ratón y el teclado de tu PC toquen, deslicen y escriban en este teléfono mediante el servicio de accesibilidad.</string>
     <string name="guide_assist_where">Ajustes › Acceso y permisos › Assist</string>
     <string name="guide_assist_needs">Servicio de accesibilidad habilitado</string>
-    <string name="guide_assist_need_1">Servicio de accesibilidad de NectarLink activado en los ajustes de Android.</string>
+    <string name="guide_assist_need_1">Servicio de accesibilidad de Duoverse activado en los ajustes de Android.</string>
     <string name="guide_assist_phone_1">Abre Ajustes › Acceso y permisos y toca Permitir en Assist.</string>
     <string name="guide_assist_pc_1">Haz clic, arrastra, desplázate y escribe dentro de la ventana de duplicación del teléfono en tu PC.</string>
     <string name="guide_assist_opt_1">Dejar de escribir: finaliza la escritura remota con el teclado del PC desde el banner de Inicio.</string>
@@ -1516,7 +1516,7 @@
     <string name="guide_deck_needs">PC emparejado y conectado</string>
     <string name="guide_deck_need_1">PC emparejado y conectado.</string>
     <string name="guide_deck_phone_1">En Inicio, toca Deck en la tarjeta del PC emparejado y después cualquier mosaico para ejecutar su acción.</string>
-    <string name="guide_deck_pc_1">Personaliza las páginas y mosaicos de Deck en NectarLink en tu PC.</string>
+    <string name="guide_deck_pc_1">Personaliza las páginas y mosaicos de Deck en Duoverse en tu PC.</string>
     <string name="guide_deck_opt_1">Pantalla completa: expande la cuadrícula de Deck en la pantalla de tu teléfono.</string>
     <string name="guide_deck_privacy">Los diseños de Deck y las estadísticas del sistema permanecen entre tu teléfono y el PC emparejado.</string>
     <string name="guide_deck_limits">Los mosaicos de comandos de shell requieren que actives Ejecutar comandos de shell de Deck para este teléfono en Ajustes › Control del PC.</string>
@@ -1538,7 +1538,7 @@
     <string name="guide_wake_summary">Activa un PC emparejado en suspensión mediante Wake-on-LAN en tu red local.</string>
     <string name="guide_wake_where">Inicio › Tarjeta del PC emparejado › Activar</string>
     <string name="guide_wake_needs">PC emparejado con Wake-on-LAN activado en la BIOS y en el adaptador de red</string>
-    <string name="guide_wake_need_1">PC emparejado y conectado al menos una vez por la red local para que NectarLink conozca su dirección MAC.</string>
+    <string name="guide_wake_need_1">PC emparejado y conectado al menos una vez por la red local para que Duoverse conozca su dirección MAC.</string>
     <string name="guide_wake_need_2">Wake-on-LAN habilitado en la configuración del adaptador de red de Windows y BIOS/UEFI.</string>
     <string name="guide_wake_phone_1">Cuando el PC emparejado aparezca desconectado en Inicio, toca Activar en su tarjeta.</string>
     <string name="guide_wake_pc_1">Activa la reactivación por paquete Wake-on-LAN en Administrador de dispositivos › Adaptadores de red › Administración de energía.</string>
@@ -1555,7 +1555,7 @@
     <string name="guide_quick_need_2">No molestar y el modo silencioso requieren acceso a No molestar.</string>
     <string name="guide_quick_need_3">El control del brillo del teléfono requiere el permiso de brillo de pantalla o Elevated.</string>
     <string name="guide_quick_phone_1">Usa Hacer sonar el PC, Bloquear PC y Suspender en la tarjeta del PC emparejado en Inicio, o añade el widget Tu PC de un vistazo o Acciones rápidas.</string>
-    <string name="guide_quick_pc_1">Controla No molestar, el timbre, la linterna, el volumen y el brillo del teléfono desde NectarLink en tu PC.</string>
+    <string name="guide_quick_pc_1">Controla No molestar, el timbre, la linterna, el volumen y el brillo del teléfono desde Duoverse en tu PC.</string>
     <string name="guide_quick_opt_1">No molestar / Brillo de pantalla: concédelos en Ajustes › Pantalla y control.</string>
     <string name="guide_quick_privacy">Los comandos se autentican por dispositivo a través de TLS 1.3.</string>
     <string name="guide_quick_limits">El bloqueo y la suspensión del PC se pueden activar o desactivar para cada teléfono en Ajustes › Bloquear, desbloquear y activar del PC.</string>
@@ -1583,7 +1583,7 @@
     <string name="guide_doctor_phone_1">Abre Ajustes › Batería y segundo plano y permite el uso de batería sin restricciones.</string>
     <string name="guide_doctor_phone_2">Sigue la guía de batería del fabricante si tu teléfono restringe las aplicaciones en segundo plano.</string>
     <string name="guide_doctor_pc_1">Abre Diagnóstico de conexión en tu PC para comprobar la latencia del transporte, los puertos y el estado de la conexión.</string>
-    <string name="guide_doctor_opt_1">Activar cuando el PC esté cerca: asocia tu PC para que Android active NectarLink cuando esté dentro del alcance BLE.</string>
+    <string name="guide_doctor_opt_1">Activar cuando el PC esté cerca: asocia tu PC para que Android active Duoverse cuando esté dentro del alcance BLE.</string>
     <string name="guide_doctor_privacy">Los diagnósticos se ejecutan localmente entre tu teléfono y el PC emparejado.</string>
     <string name="guide_doctor_limits">El ahorro de batería de algunos fabricantes debe configurarse en Sin restricciones.</string>
     <string name="pair_link_title">¿Emparejar con %1$s?</string>
@@ -1595,9 +1595,9 @@
     <string name="channel_updates">Actualizaciones</string>
     <string name="channel_update_available">Actualización disponible</string>
     <string name="update_available_text">Toca para abrir y actualizar.</string>
-    <string name="update_ready_title">NectarLink %1$s está listo</string>
+    <string name="update_ready_title">Duoverse %1$s está listo</string>
     <string name="update_ready_text">Toca para instalar la actualización.</string>
-    <string name="update_done_title">NectarLink se ha actualizado a %1$s</string>
+    <string name="update_done_title">Duoverse se ha actualizado a %1$s</string>
     <string name="update_done_text">Toca para abrirlo. Tus PC se reconectarán automáticamente.</string>
     <string name="update_auto_title">Instalar actualizaciones automáticamente</string>
     <string name="update_auto_text">Las nuevas versiones de GitHub se instalan en segundo plano.</string>
@@ -1613,9 +1613,9 @@
 
     <string name="home_guide_title">Guía</string>
     <string name="home_whats_new_guide">Novedades: guía de funciones</string>
-    <string name="home_guide_card_body">Explora todas las funciones de NectarLink, comprueba sus permisos o toca Muéstrame para acceder directamente a sus controles.</string>
+    <string name="home_guide_card_body">Explora todas las funciones de Duoverse, comprueba sus permisos o toca Muéstrame para acceder directamente a sus controles.</string>
     <string name="home_no_pc_paired">Aún no hay ningún PC emparejado</string>
-    <string name="home_no_pc_body">Abre NectarLink en tu PC con Windows, Mac o Linux para emparejarlo mediante código QR o detección local, o vuelve a abrir el tutorial de configuración.</string>
+    <string name="home_no_pc_body">Abre Duoverse en tu PC con Windows, Mac o Linux para emparejarlo mediante código QR o detección local, o vuelve a abrir el tutorial de configuración.</string>
     <string name="home_background_clipboard_title">Portapapeles en segundo plano y control total</string>
     <string name="home_background_clipboard_body">Sincroniza el portapapeles en segundo plano y activa el control táctil mediante la depuración inalámbrica.</string>
     <string name="settings_usb_only_title">Solo USB</string>
@@ -1624,8 +1624,8 @@
     <string name="power_tile_on">Activado</string>
     <string name="power_tile_off">Desactivado</string>
     <string name="power_tile_connected">Conectado</string>
-    <string name="power_tile_state_on">NectarLink está activado</string>
-    <string name="power_tile_state_off">NectarLink está desactivado</string>
+    <string name="power_tile_state_on">Duoverse está activado</string>
+    <string name="power_tile_state_off">Duoverse está desactivado</string>
     <string name="settings_theme_artwork_color">Color de la carátula multimedia</string>
     <string name="settings_mobile_data_body">Mantén la conexión mediante LTE/5G o un servidor de retransmisión cuando estés fuera de la red Wi-Fi. Los servidores de retransmisión ven la dirección IP de tu teléfono.</string>
     <string name="settings_bluetooth_link_title">Bluetooth cuando no hay red</string>
@@ -1707,39 +1707,39 @@
 
     <!-- Pause for banking apps -->
     <string name="banking_title">Pausa para aplicaciones bancarias</string>
-    <string name="banking_text">Algunas aplicaciones bancarias no se abren mientras las opciones de desarrollador, la depuración o un servicio de accesibilidad están activados. Elígelas aquí: NectarLink los desactiva mientras están abiertas y los vuelve a activar al salir.</string>
+    <string name="banking_text">Algunas aplicaciones bancarias no se abren mientras las opciones de desarrollador, la depuración o un servicio de accesibilidad están activados. Elígelas aquí: Duoverse los desactiva mientras están abiertas y los vuelve a activar al salir.</string>
     <plurals name="banking_chosen">
         <item quantity="one">%1$d aplicación seleccionada</item>
         <item quantity="many">%1$d aplicaciones seleccionadas</item>
         <item quantity="other">%1$d aplicaciones seleccionadas</item>
     </plurals>
-    <string name="banking_needs_elevated">Es necesario configurar Elevated una vez para que NectarLink pueda cambiar estos ajustes.</string>
-    <string name="banking_needs_usage">Permite el acceso de uso para que NectarLink pueda detectar cuándo está abierta una aplicación bancaria.</string>
+    <string name="banking_needs_elevated">Es necesario configurar Elevated una vez para que Duoverse pueda cambiar estos ajustes.</string>
+    <string name="banking_needs_usage">Permite el acceso de uso para que Duoverse pueda detectar cuándo está abierta una aplicación bancaria.</string>
     <string name="banking_paused_now">En pausa ahora para una aplicación bancaria.</string>
     <string name="banking_choose">Elegir aplicaciones</string>
     <string name="banking_pick_title">Aplicaciones bancarias</string>
     <string name="banking_search">Buscar aplicaciones</string>
     <string name="banking_shortcut">Añadir acceso directo</string>
-    <string name="banking_shortcut_hint">Muchas aplicaciones bancarias hacen su comprobación al iniciarse, antes de que NectarLink pueda verlas abiertas. Si una no se abre, añade su acceso directo y ábrela desde ahí: NectarLink se pausa primero y después la abre.</string>
-    <string name="banking_needs_background">Ejecutar en segundo plano está desactivado, así que NectarLink no puede ver cuándo se abre una aplicación bancaria, y su acceso directo la abre sin pausar. Actívalo en Batería y segundo plano.</string>
+    <string name="banking_shortcut_hint">Muchas aplicaciones bancarias hacen su comprobación al iniciarse, antes de que Duoverse pueda verlas abiertas. Si una no se abre, añade su acceso directo y ábrela desde ahí: Duoverse se pausa primero y después la abre.</string>
+    <string name="banking_needs_background">Ejecutar en segundo plano está desactivado, así que Duoverse no puede ver cuándo se abre una aplicación bancaria, y su acceso directo la abre sin pausar. Actívalo en Batería y segundo plano.</string>
     <string name="banking_partly_paused">En pausa ahora, pero Android mantuvo activados algunos de estos ajustes, así que una aplicación bancaria aún podría detectarlos.</string>
-    <string name="banking_not_paused">Android no dejó que NectarLink desactivara estos ajustes, así que las aplicaciones bancarias aún los ven. Desactiva a mano las opciones de desarrollador y Assist antes de abrir una.</string>
-    <string name="banking_cant_change">Algunas aplicaciones bancarias también comprueban cosas que NectarLink no puede desactivar, como el root, Shizuku o las aplicaciones instaladas fuera de Play Store.</string>
+    <string name="banking_not_paused">Android no dejó que Duoverse desactivara estos ajustes, así que las aplicaciones bancarias aún los ven. Desactiva a mano las opciones de desarrollador y Assist antes de abrir una.</string>
+    <string name="banking_cant_change">Algunas aplicaciones bancarias también comprueban cosas que Duoverse no puede desactivar, como el root, Shizuku o las aplicaciones instaladas fuera de Play Store.</string>
     <string name="banking_other_accessibility_title">Pausar otros servicios de accesibilidad</string>
     <string name="banking_other_accessibility_text">Opcional. Elige qué servicios de otras aplicaciones pausar mientras esté abierta una aplicación bancaria seleccionada. Elige solo servicios que puedas desactivar con seguridad. Los lectores de pantalla y otros servicios de asistencia siguen activos. Requiere que Elevated esté en funcionamiento y que Ejecutar en segundo plano esté activado.</string>
     <string name="banking_other_accessibility_choose">Elegir servicios</string>
     <string name="banking_other_accessibility_empty">No hay servicios de accesibilidad en este teléfono que se puedan pausar.</string>
     <string name="banking_other_accessibility_none">Ninguno elegido, así que los servicios de otras aplicaciones siguen activos.</string>
     <string name="banking_other_accessibility_chosen">Se desactivan mientras una aplicación bancaria está abierta y se vuelven a activar al salir:</string>
-    <string name="banking_paused_shortcut">Si %1$s sigue sin abrirse, añade su acceso directo en NectarLink, en Pausa para aplicaciones bancarias, y ábrela desde ahí.</string>
+    <string name="banking_paused_shortcut">Si %1$s sigue sin abrirse, añade su acceso directo en Duoverse, en Pausa para aplicaciones bancarias, y ábrela desde ahí.</string>
     <string name="banking_channel">Pausa para aplicaciones bancarias</string>
     <string name="banking_paused_title">En pausa para una aplicación bancaria</string>
-    <string name="banking_paused_text">Las opciones de desarrollador, la depuración y el servicio de accesibilidad de NectarLink están desactivados hasta que salgas de la aplicación bancaria.</string>
+    <string name="banking_paused_text">Las opciones de desarrollador, la depuración y el servicio de accesibilidad de Duoverse están desactivados hasta que salgas de la aplicación bancaria.</string>
     <string name="banking_turn_back_on">Volver a activar</string>
     <string name="banking_assist_offer_title">¿Mantener Assist desactivado hasta que un PC lo necesite?</string>
-    <string name="banking_assist_offer_text">Con «Assist solo mientras un PC usa el teléfono», el servicio de accesibilidad de NectarLink solo está activo mientras tu PC controla este teléfono. Algunas aplicaciones bancarias lo necesitan desactivado para abrirse.</string>
+    <string name="banking_assist_offer_text">Con «Assist solo mientras un PC usa el teléfono», el servicio de accesibilidad de Duoverse solo está activo mientras tu PC controla este teléfono. Algunas aplicaciones bancarias lo necesitan desactivado para abrirse.</string>
     <string name="action_done">Listo</string>
-    <!-- The phone's name as PCs see it when NectarLink runs in another Android profile: "Pixel 9a (Work)". -->
+    <!-- The phone's name as PCs see it when Duoverse runs in another Android profile: "Pixel 9a (Work)". -->
     <string name="device_name_in_profile">%1$s (%2$s)</string>
     <string name="profile_work">Trabajo</string>
     <string name="profile_other">Segundo perfil</string>
@@ -1784,13 +1784,13 @@
     <string name="report_area_files">Archivos y fotos</string>
     <string name="report_area_notifications">Notificaciones</string>
     <string name="report_area_other">Otra cosa</string>
-    <string name="report_other_hint">¿Qué parte de NectarLink?</string>
+    <string name="report_other_hint">¿Qué parte de Duoverse?</string>
     <string name="report_what">¿Qué pasó?</string>
     <string name="report_what_hint">Qué hiciste, qué esperabas y qué pasó en su lugar.</string>
     <string name="report_just_now">Acaba de pasar</string>
     <string name="report_next">Siguiente</string>
     <string name="report_back">Atrás</string>
-    <string name="report_public">Esto es todo lo que lleva el informe. Será público en GitHub. No tiene nombres, mensajes, archivos, números ni direcciones de NectarLink, solo lo que escribiste arriba.</string>
+    <string name="report_public">Esto es todo lo que lleva el informe. Será público en GitHub. No tiene nombres, mensajes, archivos, números ni direcciones de Duoverse, solo lo que escribiste arriba.</string>
     <string name="report_contact_warning">Parece que lo que escribiste tiene una dirección de correo o un número de teléfono. Los informes son públicos, así que vuelve y quítalo, salvo que quieras compartirlo.</string>
     <string name="report_part_devices">Sobre los dispositivos</string>
     <string name="report_part_checks">Comprobaciones</string>
@@ -1804,7 +1804,7 @@
     <string name="report_sending">Enviando el informe</string>
     <string name="report_filed">Enviado. Es el informe #%1$d.</string>
     <string name="report_queued">Enviado. Se registrará en breve.</string>
-    <string name="report_later">NectarLink no pudo contactar con el servicio de informes. Enviará el informe más tarde por sí solo.</string>
+    <string name="report_later">Duoverse no pudo contactar con el servicio de informes. Enviará el informe más tarde por sí solo.</string>
     <string name="report_limited">Hoy han llegado demasiados informes desde esta red. Usa Abrir en GitHub o envíalo mañana.</string>
     <string name="report_failed">No se pudo enviar el informe. Usa Abrir en GitHub en su lugar.</string>
     <string name="report_view">Verlo</string>
@@ -1813,9 +1813,9 @@
     <string name="report_log_request_title">%1$s pide el registro de este teléfono</string>
     <string name="channel_permission_asks">Solicitudes para permitir</string>
     <string name="permission_ask_power_title">%1$s pide un nivel de acceso más alto</string>
-    <string name="permission_ask_power_text">Toca para elegir un nivel de acceso más alto para NectarLink.</string>
+    <string name="permission_ask_power_text">Toca para elegir un nivel de acceso más alto para Duoverse.</string>
     <string name="permission_ask_permission_title">%1$s pide un permiso</string>
-    <string name="permission_ask_permission_text">Toca para ver qué necesita NectarLink y permitirlo.</string>
+    <string name="permission_ask_permission_text">Toca para ver qué necesita Duoverse y permitirlo.</string>
     <string name="permission_ask_allow_title">%1$s te pide que lo permitas</string>
     <string name="permission_ask_allow_text">Toca para ver qué deja hacer este teléfono a ese PC y activa lo que necesita.</string>
     <string name="report_log_request_text">Para un informe de problema que estás haciendo. El registro no tiene nombres, mensajes, archivos, números ni direcciones. Verás el informe completo antes de enviarlo.</string>
@@ -1840,7 +1840,7 @@
     <string name="battery_limits_silent_hint">Sin sonido de 22:00 a 07:00 o mientras el Reloj de escritorio está atenuado.</string>
     <string name="battery_limits_pc">Avisar también en el PC</string>
     <string name="battery_limits_pc_hint">Tus PC también avisan en estos niveles, en lugar de los suyos.</string>
-    <string name="battery_limits_notifications_off">Las notificaciones de NectarLink están desactivadas, así que estos avisos no pueden aparecer.</string>
+    <string name="battery_limits_notifications_off">Las notificaciones de Duoverse están desactivadas, así que estos avisos no pueden aparecer.</string>
     <string name="channel_battery_limits">Límites de batería</string>
     <string name="battery_limit_unplug_title">Desconecta el teléfono</string>
     <string name="battery_limit_unplug_text">Llegó al %1$d%%.</string>
@@ -1850,12 +1850,12 @@
     <string name="report_reply_title">Hay una respuesta a tu informe</string>
     <string name="report_closed_title">Tu informe se cerró</string>
     <string name="crash_card_sent">Gracias, el informe de fallo se envió</string>
-    <string name="crash_card_title">NectarLink se cerró de forma inesperada</string>
+    <string name="crash_card_title">Duoverse se cerró de forma inesperada</string>
     <string name="crash_card_failed">No se pudo enviar el informe de fallo. Usa Ver antes para enviarlo de otra forma.</string>
-    <string name="crash_card_body">Un informe de fallo ayuda a arreglarlo. Se publica como una incidencia pública en GitHub, con la parte de NectarLink donde pasó, las versiones, sistemas y modelos de tus dispositivos, sus comprobaciones y cómo han ido las funciones.</string>
+    <string name="crash_card_body">Un informe de fallo ayuda a arreglarlo. Se publica como una incidencia pública en GitHub, con la parte de Duoverse donde pasó, las versiones, sistemas y modelos de tus dispositivos, sus comprobaciones y cómo han ido las funciones.</string>
     <string name="crash_card_look">Ver antes</string>
     <string name="crash_card_off">No preguntar por cierres inesperados</string>
-    <string name="crash_card_fixed">Este cierre inesperado está corregido en NectarLink %1$s. Actualiza para tener la corrección.</string>
+    <string name="crash_card_fixed">Este cierre inesperado está corregido en Duoverse %1$s. Actualiza para tener la corrección.</string>
     <string name="crash_card_update">Actualizar</string>
     <!-- What's new (#461) -->
     <string name="whats_new_dot">Cambios nuevos</string>
@@ -1880,11 +1880,11 @@
     <string name="community_discord_title">Discord</string>
     <string name="community_discord_body">Nuestro servidor. Haz preguntas, comparte ideas y prueba compilaciones nuevas con otros.</string>
     <string name="community_x_title">𝕏</string>
-    <string name="community_x_body">Sígueme. Publico lo que llegará a NectarLink y otras cosas que hago.</string>
+    <string name="community_x_body">Sígueme. Publico lo que llegará a Duoverse y otras cosas que hago.</string>
     <string name="community_github_title">GitHub</string>
     <string name="community_github_body">Código fuente, incidencias y versiones.</string>
     <string name="community_invite_title">Ven a charlar en Discord</string>
-    <string name="community_invite_text">Preguntas, ideas y compilaciones tempranas, con quienes hacen y usan NectarLink.</string>
+    <string name="community_invite_text">Preguntas, ideas y compilaciones tempranas, con quienes hacen y usan Duoverse.</string>
     <string name="community_invite_join">Unirme a Discord</string>
     <string name="community_invite_later">Ahora no</string>
     <string name="settings_daily_count_title">Enviar un recuento diario</string>
@@ -1909,7 +1909,7 @@
     <string name="report_reply_later">No se pudo enviar. Comprueba la conexión e inténtalo de nuevo.</string>
     <string name="your_reports_title">Tus informes</string>
     <string name="your_reports_check">Buscar respuestas</string>
-    <string name="your_reports_intro">Los informes enviados desde NectarLink se quedan aquí 30 días, con sus respuestas. Puedes responder desde aquí sin una cuenta de GitHub. Las respuestas son públicas en GitHub, como el informe.</string>
+    <string name="your_reports_intro">Los informes enviados desde Duoverse se quedan aquí 30 días, con sus respuestas. Puedes responder desde aquí sin una cuenta de GitHub. Las respuestas son públicas en GitHub, como el informe.</string>
     <string name="your_reports_none">Aún no se han enviado informes desde este teléfono.</string>
     <string name="your_reports_waiting">Esperando a registrarse</string>
     <string name="your_reports_closed">Informe n.º %1$d · cerrado</string>
@@ -1918,7 +1918,7 @@
     <string name="your_reports_on_github">En GitHub</string>
     <string name="your_reports_load_failed">No se pudieron cargar las respuestas. Comprueba la conexión e inténtalo de nuevo.</string>
     <string name="your_reports_no_answers">Aún no hay respuestas. Recibirás una notificación cuando haya una.</string>
-    <string name="your_reports_reply_on_github">Este informe se envió antes de las respuestas desde NectarLink, así que responde en GitHub.</string>
+    <string name="your_reports_reply_on_github">Este informe se envió antes de las respuestas desde Duoverse, así que responde en GitHub.</string>
     <string name="your_reports_reply_sent">Enviado. Ya está en el informe.</string>
     <string name="your_reports_sending">Enviando</string>
     <string name="your_reports_send">Enviar</string>
@@ -1963,7 +1963,7 @@
     <string name="chat_save">Guardar</string>
     <string name="chat_editing">Editando nota</string>
     <string name="chat_offline">Conéctate a %1$s para enviar notas.</string>
-    <string name="chat_too_old">Actualiza NectarLink en %1$s para enviar notas.</string>
+    <string name="chat_too_old">Actualiza Duoverse en %1$s para enviar notas.</string>
     <string name="chat_too_long">Una nota puede tener hasta %1$d caracteres.</string>
     <string name="chat_not_connected">%1$s no está conectado.</string>
     <string name="chat_action_copy">Copiar</string>
@@ -2003,9 +2003,9 @@
     <string name="settings_received_folder_downloads">Descargas de Android</string>
     <string name="settings_received_folder_hint">La aplicación que abre Mostrar en la carpeta, desde la notificación de un archivo recibido o desde Timeline.</string>
     <string name="settings_received_folder_none">Ninguna otra aplicación de este teléfono puede mostrar una carpeta.</string>
-    <string name="app_quit">Salir de NectarLink</string>
-    <string name="app_quit_confirm_title">¿Salir de NectarLink?</string>
-    <string name="app_quit_confirm_text">Tus PC no recibirán llamadas, mensajes ni notificaciones de este teléfono hasta que vuelvas a abrir NectarLink.</string>
+    <string name="app_quit">Salir de Duoverse</string>
+    <string name="app_quit_confirm_title">¿Salir de Duoverse?</string>
+    <string name="app_quit_confirm_text">Tus PC no recibirán llamadas, mensajes ni notificaciones de este teléfono hasta que vuelvas a abrir Duoverse.</string>
     <string name="app_quit_confirm_action">Salir</string>
     <string name="proximity_section_title">Cuando no estás cerca de %1$s</string>
     <string name="proximity_notify_title">Ocultar notificaciones mientras no estoy</string>
@@ -2016,7 +2016,7 @@
     <string name="proximity_clipboard_hint">Tu portapapeles llega a %1$s automáticamente solo mientras este teléfono está cerca. Enviarlo tú mismo sigue funcionando.</string>
     <string name="proximity_level_title">A qué distancia</string>
     <string name="proximity_level_room">En la misma habitación</string>
-    <string name="proximity_level_update_pc">Actualiza NectarLink en el PC para comprobar la proximidad por Bluetooth. Mientras tanto, elige la misma red.</string>
+    <string name="proximity_level_update_pc">Actualiza Duoverse en el PC para comprobar la proximidad por Bluetooth. Mientras tanto, elige la misma red.</string>
     <string name="proximity_level_network">En la misma red</string>
     <string name="proximity_level_desk">En el escritorio</string>
     <string name="proximity_level_pc_no_bluetooth">%1$s no tiene Bluetooth, así que solo se puede comprobar la misma red.</string>
@@ -2142,34 +2142,34 @@
     <string name="pc_mirror_fps">%1$d fps</string>
 
     <string name="disclosure_messages_title">SMS en tu PC</string>
-    <string name="disclosure_messages_text">NectarLink lee los mensajes de texto de este teléfono y los envía a tus PC emparejados mientras están conectados, para que puedas leerlos y responderlos allí. Los mensajes que escribes en un PC se envían desde este teléfono.</string>
+    <string name="disclosure_messages_text">Duoverse lee los mensajes de texto de este teléfono y los envía a tus PC emparejados mientras están conectados, para que puedas leerlos y responderlos allí. Los mensajes que escribes en un PC se envían desde este teléfono.</string>
     <string name="disclosure_calls_title">Llamadas en tu PC</string>
-    <string name="disclosure_calls_text">NectarLink lee quién llama, tu historial de llamadas y el estado de una llamada, y los envía a tus PC emparejados mientras están conectados, para que las llamadas aparezcan allí y puedas contestarlas, colgarlas o hacerlas desde el PC.</string>
+    <string name="disclosure_calls_text">Duoverse lee quién llama, tu historial de llamadas y el estado de una llamada, y los envía a tus PC emparejados mientras están conectados, para que las llamadas aparezcan allí y puedas contestarlas, colgarlas o hacerlas desde el PC.</string>
     <string name="disclosure_contacts_title">Contactos en tu PC</string>
-    <string name="disclosure_contacts_text">NectarLink lee los nombres, números y fotos de tus contactos y los envía a tus PC emparejados, para mostrar quién escribe o llama y elegir a quién escribir o llamar.</string>
+    <string name="disclosure_contacts_text">Duoverse lee los nombres, números y fotos de tus contactos y los envía a tus PC emparejados, para mostrar quién escribe o llama y elegir a quién escribir o llamar.</string>
     <string name="disclosure_photos_title">Fotos en tu PC</string>
-    <string name="disclosure_photos_text">NectarLink lee las fotos y vídeos de este teléfono y los envía a tus PC emparejados, para que puedas verlos y guardarlos allí y ver las capturas nuevas al momento.</string>
+    <string name="disclosure_photos_text">Duoverse lee las fotos y vídeos de este teléfono y los envía a tus PC emparejados, para que puedas verlos y guardarlos allí y ver las capturas nuevas al momento.</string>
     <string name="disclosure_notifications_title">Notificaciones en tu PC</string>
-    <string name="disclosure_notifications_text">NectarLink lee las notificaciones de este teléfono y las envía a tus PC emparejados mientras están conectados, para que aparezcan allí y puedas responderlas o descartarlas desde el PC.</string>
+    <string name="disclosure_notifications_text">Duoverse lee las notificaciones de este teléfono y las envía a tus PC emparejados mientras están conectados, para que aparezcan allí y puedas responderlas o descartarlas desde el PC.</string>
     <string name="disclosure_apps_title">Tus aplicaciones en tu PC</string>
-    <string name="disclosure_apps_text">NectarLink envía los nombres e iconos de las aplicaciones de este teléfono a tus PC emparejados, para que veas de qué aplicación es una notificación, abras aplicaciones desde el PC y las desinstales allí. Con Elevated, incluye las aplicaciones de los perfiles de trabajo y clonados.</string>
+    <string name="disclosure_apps_text">Duoverse envía los nombres e iconos de las aplicaciones de este teléfono a tus PC emparejados, para que veas de qué aplicación es una notificación, abras aplicaciones desde el PC y las desinstales allí. Con Elevated, incluye las aplicaciones de los perfiles de trabajo y clonados.</string>
     <string name="disclosure_control_title">Controla este teléfono desde tu PC</string>
-    <string name="disclosure_control_text">NectarLink usa el servicio de accesibilidad de Android para que un PC emparejado pueda controlar este teléfono: toques, deslizamientos, desplazamiento y escritura con el ratón y el teclado del PC, y la lectura del campo de texto en el que escribes para poner texto allí y pulsar Enviar. Solo actúa según lo que haces en el PC, nunca por su cuenta, y no recopila ni comparte lo que hay en tu pantalla. También oculta el teclado de este teléfono mientras escribes desde el PC, salvo que lo desactives en Ajustes.</string>
-    <string name="disclosure_elevated_text">Elevated da a NectarLink funciones que las aplicaciones normales no tienen. Usa la depuración inalámbrica de este teléfono, o Shizuku o root si los eliges, y solo funciona en este teléfono. Con él, NectarLink puede compartir la pantalla y el sonido sin preguntar cada vez, mostrar el puntero del PC, abrir aplicaciones en sus propias ventanas en el PC, llevar el sonido de las llamadas al PC (nunca se graba), controlar llamadas, activar o desactivar Wi-Fi, Bluetooth, zona Wi-Fi y ubicación, y ajustar el brillo y la rotación. También se da acceso a No molestar y a los ajustes del sistema. Puede leer lo que copias en este teléfono mientras NectarLink está en segundo plano, para enviarlo a tus PC. Solo vuelve a activar la depuración inalámbrica tras un reinicio si lo activas en Ajustes. Elevated lo activas tú y puedes desactivarlo en Ajustes cuando quieras. En Android 13 y versiones anteriores, Android sigue preguntando cada vez que se comparte la pantalla, salvo que Elevated use root.</string>
+    <string name="disclosure_control_text">Duoverse usa el servicio de accesibilidad de Android para que un PC emparejado pueda controlar este teléfono: toques, deslizamientos, desplazamiento y escritura con el ratón y el teclado del PC, y la lectura del campo de texto en el que escribes para poner texto allí y pulsar Enviar. Solo actúa según lo que haces en el PC, nunca por su cuenta, y no recopila ni comparte lo que hay en tu pantalla. También oculta el teclado de este teléfono mientras escribes desde el PC, salvo que lo desactives en Ajustes.</string>
+    <string name="disclosure_elevated_text">Elevated da a Duoverse funciones que las aplicaciones normales no tienen. Usa la depuración inalámbrica de este teléfono, o Shizuku o root si los eliges, y solo funciona en este teléfono. Con él, Duoverse puede compartir la pantalla y el sonido sin preguntar cada vez, mostrar el puntero del PC, abrir aplicaciones en sus propias ventanas en el PC, llevar el sonido de las llamadas al PC (nunca se graba), controlar llamadas, activar o desactivar Wi-Fi, Bluetooth, zona Wi-Fi y ubicación, y ajustar el brillo y la rotación. También se da acceso a No molestar y a los ajustes del sistema. Puede leer lo que copias en este teléfono mientras Duoverse está en segundo plano, para enviarlo a tus PC. Solo vuelve a activar la depuración inalámbrica tras un reinicio si lo activas en Ajustes. Elevated lo activas tú y puedes desactivarlo en Ajustes cuando quieras. En Android 13 y versiones anteriores, Android sigue preguntando cada vez que se comparte la pantalla, salvo que Elevated use root.</string>
     <string name="disclosure_elevated_pause">Si activas Assist solo mientras un PC usa el teléfono o Pausa para aplicaciones bancarias, se da acceso de uso para ver qué aplicación está abierta y desactiva y vuelve a activar su propio servicio de accesibilidad para ellas. Nunca activa uno que hayas desactivado.</string>
     <string name="disclosure_usage_title">Qué aplicación está abierta</string>
-    <string name="disclosure_usage_text">Para pausar mientras una aplicación bancaria está abierta, NectarLink necesita ver qué aplicación está en primer plano. Lo comprueba solo en el teléfono y nunca lo envía a ningún sitio.</string>
+    <string name="disclosure_usage_text">Para pausar mientras una aplicación bancaria está abierta, Duoverse necesita ver qué aplicación está en primer plano. Lo comprueba solo en el teléfono y nunca lo envía a ningún sitio.</string>
     <string name="disclosure_private">Solo va a tus propios dispositivos emparejados, cifrado de extremo a extremo, y nunca a nosotros.</string>
     <string name="disclosure_continue">Continuar</string>
     <string name="disclosure_privacy_policy">Política de privacidad</string>
     <string name="apps_share_off">Los PC emparejados no ven las aplicaciones de este teléfono.</string>
     <string name="apps_share_on">Los PC emparejados ven las aplicaciones de este teléfono.</string>
-    <string name="settings_privacy_body">Qué envía NectarLink, adónde va y qué se queda en tus dispositivos.</string>
+    <string name="settings_privacy_body">Qué envía Duoverse, adónde va y qué se queda en tus dispositivos.</string>
     <string name="confirm_uninstall_title">¿Desinstalar %1$s?</string>
     <string name="confirm_uninstall_text">Lo pidió %1$s. Toca para confirmarlo en este teléfono.</string>
     <string name="confirm_trash_title">¿Mover fotos y vídeos a la papelera?</string>
     <string name="confirm_trash_text">Lo pidió %1$s. Toca para confirmar. Aún podrás restaurarlos desde la papelera.</string>
-    <string name="community_invite_text_play">Preguntas e ideas, con quienes hacen y usan NectarLink.</string>
+    <string name="community_invite_text_play">Preguntas e ideas, con quienes hacen y usan Duoverse.</string>
     <string name="community_discord_body_play">Nuestro servidor. Haz preguntas y comparte ideas con otros.</string>
     <string name="walkthrough_perm_storage_requires_play">Android solo comparte las carpetas que elijas.</string>
     <string name="guide_req_storage_play">Carpetas seleccionadas</string>
@@ -2180,7 +2180,7 @@
     <string name="guide_assist_limits_play">Solo actúa según lo que haces en la ventana del teléfono en tu PC, nunca por su cuenta.</string>
     <string name="report_limited_play">Hoy han llegado demasiados informes desde esta red. Envíalo mañana.</string>
     <string name="report_failed_play">No se pudo enviar el informe. Vuelve a intentarlo dentro de un rato.</string>
-    <string name="elevated_steps_play">1. Activa Opciones de desarrollador: en Ajustes › Acerca del teléfono, toca Número de compilación 7 veces.\n2. En Opciones de desarrollador, activa la depuración inalámbrica (con Wi-Fi), ábrela y toca Emparejar dispositivo con código de emparejamiento.\n3. Escribe el código de 6 dígitos en la notificación de NectarLink, sin cerrar el código.</string>
+    <string name="elevated_steps_play">1. Activa Opciones de desarrollador: en Ajustes › Acerca del teléfono, toca Número de compilación 7 veces.\n2. En Opciones de desarrollador, activa la depuración inalámbrica (con Wi-Fi), ábrela y toca Emparejar dispositivo con código de emparejamiento.\n3. Escribe el código de 6 dígitos en la notificación de Duoverse, sin cerrar el código.</string>
     <string name="report_copied_play">El informe está copiado.</string>
     <string name="settings_section_power">Acceso y permisos</string>
     <string name="settings_section_calls">Llamadas y mensajes</string>
@@ -2201,7 +2201,7 @@
     <string name="settings_needs_none_quiet">%1$s en este teléfono. Nada necesita tu atención.</string>
     <string name="needs_notifications_title">Las notificaciones no llegarán a tu PC</string>
     <string name="needs_notifications_body">El acceso a notificaciones está desactivado</string>
-    <string name="needs_background_title">Android está pausando NectarLink</string>
+    <string name="needs_background_title">Android está pausando Duoverse</string>
     <string name="needs_background_body">Tus PC no pueden conectar con él en segundo plano</string>
     <string name="needs_elevated_title">Elevated se detuvo</string>
     <string name="needs_elevated_body">Hay que iniciarlo de nuevo</string>
@@ -2311,9 +2311,9 @@
     <string name="settings_device_backup">Copia de seguridad</string>
     <string name="backup_pc_toggle">Hacer copia de seguridad de SMS y llamadas en este PC</string>
     <string name="backup_pc_toggle_hint">Desactivado por defecto. Permite que este PC guarde una copia cifrada de tus SMS, MMS e historial de llamadas. Solo los lee: nada cambia en este teléfono.</string>
-    <string name="connection_notifications_text">NectarLink muestra tu conexión, las solicitudes de tu PC y la solicitud del código de emparejamiento en las notificaciones.</string>
+    <string name="connection_notifications_text">Duoverse muestra tu conexión, las solicitudes de tu PC y la solicitud del código de emparejamiento en las notificaciones.</string>
     <string name="clipboard_startup_title">¿Compartir lo último que copiaste al iniciar?</string>
-    <string name="clipboard_startup_text">Cuando NectarLink se inicie o Elevated se vuelva a conectar, ¿enviar el último texto que copiaste a los PC emparejados que comparten el portapapeles? El texto marcado como confidencial se queda en este teléfono.</string>
+    <string name="clipboard_startup_text">Cuando Duoverse se inicie o Elevated se vuelva a conectar, ¿enviar el último texto que copiaste a los PC emparejados que comparten el portapapeles? El texto marcado como confidencial se queda en este teléfono.</string>
     <string name="mirror_request_title_both">¿Compartir tu pantalla y el sonido con %1$s?</string>
     <string name="mirror_request_text_both">El PC recibe tu pantalla y el sonido que se reproduce en este teléfono, no tu micrófono. Toca Detener en la notificación para dejar de compartir.</string>
     <string name="transfer_too_many_picked">Puedes elegir hasta %1$d archivos a la vez. Envíalos en grupos más pequeños o envía una carpeta.</string>

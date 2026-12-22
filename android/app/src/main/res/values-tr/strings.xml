@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <resources>
-    <string name="app_name">NectarLink</string>
+    <string name="app_name">Duoverse</string>
 
     <!-- Pairing -->
     <string name="pair_title">Bilgisayarla eşleştir</string>
     <string name="pair_show_title">Telefon veya tablet eşleştir</string>
-    <string name="pair_show_hint">Diğer telefonunuzda veya tabletinizde NectarLink\'i açın, Eşleştir\'e dokunun ve bu kodu tarayın.</string>
+    <string name="pair_show_hint">Diğer telefonunuzda veya tabletinizde Duoverse\'i açın, Eşleştir\'e dokunun ve bu kodu tarayın.</string>
     <string name="pair_show_qr_desc">Başka bir telefon veya tablet için eşleştirme kodu</string>
     <string name="action_show_code">Bunun yerine telefon veya tablet eşleştir</string>
-    <string name="pair_scan_hint">Bilgisayarınızda NectarLink\'i açın. Kamerayı gösterdiği koda tutun. Başka bir telefon veya tablet kodunu Telefon veya tablet eşleştir bölümünde gösterir.</string>
+    <string name="pair_scan_hint">Bilgisayarınızda Duoverse\'i açın. Kamerayı gösterdiği koda tutun. Başka bir telefon veya tablet kodunu Telefon veya tablet eşleştir bölümünde gösterir.</string>
     <string name="pair_nearby_title">Yakındakiyle eşleştir</string>
-    <string name="pair_nearby_hint">Bilgisayarınızda NectarLink\'i açın ve eşleştirme ekranını açık tutun. Bilgisayarınız burada görünür.</string>
+    <string name="pair_nearby_hint">Bilgisayarınızda Duoverse\'i açın ve eşleştirme ekranını açık tutun. Bilgisayarınız burada görünür.</string>
     <string name="pair_looking">Bilgisayarlar aranıyor…</string>
     <string name="pair_joining">Eşleştiriliyor…</string>
     <string name="pair_connecting">Bağlanılıyor: %1$s…</string>
@@ -24,11 +24,11 @@
     <string name="pair_failed_rejected">Kodlar eşleşmedi, bu yüzden hiçbir şey eşleştirilmedi.</string>
     <string name="pair_failed_declined">Eşleştirme cihazlardan birinde reddedildi.</string>
     <string name="pair_failed_expired">Kodun süresi doldu. Bilgisayarınızda yeni bir kod gösterin.</string>
-    <string name="pair_failed_unreachable">Bilgisayara ulaşılamadı. İkisinin de aynı ağda olduğundan emin olun. Bilgisayar bu telefonu hiç göstermiyorsa bilgisayardaki NectarLink\'te Bağlantı Doktoru\'nu açın.</string>
+    <string name="pair_failed_unreachable">Bilgisayara ulaşılamadı. İkisinin de aynı ağda olduğundan emin olun. Bilgisayar bu telefonu hiç göstermiyorsa bilgisayardaki Duoverse\'te Bağlantı Doktoru\'nu açın.</string>
     <string name="pair_failed_not_pairing">Diğer cihaz eşleşmeye hazır değil. Onun eşleştirme ekranını açın ve yeniden deneyin.</string>
-    <string name="pair_failed_other">Bu bir NectarLink eşleştirme kodu değil veya bir sorun oluştu.</string>
+    <string name="pair_failed_other">Bu bir Duoverse eşleştirme kodu değil veya bir sorun oluştu.</string>
     <string name="your_pc">bilgisayarınız</string>
-    <string name="camera_permission_needed">NectarLink\'in eşleştirme kodunu taramak için kameraya ihtiyacı var. Hiçbir şey kaydedilmez.</string>
+    <string name="camera_permission_needed">Duoverse\'in eşleştirme kodunu taramak için kameraya ihtiyacı var. Hiçbir şey kaydedilmez.</string>
 
     <!-- Home -->
     <string name="home_title">Ana Sayfa</string>
@@ -67,10 +67,10 @@
     <string name="settings_about">Hakkında</string>
     <string name="settings_notifications">Bildirimler</string>
     <string name="notifications_title">Bildirimleri bilgisayarınızda göster</string>
-    <string name="notifications_off">NectarLink\'in bu telefonun bildirimlerini bilgisayarınızda göstermesi için bildirim erişimine ihtiyacı var.</string>
+    <string name="notifications_off">Duoverse\'in bu telefonun bildirimlerini bilgisayarınızda göstermesi için bildirim erişimine ihtiyacı var.</string>
     <string name="notifications_restricted">Anahtar gri mi görünüyor? Uygulama bilgileri\'ni açın, ⋮ simgesine dokunun, “Kısıtlanmış ayarlara izin ver”i seçin ve tekrar deneyin.</string>
     <string name="action_allow">İzin ver</string>
-    <string name="clip_share_label">NectarLink ile gönder</string>
+    <string name="clip_share_label">Duoverse ile gönder</string>
     <string name="process_text_send">Bilgisayara gönder</string>
     <string name="drop_send_to">%1$s cihazına göndermek için bırakın</string>
     <string name="drop_send">Göndermek için bırakın</string>
@@ -85,10 +85,10 @@
     <string name="media_seek">Parçadaki konum</string>
     <string name="action_send_files">Dosya gönder</string>
     <string name="action_send_folder">Klasör gönder</string>
-    <string name="input_service_label">NectarLink: bilgisayarınızdan kontrol</string>
+    <string name="input_service_label">Duoverse: bilgisayarınızdan kontrol</string>
     <string name="input_service_description">Bilgisayarınızın faresi ve klavyesinin, ekranını eşleştirilmiş bir bilgisayarla paylaşırken veya bilgisayardan yazarken bu telefonda dokunmasına, kaydırmasına ve yazmasına izin verir. Başka hiçbir şeyi okumaz.</string>
     <string name="control_title">Bilgisayarınızın fare ve klavyesini kullanın</string>
-    <string name="control_off">Bu ekranı gösterirken bilgisayarınızdan dokunun, kaydırın ve yazın. Erişilebilirlik bölümünde NectarLink\'i açın.</string>
+    <string name="control_off">Bu ekranı gösterirken bilgisayarınızdan dokunun, kaydırın ve yazın. Erişilebilirlik bölümünde Duoverse\'i açın.</string>
     <string name="control_harmony_blocked">HarmonyOS\'ta kullanılamaz. HarmonyOS, Android uygulamalarının ekranı kontrol etmesine izin vermez.</string>
     <string name="elevated_harmony_unavailable">Android\'in Kablosuz hata ayıklama özelliği gerekir. HarmonyOS bunu Android uygulamalarına sunmaz.</string>
     <string name="dnd_access_title">Rahatsız Etmeyin ve sessiz mod</string>
@@ -96,39 +96,39 @@
     <string name="write_settings_title">Ekran parlaklığı</string>
     <string name="write_settings_off">Bilgisayarınızın bu telefonun ekran parlaklığını ayarlamasına izin verin.</string>
     <string name="local_network_title">Bu ağda bilgisayarınıza ulaşın</string>
-    <string name="local_network_text">Android, bir uygulama ağınızdaki cihazlarla iletişim kurmadan önce izin ister. NectarLink\'in bilgisayarınıza ulaşmak için bu izne ihtiyacı var.</string>
+    <string name="local_network_text">Android, bir uygulama ağınızdaki cihazlarla iletişim kurmadan önce izin ister. Duoverse\'in bilgisayarınıza ulaşmak için bu izne ihtiyacı var.</string>
     <string name="channel_elevated">Kablosuz hata ayıklama kurulumu</string>
     <string name="elevated_title">Elevated</string>
     <string name="elevated_not_set_up">Bilgisayarınızdan gerçek zamanlı dokunma, tüm tuşlar ve aramalarda sessize alma, bekletme ve tuş takımı.</string>
     <string name="elevated_turn_on_wireless">Kablosuz hata ayıklamayı kendisi açsın</string>
     <string name="elevated_turn_on_wireless_hint">Elevated buna ihtiyaç duyar, bu yüzden kapalı bulduğunda yeniden açar, ama yalnızca daha önce çalıştığı ağlarda. Geliştirici seçenekleri\'nden kendin açmak için bunu kapat.</string>
-    <string name="elevated_watchdog_title">Telefon kapatırsa NectarLink\'i yeniden başlat</string>
-    <string name="elevated_watchdog_hint">Elevated çalışırken telefon NectarLink\'i arka planda kapatırsa yeniden başlatır. NectarLink\'ten çıkmak veya durmaya zorlamak onu kapalı tutar.</string>
+    <string name="elevated_watchdog_title">Telefon kapatırsa Duoverse\'i yeniden başlat</string>
+    <string name="elevated_watchdog_hint">Elevated çalışırken telefon Duoverse\'i arka planda kapatırsa yeniden başlatır. Duoverse\'ten çıkmak veya durmaya zorlamak onu kapalı tutar.</string>
     <string name="elevated_waiting">Kablosuz hata ayıklama bekleniyor. Geliştirici seçenekleri\'nden açın.</string>
     <string name="elevated_starting">Başlatılıyor…</string>
     <string name="elevated_running">Açık: bilgisayarınızın faresi ve klavyesi gerçek bir dokunmatik ekran ve klavye gibi çalışır.</string>
     <string name="elevated_failed">Başlatılamadı. Kablosuz hata ayıklamanın açık olduğunu kontrol edip tekrar deneyin.</string>
-    <string name="elevated_not_paired">Telefon NectarLink\'in eşleştirmesini unuttu. Yeniden kurun.</string>
+    <string name="elevated_not_paired">Telefon Duoverse\'in eşleştirmesini unuttu. Yeniden kurun.</string>
     <string name="elevated_start_with">Şununla başlat</string>
     <string name="elevated_method_wireless">Kablosuz</string>
     <string name="elevated_set_up">Kur</string>
     <string name="elevated_root_hint">Bu telefon root\'lu, bu yüzden Elevated bunun yerine root üzerinden başlayabilir: eşleştirme gerekmez ve yeniden başlatmadan sonra veya Wi-Fi dışındayken kendiliğinden geri gelir. Kablosuz hata ayıklamadakiyle aynı izinleri alır.</string>
     <string name="elevated_running_root">Açık, root üzerinden: bilgisayarınızın faresi ve klavyesi gerçek bir dokunmatik ekran ve klavye gibi çalışır.</string>
-    <string name="elevated_root_failed">Root izni verilmedi veya root yöneticiniz NectarLink\'in yardımcısını shell kullanıcısı olarak başlatamıyor. KernelSU veya APatch kullanıyorsanız önce NectarLink\'i Süper kullanıcı listesine ekleyin, sonra tekrar deneyin. Ya da Kablosuz hata ayıklama ile kurun.</string>
-    <string name="elevated_root_no_groups">Root yöneticiniz NectarLink\'in yardımcısını shell kullanıcısı olarak başlattı ama shell kullanıcısının grupları olmadan, bu yüzden yardımcı bağlantısını açamadı. Magisk 26 veya daha yenisi bu grupları verir: Magisk\'i güncelleyip tekrar deneyin. Ya da Kablosuz hata ayıklama ile kurun.</string>
+    <string name="elevated_root_failed">Root izni verilmedi veya root yöneticiniz Duoverse\'in yardımcısını shell kullanıcısı olarak başlatamıyor. KernelSU veya APatch kullanıyorsanız önce Duoverse\'i Süper kullanıcı listesine ekleyin, sonra tekrar deneyin. Ya da Kablosuz hata ayıklama ile kurun.</string>
+    <string name="elevated_root_no_groups">Root yöneticiniz Duoverse\'in yardımcısını shell kullanıcısı olarak başlattı ama shell kullanıcısının grupları olmadan, bu yüzden yardımcı bağlantısını açamadı. Magisk 26 veya daha yenisi bu grupları verir: Magisk\'i güncelleyip tekrar deneyin. Ya da Kablosuz hata ayıklama ile kurun.</string>
     <string name="elevated_shizuku_hint">Shizuku yüklü, bu yüzden Elevated onun üzerinden başlayabilir: ayrıca eşleştirme gerekmez ve Shizuku çalıştığı sürece Wi-Fi dışındayken de çalışır. Kablosuz hata ayıklamadakiyle aynı izinleri alır.</string>
     <string name="elevated_running_shizuku">Açık, Shizuku üzerinden: bilgisayarınızın faresi ve klavyesi gerçek bir dokunmatik ekran ve klavye gibi çalışır.</string>
-    <string name="elevated_shizuku_waiting">Shizuku bekleniyor. Shizuku uygulamasından başlatın, sonra NectarLink\'i açın.</string>
+    <string name="elevated_shizuku_waiting">Shizuku bekleniyor. Shizuku uygulamasından başlatın, sonra Duoverse\'i açın.</string>
     <string name="elevated_shizuku_not_running">Shizuku çalışmıyor. Shizuku uygulamasından başlatın, sonra tekrar deneyin.</string>
-    <string name="elevated_shizuku_denied">Shizuku, NectarLink\'e izin vermedi. Shizuku\'da izin verin (Shizuku eskiyse güncelleyin), sonra tekrar deneyin.</string>
+    <string name="elevated_shizuku_denied">Shizuku, Duoverse\'e izin vermedi. Shizuku\'da izin verin (Shizuku eskiyse güncelleyin), sonra tekrar deneyin.</string>
     <string name="elevated_shizuku_root">Shizuku root ile çalışıyor ve Elevated yardımcısını yalnızca shell kullanıcısı olarak başlatır. Shizuku\'yu bunun yerine Kablosuz hata ayıklama ile başlatın ya da root kullanın.</string>
     <string name="elevated_open_shizuku">Shizuku\'yu aç</string>
     <string name="elevated_turn_off">Kapat</string>
     <string name="elevated_try_again">Tekrar dene</string>
     <string name="elevated_steps_title">Kablosuz hata ayıklamayı ayarlayın</string>
-    <string name="elevated_steps">Android\'in hassas olarak gizlediği bildirimlerdeki tek kullanımlık kodlar da bilgisayarınıza ulaşır.\n\n1. Geliştirici seçeneklerini açın: Ayarlar › Telefon hakkında bölümünde Derleme numarası\'na 7 kez dokunun.\n2. Geliştirici seçenekleri\'nde Kablosuz hata ayıklamayı açın (Wi-Fi\'da), içine girin ve Eşleme kodu ile cihazı eşle\'ye dokunun.\n3. Kodu kapatmadan 6 haneli kodu NectarLink\'in bildirimine yazın.</string>
+    <string name="elevated_steps">Android\'in hassas olarak gizlediği bildirimlerdeki tek kullanımlık kodlar da bilgisayarınıza ulaşır.\n\n1. Geliştirici seçeneklerini açın: Ayarlar › Telefon hakkında bölümünde Derleme numarası\'na 7 kez dokunun.\n2. Geliştirici seçenekleri\'nde Kablosuz hata ayıklamayı açın (Wi-Fi\'da), içine girin ve Eşleme kodu ile cihazı eşle\'ye dokunun.\n3. Kodu kapatmadan 6 haneli kodu Duoverse\'in bildirimine yazın.</string>
     <string name="elevated_open_developer">Geliştirici seçeneklerini aç</string>
-    <string name="elevated_pair_title">NectarLink\'i Kablosuz hata ayıklama ile eşleştirin</string>
+    <string name="elevated_pair_title">Duoverse\'i Kablosuz hata ayıklama ile eşleştirin</string>
     <string name="elevated_pair_text">Kablosuz hata ayıklama bölümünde Eşleme kodu ile cihazı eşle\'ye dokunun, ardından kodu buraya yazın.</string>
     <string name="elevated_pair_action">Kodu gir</string>
     <string name="elevated_pair_collapsed">Bu bildirimi aşağı kaydırın (Xiaomi telefonlarda basılı tutun), ardından Kodu gir\'e dokunun.</string>
@@ -136,7 +136,7 @@
     <string name="elevated_pair_hint">6 haneli eşleştirme kodu</string>
     <string name="elevated_pair_type">Uygulamada yaz</string>
     <string name="elevated_pair_type_code">Kodu yaz</string>
-    <string name="elevated_pair_no_reply">Kod gelmedi. NectarLink\'te yazmak için Uygulamada yaz\'a dokunun.</string>
+    <string name="elevated_pair_no_reply">Kod gelmedi. Duoverse\'te yazmak için Uygulamada yaz\'a dokunun.</string>
     <string name="elevated_pair_beside">Eşleme kodu ile cihazı eşle\'de görünen 6 haneli kodu yazın. Ayarlar üstü kapandığında kodu siler, bu yüzden onu bu pencerenin yanında açık tutun: tablette bölünmüş ekranda.</string>
     <string name="elevated_pair_open_beside">Ayarlar\'ı yanda aç</string>
     <string name="elevated_pair_button">Eşleştir</string>
@@ -181,7 +181,7 @@
     <string name="transfer_pause">Duraklat</string>
     <string name="transfer_resume">Sürdür</string>
     <string name="transfer_paused_progress">Duraklatıldı · %1$s / %2$s</string>
-    <string name="transfer_received_from">Kaynak: %1$s · Download/Nectarlink klasöründe</string>
+    <string name="transfer_received_from">Kaynak: %1$s · Download/Duoverse klasöründe</string>
     <string name="transfer_app_received_from">%1$s kaynağından · yüklemek için dokun</string>
     <string name="transfer_install">Yükle</string>
     <string name="transfer_sent_to">%1$s cihazına gönderildi</string>
@@ -206,7 +206,7 @@
     <string name="clip_auto_image_too_large_title">Kopyalanan görüntü gönderilmedi</string>
     <string name="clip_auto_image_too_large">%1$d MB üzerindeki görüntüler otomatik gönderilmez.</string>
     <string name="clip_image_unreadable">Bu görüntü okunamıyor.</string>
-    <string name="clip_image_unsupported">Görüntü göndermek için %1$s cihazındaki NectarLink\'i güncelleyin.</string>
+    <string name="clip_image_unsupported">Görüntü göndermek için %1$s cihazındaki Duoverse\'i güncelleyin.</string>
     <string name="clip_nothing_shared">Gönderilecek metin yok.</string>
     <string name="clipboard_history_title">Pano geçmişi</string>
     <string name="clipboard_history_subtitle">Bilgisayarlarınızla paylaşılan son 50 öğe ve sabitledikleriniz, bu telefonda şifreli olarak saklanır.</string>
@@ -245,22 +245,22 @@
     <string name="clip_image_received_from">%1$s cihazından kopyalanan görsel</string>
     <string name="clip_image_save_prompt">Fotoğraflarda bir kopyasını saklamak için Kaydet seçeneğine dokunun</string>
     <string name="settings_clipboard_save_images">Kopyalanan görselleri otomatik kaydet</string>
-    <string name="settings_clipboard_save_images_hint">Bilgisayardan kopyalanan görsellerin bir kopyasını Pictures/Nectarlink klasöründe saklar, böylece herhangi bir uygulamada paylaşabilirsiniz.</string>
+    <string name="settings_clipboard_save_images_hint">Bilgisayardan kopyalanan görsellerin bir kopyasını Pictures/Duoverse klasöründe saklar, böylece herhangi bir uygulamada paylaşabilirsiniz.</string>
     <string name="background_title">Arka planda ulaşılabilir kalın</string>
-    <string name="background_text">Android pil tasarrufu için NectarLink\'i duraklatıyor, bu yüzden bilgisayarınız ona ulaşamıyor. Arka planda çalışmasına izin verin.</string>
+    <string name="background_text">Android pil tasarrufu için Duoverse\'i duraklatıyor, bu yüzden bilgisayarınız ona ulaşamıyor. Arka planda çalışmasına izin verin.</string>
     <string name="background_on">Arka planda bağlı kalmasına izin verildi</string>
     <string name="settings_run_in_background">Arka planda çalıştır</string>
-    <string name="settings_run_in_background_hint">Bu telefonu bilgisayarınızdan ulaşılabilir tutar. Kapalıyken NectarLink yalnızca açıkken bağlanır ve bildirim kaybolur.</string>
+    <string name="settings_run_in_background_hint">Bu telefonu bilgisayarınızdan ulaşılabilir tutar. Kapalıyken Duoverse yalnızca açıkken bağlanır ve bildirim kaybolur.</string>
     <string name="home_background_off_title">Arka plan bağlantısı kapalı</string>
-    <string name="home_background_off_text">NectarLink yalnızca uygulama açıkken bağlanır. Bu telefonu bilgisayarınızdan ulaşılabilir tutmak için açın.</string>
+    <string name="home_background_off_text">Duoverse yalnızca uygulama açıkken bağlanır. Bu telefonu bilgisayarınızdan ulaşılabilir tutmak için açın.</string>
     <string name="battery_open_oem_settings">Pil ayarları</string>
-    <string name="battery_guide_samsung">Samsung\'da: Uygulama bilgileri › Pil › Kısıtlanmamış\'ı seçin ve Cihaz bakımı › Pil › Arka plan kullanım sınırları bölümünde NectarLink\'in asla uyku moduna alınmadığından emin olun.</string>
-    <string name="battery_guide_xiaomi">Xiaomi / HyperOS / MIUI\'de: NectarLink için Otomatik başlat\'ı açın ve Uygulama bilgileri › Pil tasarrufu bölümünde Kısıtlama yok\'u seçin.</string>
+    <string name="battery_guide_samsung">Samsung\'da: Uygulama bilgileri › Pil › Kısıtlanmamış\'ı seçin ve Cihaz bakımı › Pil › Arka plan kullanım sınırları bölümünde Duoverse\'in asla uyku moduna alınmadığından emin olun.</string>
+    <string name="battery_guide_xiaomi">Xiaomi / HyperOS / MIUI\'de: Duoverse için Otomatik başlat\'ı açın ve Uygulama bilgileri › Pil tasarrufu bölümünde Kısıtlama yok\'u seçin.</string>
     <string name="battery_guide_oneplus">OnePlus / OxygenOS\'ta: Uygulama bilgileri › Pil kullanımı bölümünü açın, Arka plan etkinliğine izin ver ve Otomatik başlatmaya izin ver seçeneklerini açın.</string>
     <string name="battery_guide_oppo_realme">Oppo / Realme\'de: Uygulama bilgileri › Pil kullanımı bölümünü açın, Arka plan etkinliğine izin ver ve Otomatik başlatmaya izin ver seçeneklerini açın.</string>
     <string name="battery_guide_vivo">Vivo / Funtouch / OriginOS\'ta: Uygulama bilgileri › Pil bölümünü açın, Kısıtlanmamış\'ı (Yüksek arka plan güç kullanımı) seçin ve Otomatik başlat\'a izin verin.</string>
-    <string name="battery_guide_huawei">Huawei / Honor\'da: Uygulama başlatma\'yı (Telefon Yöneticisi) açın, NectarLink için Otomatik olarak yönet\'i kapatın ve Otomatik başlatma, İkincil başlatma ve Arka planda çalıştır seçeneklerini açık tutun.</string>
-    <string name="battery_guide_transsion">Infinix / Tecno / itel\'de: Uygulama bilgileri › Pil bölümünü açıp Kısıtlanmamış\'ı seçin, ardından Ayarlar › Pil › Power Consumption Ranking › NectarLink yolunu açıp Power Consumption Behavior Control altında No Restrictions seçeneğini seçin. Telefonunuzda Phone Master varsa orada otomatik başlatmayı da açın veya ana ekranınıza bir NectarLink widget\'ı ekleyin.</string>
+    <string name="battery_guide_huawei">Huawei / Honor\'da: Uygulama başlatma\'yı (Telefon Yöneticisi) açın, Duoverse için Otomatik olarak yönet\'i kapatın ve Otomatik başlatma, İkincil başlatma ve Arka planda çalıştır seçeneklerini açık tutun.</string>
+    <string name="battery_guide_transsion">Infinix / Tecno / itel\'de: Uygulama bilgileri › Pil bölümünü açıp Kısıtlanmamış\'ı seçin, ardından Ayarlar › Pil › Power Consumption Ranking › Duoverse yolunu açıp Power Consumption Behavior Control altında No Restrictions seçeneğini seçin. Telefonunuzda Phone Master varsa orada otomatik başlatmayı da açın veya ana ekranınıza bir Duoverse widget\'ı ekleyin.</string>
     <string name="battery_guide_pixel">Pixel\'de: Uygulama bilgileri › Uygulama pil kullanımı bölümünü açın, Arka plan kullanımına izin ver\'e dokunun ve Kısıtlanmamış\'ı seçin.</string>
     <string name="action_manage">Yönet</string>
     <string name="action_app_info">Uygulama bilgileri</string>
@@ -269,11 +269,11 @@
     <string name="hive_invite_text">Kömür karası üzerinde bal ya da sıcak balmumu tonları, uygulamanın arkasında canlı bir petekle. İstediğiniz zaman Ayarlar\'dan değiştirin.</string>
     <string name="hive_invite_try">Hive\'ı dene</string>
     <string name="hive_invite_dismiss">Şimdi değil</string>
-    <string name="star_channel">NectarLink projesi</string>
-    <string name="star_title">NectarLink\'i beğendin mi?</string>
+    <string name="star_channel">Duoverse projesi</string>
+    <string name="star_title">Duoverse\'i beğendin mi?</string>
     <string name="star_text">GitHub\'da yıldızlamak için dokun. Başkalarının bulmasına yardımcı olur.</string>
-    <string name="support_title">NectarLink\'i destekle</string>
-    <string name="support_body">NectarLink ücretsiz ve açık kaynaklıdır. Günlerini biraz kolaylaştırıyorsa devam etmesine yardım edebilirsin. Teşekkürler!</string>
+    <string name="support_title">Duoverse\'i destekle</string>
+    <string name="support_body">Duoverse ücretsiz ve açık kaynaklıdır. Günlerini biraz kolaylaştırıyorsa devam etmesine yardım edebilirsin. Teşekkürler!</string>
     <string name="support_action">Destekle</string>
     <string name="settings_comb_motion">Hareketli petek</string>
     <string name="settings_comb_motion_hint">Petek nefes alır ve atar. Animasyonları kaldır veya pil tasarrufu açıkken durağan kalır.</string>
@@ -282,10 +282,10 @@
     <string name="mode_system">Sistem</string>
     <string name="mode_light">Açık</string>
     <string name="mode_dark">Koyu</string>
-    <string name="about_version">NectarLink %1$s</string>
+    <string name="about_version">Duoverse %1$s</string>
     <string name="unpair_title">%1$s eşleştirmesi kaldırılsın mı?</string>
     <string name="unpair_text">İki cihaz da birbirini unutur. İstediğiniz zaman yeniden eşleştirebilirsiniz.</string>
-    <string name="core_failed">NectarLink başlatılamadı: %1$s</string>
+    <string name="core_failed">Duoverse başlatılamadı: %1$s</string>
 
     <!-- Actions -->
     <string name="action_pair">Eşleştir</string>
@@ -307,32 +307,32 @@
     <string name="action_pair_new">Başka bir bilgisayar eşleştir</string>
     <string name="action_refresh">Yenile</string>
     <string name="action_update">Güncelle</string>
-    <string name="update_title">NectarLink %1$s kullanılabilir</string>
+    <string name="update_title">Duoverse %1$s kullanılabilir</string>
     <string name="update_text">En son iyileştirmeleri ve düzeltmeleri edinin.</string>
     <string name="update_downloading">İndiriliyor…</string>
     <string name="update_downloading_progress">İndiriliyor · %1$s / %2$s</string>
     <string name="update_waiting_network">Bağlantı bekleniyor. İndirme kaldığı yerden devam eder.</string>
     <string name="update_installing">Kuruluyor. Android onaylamanızı isteyebilir.</string>
-    <string name="update_not_allowed">NectarLink\'in güncellemelerini kurmasına izin verin. Geri döndüğünüzde güncelleme devam eder.</string>
+    <string name="update_not_allowed">Duoverse\'in güncellemelerini kurmasına izin verin. Geri döndüğünüzde güncelleme devam eder.</string>
     <string name="update_damaged">İndirilen dosya bozuk olduğu için kurulmadı. Tekrar deneyin.</string>
     <string name="update_offline">Güncelleme indirilemedi. İnternete bağlandığınızda tekrar deneyin.</string>
     <string name="update_install_failed">Android güncellemeyi kurmadı. Tekrar deneyin.</string>
     <string name="update_whats_new">Yenilikler</string>
     <string name="update_check">Güncellemeleri denetle</string>
     <string name="update_checking">Güncellemeler denetleniyor…</string>
-    <string name="update_up_to_date_version">NectarLink %1$s güncel.</string>
-    <string name="update_current_version">NectarLink %1$s sürümü yüklü.</string>
+    <string name="update_up_to_date_version">Duoverse %1$s güncel.</string>
+    <string name="update_current_version">Duoverse %1$s sürümü yüklü.</string>
     <string name="update_check_failed">Güncellemeler denetlenemedi. İnternet bağlantınızı kontrol edin.</string>
-    <string name="update_unverified">Güncellemeler denetlenemedi: güncelleme listesi NectarLink tarafından imzalanmamış. Daha sonra tekrar deneyin.</string>
+    <string name="update_unverified">Güncellemeler denetlenemedi: güncelleme listesi Duoverse tarafından imzalanmamış. Daha sonra tekrar deneyin.</string>
     <string name="action_lock_pc">Bilgisayarı kilitle</string>
     <string name="action_unlock_pc">Bilgisayarın kilidini aç</string>
     <string name="pc_unlock_unavailable">Bilgisayarı kilitle, ardından iki cihaz da aynı ağa bağlıyken tekrar dene.</string>
-    <string name="pc_unlock_off">%1$s için kilit açma kapalı. Bilgisayardaki ve bu telefondaki NectarLink uygulamasında açın.</string>
+    <string name="pc_unlock_off">%1$s için kilit açma kapalı. Bilgisayardaki ve bu telefondaki Duoverse uygulamasında açın.</string>
     <string name="pc_unlock_away">Bu telefonu %1$s ile aynı ağa bağlayın, ardından tekrar deneyin.</string>
     <string name="pc_unlock_not_locked">%1$s kilitli değil, açılacak bir kilit yok.</string>
     <string name="pc_unlock_password_first">%1$s üzerinde bir kez parolanızla oturum açın. Yeniden başlatmadan sonra bu telefonun kilidi açabilmesi için önce bu gerekir.</string>
-    <string name="pc_unlock_not_enrolled">%1$s üzerindeki hesap için bu telefonla kilit açma ayarlanmamış. Bilgisayardaki NectarLink uygulamasında açın.</string>
-    <string name="pc_unlock_not_ready">Bu telefon şu anda %1$s üzerindeki kilidi açamıyor. Bilgisayarda NectarLink uygulamasını yeniden başlatın, ardından tekrar deneyin.</string>
+    <string name="pc_unlock_not_enrolled">%1$s üzerindeki hesap için bu telefonla kilit açma ayarlanmamış. Bilgisayardaki Duoverse uygulamasında açın.</string>
+    <string name="pc_unlock_not_ready">Bu telefon şu anda %1$s üzerindeki kilidi açamıyor. Bilgisayarda Duoverse uygulamasını yeniden başlatın, ardından tekrar deneyin.</string>
     <string name="pc_unlock_busy">%1$s üzerindeki kilit zaten açılıyor. Birkaç saniye sonra tekrar deneyin.</string>
     <string name="action_sleep_pc">Uyut</string>
     <string name="action_hibernate_pc">Hazırda beklet</string>
@@ -401,12 +401,12 @@
     </plurals>
     <string name="reconnect_forget">Unut</string>
     <string name="reconnect_give_up_title">Aramayı şu süreden sonra bırak</string>
-    <string name="reconnect_give_up_body">Bu süre boyunca hiçbir bilgisayara ulaşılamazsa telefon, ağ değişene ya da NectarLink\'i açana kadar aramayı bırakır. Hiç bırakma seçiliyken aramayı hiç bırakmaz.</string>
+    <string name="reconnect_give_up_body">Bu süre boyunca hiçbir bilgisayara ulaşılamazsa telefon, ağ değişene ya da Duoverse\'i açana kadar aramayı bırakır. Hiç bırakma seçiliyken aramayı hiç bırakmaz.</string>
     <string name="reconnect_give_up_never_stop">Hiç bırakma</string>
     <string name="reconnect_give_up_15_min">15 dk</string>
     <string name="reconnect_give_up_1_hour">1 saat</string>
     <string name="reconnect_give_up_4_hours">4 saat</string>
-    <string name="notification_stopped_looking">Bilgisayarını arama durdu. Yeniden aramak için NectarLink\'i aç</string>
+    <string name="notification_stopped_looking">Bilgisayarını arama durdu. Yeniden aramak için Duoverse\'i aç</string>
     <string name="notification_unknown_network">Bu ağda bilgisayarın aranmıyor</string>
     <string name="notification_not_paired">Henüz bir bilgisayarla eşleştirilmedi</string>
     <plurals name="transfer_files">
@@ -440,11 +440,11 @@
     <string name="settings_ring_sound_unnamed">seçtiğiniz ses</string>
     <string name="settings_ring_sound_picker">Bir bilgisayar bu telefonu çaldırdığında çalan ses</string>
     <string name="settings_hide_from_recents">Son uygulamalardan gizle</string>
-    <string name="settings_hide_from_recents_hint">NectarLink son uygulamalar ekranında görünmez, böylece listeyi temizlemek onu yanlışlıkla kapatmaz.</string>
+    <string name="settings_hide_from_recents_hint">Duoverse son uygulamalar ekranında görünmez, böylece listeyi temizlemek onu yanlışlıkla kapatmaz.</string>
     <string name="settings_assist_on_demand">Assist yalnızca bir bilgisayar telefonu kullanırken</string>
     <string name="settings_assist_on_demand_hint">Elevated ile Assist, bir bilgisayar bu telefonu gösterirken veya ona yazarken açılır ve kısa süre sonra kapanır. Bir erişilebilirlik hizmeti açıkken açılmayan uygulamalar için.</string>
     <string name="settings_assist_always_listed">Assist\'i Android Erişilebilirlik listesinde hep göster</string>
-    <string name="settings_assist_always_listed_hint">Assist kapalıyken NectarLink, bankacılık uygulamaları görmesin diye onu Android\'den gizler. NectarLink, Android\'in Erişilebilirlik ayarlarında görünmüyorsa bunu açın. Bankacılık uygulamaları da onu görebilir.</string>
+    <string name="settings_assist_always_listed_hint">Assist kapalıyken Duoverse, bankacılık uygulamaları görmesin diye onu Android\'den gizler. Duoverse, Android\'in Erişilebilirlik ayarlarında görünmüyorsa bunu açın. Bankacılık uygulamaları da onu görebilir.</string>
     <string name="settings_hide_phone_keyboard">Bilgisayardan yazarken telefon klavyesini gizle</string>
     <string name="settings_hide_phone_keyboard_hint">Bir bilgisayar bu telefona yazarken ekran klavyesini gizli tutar ve yazmayı bıraktığınızda geri getirir. Assist gerekir.</string>
     <string name="settings_touchpad_sensitivity">Dokunmatik yüzey hızı</string>
@@ -510,11 +510,11 @@
     <string name="remote_dictate_no_recognizer">Bu telefonda konuşma tanıma yüklü değil.</string>
     <string name="remote_dictate_no_speech">Hiçbir şey algılanmadı. Tekrar denemek için Dikte et\'e dokunun veya basılı tutun.</string>
     <string name="remote_dictate_error">Konuşma tanıma tamamlanamadı. Tekrar denemek için Dikte et\'e dokunun veya basılı tutun.</string>
-    <string name="remote_dictate_permission_needed">NectarLink\'in %1$s cihazına dikte edebilmesi için mikrofon erişimine ihtiyacı var.</string>
+    <string name="remote_dictate_permission_needed">Duoverse\'in %1$s cihazına dikte edebilmesi için mikrofon erişimine ihtiyacı var.</string>
     <string name="remote_denied_title">%1$s üzerinde kontrole izin verin</string>
-    <string name="remote_denied_text">%1$s üzerinde, NectarLink\'in sorduğu pencerede veya Ayarlar › Kontrol › Uzaktan fare, klavye ve Deck bölümünde bu telefondan kontrole izin verin.</string>
+    <string name="remote_denied_text">%1$s üzerinde, Duoverse\'in sorduğu pencerede veya Ayarlar › Kontrol › Uzaktan fare, klavye ve Deck bölümünde bu telefondan kontrole izin verin.</string>
     <string name="remote_offline_text">%1$s şu anda bağlı değil.</string>
-    <string name="remote_unsupported_text">Bu telefondan kontrol etmek için %1$s cihazındaki NectarLink\'i güncelleyin.</string>
+    <string name="remote_unsupported_text">Bu telefondan kontrol etmek için %1$s cihazındaki Duoverse\'i güncelleyin.</string>
     <string name="remote_slide_next">Sonraki slayt</string>
     <string name="remote_slide_prev">Önceki</string>
     <string name="remote_slide_start">Gösteriyi başlat</string>
@@ -574,7 +574,7 @@
     <string name="screen_controls_monitor">Monitörü değiştir</string>
     <string name="screen_controls_quality">Yayın kalitesi</string>
     <string name="screen_controls_missing_tile">Deck kutucuğu kullanılamıyor</string>
-    <string name="screen_controls_update_deck">Önceden oluşturulan Deck kutucuklarını eklemek için bilgisayardaki NectarLink uygulamasını güncelleyin.</string>
+    <string name="screen_controls_update_deck">Önceden oluşturulan Deck kutucuklarını eklemek için bilgisayardaki Duoverse uygulamasını güncelleyin.</string>
 
     <!-- Voice recorder to PC -->
     <string name="action_record_pc">Kaydet</string>
@@ -589,7 +589,7 @@
     <string name="call_audio_notification_text">Bilgisayardan konuşup dinliyorsunuz.</string>
     <string name="call_audio_back">Telefona geri al</string>
     <string name="call_audio_lost_title">Arama sesi telefona geri döndü</string>
-    <string name="call_audio_lost_text">Bu telefon NectarLink\'in arama sesini %1$s cihazına göndermesine artık izin vermiyor, bu yüzden bu arama telefonda kalıyor.</string>
+    <string name="call_audio_lost_text">Bu telefon Duoverse\'in arama sesini %1$s cihazına göndermesine artık izin vermiyor, bu yüzden bu arama telefonda kalıyor.</string>
     <string name="mic_request_title">%1$s bu telefonun mikrofonunu istiyor</string>
     <string name="mic_request_text">Başlatmak için dokunun. Siz veya bilgisayar durdurana kadar açık kalır.</string>
     <string name="mic_request_start">Başlat</string>
@@ -607,10 +607,10 @@
     <string name="unlock_prompt_text">Yalnızca şu anda bu bilgisayarın başındaysanız onaylayın.</string>
     <string name="unlock_pc_toggle">Bu bilgisayarın kilidini parmak izinizle açın</string>
     <string name="unlock_pc_toggle_hint">Burada ve bilgisayarda açın. Her kilit açma parmak izinizi ister.</string>
-    <string name="unlock_prompt_directly_hint">Dokunulacak bir bildirim yerine parmak izi isteminin hemen açılması için NectarLink\'in diğer uygulamaların üzerinde gösterilmesine izin verin.</string>
+    <string name="unlock_prompt_directly_hint">Dokunulacak bir bildirim yerine parmak izi isteminin hemen açılması için Duoverse\'in diğer uygulamaların üzerinde gösterilmesine izin verin.</string>
     <string name="unlock_prompt_directly_action">İzin ver</string>
     <string name="unlock_key_refused_title">%1$s kilidini açma ayarlanamıyor</string>
-    <string name="unlock_key_refused_text">Bu telefonun güvenli anahtar deposu anahtarı reddetti, bu yüzden telefon bilgisayarınızın kilidini açamaz. İnceleyebilmemiz için NectarLink üzerinden bir rapor gönderin.</string>
+    <string name="unlock_key_refused_text">Bu telefonun güvenli anahtar deposu anahtarı reddetti, bu yüzden telefon bilgisayarınızın kilidini açamaz. İnceleyebilmemiz için Duoverse üzerinden bir rapor gönderin.</string>
     <string name="mic_pc_toggle_hint_auto">Varsayılan olarak açık. Bu bilgisayar mikrofonu isteyebilir ve mikrofon hemen açılır.</string>
     <string name="start_without_asking_toggle">Kamerayı ve mikrofonu sormadan başlat</string>
     <string name="start_without_asking_hint">Bu bilgisayar istediğinde telefona dokunmadan hemen açılırlar. Elevated gerekir. Elevated olmadan telefon her zamanki gibi sorar.</string>
@@ -625,7 +625,7 @@
     <string name="recorder_notification_recording">%1$s için kaydediliyor</string>
     <string name="recorder_notification_paused">Kayıt duraklatıldı (%1$s)</string>
     <string name="recorder_permission_title">Mikrofon erişimine izin verin</string>
-    <string name="recorder_permission_text">NectarLink mikrofonu yalnızca %1$s cihazına göndermek üzere sesli not kaydederken kullanır.</string>
+    <string name="recorder_permission_text">Duoverse mikrofonu yalnızca %1$s cihazına göndermek üzere sesli not kaydederken kullanır.</string>
     <string name="recorder_allow_mic">Mikrofona izin ver</string>
     <string name="recorder_offline_hint">Kayıtlar bu telefona kaydedilir ve %1$s bağlandığında otomatik olarak gönderilir.</string>
     <string name="recorder_status_ready">%1$s için kayda hazır</string>
@@ -657,9 +657,9 @@
     <string name="deck_muted">Sessiz</string>
     <string name="deck_live">Canlı</string>
     <string name="deck_volume_percent">%%%1$d</string>
-    <string name="deck_empty_page">Bu sayfada henüz kutucuk yok. %1$s üzerindeki NectarLink\'ten kutucuk ekleyin.</string>
+    <string name="deck_empty_page">Bu sayfada henüz kutucuk yok. %1$s üzerindeki Duoverse\'ten kutucuk ekleyin.</string>
     <string name="deck_commands_denied_title">%1$s üzerinde komutlara izin verin</string>
-    <string name="deck_commands_denied_text">Bu telefondan kabuk komutları çalıştırmak için %1$s üzerinde NectarLink › Ayarlar › Kontrol bölümünde bu telefon için “Deck kabuk komutlarını çalıştır” seçeneğini açın.</string>
+    <string name="deck_commands_denied_text">Bu telefondan kabuk komutları çalıştırmak için %1$s üzerinde Duoverse › Ayarlar › Kontrol bölümünde bu telefon için “Deck kabuk komutlarını çalıştır” seçeneğini açın.</string>
     <string name="deck_hint">Kutucukları %1$s üzerindeki Deck\'ten özelleştirin</string>
     <string name="pc_audio_volume">Ses düzeyi</string>
     <string name="pc_audio_mute">Sesi kapat</string>
@@ -698,7 +698,7 @@
     <string name="webcam_request_title">%1$s kameranızı kullanmak istiyor</string>
     <string name="webcam_request_text">Web kamerası kontrollerini açıp aktarımı başlatmak için dokunun.</string>
     <string name="webcam_permission_title">Kamera erişimine izin verin</string>
-    <string name="webcam_permission_text">NectarLink kamerayı yalnızca %1$s cihazına web kamerası olarak görüntü aktarırken kullanır.</string>
+    <string name="webcam_permission_text">Duoverse kamerayı yalnızca %1$s cihazına web kamerası olarak görüntü aktarırken kullanır.</string>
     <string name="webcam_allow_camera">Kameraya izin ver</string>
     <string name="webcam_status_connecting">Kamera %1$s cihazına bağlanıyor…</string>
     <string name="webcam_status_ready">%1$s cihazına aktarmaya hazır</string>
@@ -775,7 +775,7 @@
     <string name="settings_localsend_subtitle">Yakındaki LocalSend cihazlarıyla dosya gönderip alın. Varsayılan olarak kapalı. Gelen dosyalar için her zaman önce sorulur.</string>
     <string name="localsend_card_title">Yakındaki LocalSend cihazları</string>
     <string name="localsend_card_empty">Bu Wi-Fi ağında henüz LocalSend cihazı bulunamadı.</string>
-    <string name="localsend_card_paired_note">Eşleştirilmiş cihazlarınız NectarLink üzerinden gönderir ve burada listelenmez.</string>
+    <string name="localsend_card_paired_note">Eşleştirilmiş cihazlarınız Duoverse üzerinden gönderir ve burada listelenmez.</string>
     <string name="localsend_nearby_device">Yakındaki cihaz</string>
     <string name="action_accept">Kabul et</string>
     <string name="action_decline">Reddet</string>
@@ -925,7 +925,7 @@
     <string name="widget_choose_pc">Bir bilgisayar seç</string>
     <string name="widget_power_offline">Güç seçenekleri %1$s bağlıyken görünür.</string>
     <string name="widget_pc_no_pc">Eşleştirilmiş bilgisayar yok</string>
-    <string name="widget_pc_tap_to_pair">NectarLink\'i açıp bir bilgisayar eşleştirmek için dokunun</string>
+    <string name="widget_pc_tap_to_pair">Duoverse\'i açıp bir bilgisayar eşleştirmek için dokunun</string>
     <string name="widget_pc_connected">Bağlı</string>
     <string name="widget_pc_offline">Çevrimdışı</string>
     <string name="widget_pc_waking">Uyandırılıyor…</string>
@@ -940,8 +940,8 @@
 
     <!-- Companion Device Manager proximity wake -->
     <string name="companion_wake_title">Bilgisayar yakındayken uyandır (Companion Device)</string>
-    <string name="companion_wake_on">İlişkilendirildi · bilgisayarınız yakındayken Android NectarLink\'i uyandırır</string>
-    <string name="companion_wake_off">BLE işareti menzile girdiğinde Android\'in NectarLink\'i uyandırması için bilgisayarınızı ilişkilendirin</string>
+    <string name="companion_wake_on">İlişkilendirildi · bilgisayarınız yakındayken Android Duoverse\'i uyandırır</string>
+    <string name="companion_wake_off">BLE işareti menzile girdiğinde Android\'in Duoverse\'i uyandırması için bilgisayarınızı ilişkilendirin</string>
     <string name="companion_wake_associate">İlişkilendir</string>
 
     <!-- Flick to Send sheet -->
@@ -958,9 +958,9 @@
     <string name="pc_files_downloading">İndiriliyor: %1$s…</string>
     <string name="pc_files_saved">%1$s, İndirilenler klasörüne kaydedildi</string>
     <string name="pc_files_failed">%1$s indirilemedi</string>
-    <string name="pc_files_not_shared">%1$s üzerindeki NectarLink Ayarları\'nda “Bilgisayarınız cebinizde” seçeneğini açın.</string>
+    <string name="pc_files_not_shared">%1$s üzerindeki Duoverse Ayarları\'nda “Bilgisayarınız cebinizde” seçeneğini açın.</string>
     <string name="pc_files_offline">%1$s bağlı değil.</string>
-    <string name="pc_files_update">Dosyalarına göz atmak için %1$s üzerindeki NectarLink\'i güncelleyin.</string>
+    <string name="pc_files_update">Dosyalarına göz atmak için %1$s üzerindeki Duoverse\'i güncelleyin.</string>
     <string name="pc_files_not_found">Bu klasör artık %1$s üzerinde değil.</string>
     <string name="pc_files_error">Bu klasör %1$s üzerinde listelenemedi. Tekrar deneyin.</string>
     <string name="pc_files_folder_downloads">İndirilenler</string>
@@ -976,7 +976,7 @@
     <string name="mirror_allow_pc_control">Bilgisayar faresiyle kontrole izin ver</string>
     <string name="action_open_controls">Kontroller</string>
     <string name="remote_input_requested_title">Bilgisayarınız bu telefonu kontrol etmeye çalıştı</string>
-    <string name="remote_input_requested_text">Bilgisayarınızın fare ve klavyesini bu telefonda kullanmak için Erişilebilirlik bölümünde “NectarLink: bilgisayarınızdan kontrol” seçeneğini açın.</string>
+    <string name="remote_input_requested_text">Bilgisayarınızın fare ve klavyesini bu telefonda kullanmak için Erişilebilirlik bölümünde “Duoverse: bilgisayarınızdan kontrol” seçeneğini açın.</string>
     <string name="permissions_setup_title">İzinler ve kurulum (%1$d kaldı)</string>
     <string name="permissions_setup_subtitle">Bildirimler, aramalar, mesajlar, fotoğraflar ve arka plan erişimi</string>
     <string name="permissions_setup_hide">Kurulum kartını gizle</string>
@@ -1090,10 +1090,10 @@
 
     <string name="walkthrough_perm_access_title">Assist</string>
     <string name="walkthrough_perm_access_does">Yansıtılan telefon ekranınızı bilgisayarınızdan fare ve klavyeyle kontrol edin.</string>
-    <string name="walkthrough_perm_access_requires">Android, NectarLink Erişilebilirlik hizmetini veya Elevated modunu gerektirir.</string>
+    <string name="walkthrough_perm_access_requires">Android, Duoverse Erişilebilirlik hizmetini veya Elevated modunu gerektirir.</string>
 
     <string name="walkthrough_pair_title">Bilgisayarınızla eşleştirin</string>
-    <string name="walkthrough_pair_subtitle">Bilgisayarınızda NectarLink\'i açın. QR kodunu tarayın veya aşağıdan bilgisayarınızı seçin.</string>
+    <string name="walkthrough_pair_subtitle">Bilgisayarınızda Duoverse\'i açın. QR kodunu tarayın veya aşağıdan bilgisayarınızı seçin.</string>
     <string name="walkthrough_pair_ready_title">Eşleştirilmiş bilgisayar</string>
     <string name="walkthrough_pair_badge_paired">Eşleştirildi</string>
     <string name="walkthrough_pair_device_online">%1$s · Bağlı</string>
@@ -1132,7 +1132,7 @@
     <string name="walkthrough_power_elevated_step3">3. Kablosuz hata ayıklamayı açın, Eşleme kodu ile cihazı eşle\'ye dokunun ve 6 haneli kodu bildirime girin.</string>
 
     <string name="walkthrough_done_title">Kurulum tamamlandı</string>
-    <string name="walkthrough_done_subtitle">NectarLink hazır. Bu rehberi istediğiniz zaman Ayarlar › Yardım ve hakkında bölümünden yeniden açabilirsiniz.</string>
+    <string name="walkthrough_done_subtitle">Duoverse hazır. Bu rehberi istediğiniz zaman Ayarlar › Yardım ve hakkında bölümünden yeniden açabilirsiniz.</string>
     <string name="walkthrough_done_summary_heading">Kurulumunuz</string>
     <string name="walkthrough_done_paired_label">Eşleştirilmiş bilgisayar</string>
     <string name="walkthrough_done_no_pc">Henüz yok · istediğiniz zaman Ana Sayfa\'dan eşleştirin</string>
@@ -1144,7 +1144,7 @@
     <string name="walkthrough_done_no_permissions">Henüz izin verilmedi</string>
     <string name="walkthrough_done_try_heading">İlk önce deneyin</string>
     <string name="walkthrough_done_try_1">1. Metin kopyalayın ve bilgisayarınızda yapıştırmak için Panoyu gönder kutucuğuna dokunun.</string>
-    <string name="walkthrough_done_try_2">2. Android Paylaş menüsünden herhangi bir dosya veya bağlantıyı NectarLink\'e paylaşın.</string>
+    <string name="walkthrough_done_try_2">2. Android Paylaş menüsünden herhangi bir dosya veya bağlantıyı Duoverse\'e paylaşın.</string>
 
     <!-- Features Guide Chrome -->
     <string name="guide_back">Geri</string>
@@ -1206,12 +1206,12 @@
     <string name="guide_notif_summary">Telefon bildirimlerini bilgisayarınızda görün, kapatın veya doğrudan yanıtlayın.</string>
     <string name="guide_notif_where">Ayarlar › Bildirimler</string>
     <string name="guide_notif_needs">Bildirim erişimi, bilgisayar için Bildirimler anahtarı açık</string>
-    <string name="guide_notif_need_1">NectarLink için Android Bildirim erişimi etkin.</string>
+    <string name="guide_notif_need_1">Duoverse için Android Bildirim erişimi etkin.</string>
     <string name="guide_notif_need_2">Android 13 ve üzerinde, uygulama dosyadan kurulduysa Uygulama bilgileri\'nde Kısıtlanmış ayarlara izin ver etkin.</string>
     <string name="guide_notif_need_3">Bilgisayar eşleştirilmiş ve çevrimiçi.</string>
     <string name="guide_notif_phone_1">Ayarlar › Bildirimler\'i açın ve İzin ver\'e dokunun.</string>
-    <string name="guide_notif_phone_2">Android Bildirim erişimi bölümünde NectarLink\'i açın.</string>
-    <string name="guide_notif_pc_1">Telefon bildirimlerini bilgisayarın bildirim merkezinde veya NectarLink penceresinde görüntüleyin.</string>
+    <string name="guide_notif_phone_2">Android Bildirim erişimi bölümünde Duoverse\'i açın.</string>
+    <string name="guide_notif_pc_1">Telefon bildirimlerini bilgisayarın bildirim merkezinde veya Duoverse penceresinde görüntüleyin.</string>
     <string name="guide_notif_pc_2">Kartta bir yanıt yazıp Gönder\'e basın veya her iki cihazda da temizlemek için kapatın.</string>
     <string name="guide_notif_opt_1">İzin ver / Yönet: Android Bildirim erişimi ayarlarını açar.</string>
     <string name="guide_notif_opt_2">Bilgisayar başına Bildirimler anahtarı: Eşleştirilmiş bir bilgisayarın bildirim alıp almayacağını belirler.</string>
@@ -1270,7 +1270,7 @@
     <string name="guide_clip_needs">Eşleştirilmiş bilgisayar; telefondan bilgisayara otomatik arka plan eşitlemesi için Elevated</string>
     <string name="guide_clip_need_1">Bilgisayardan telefona pano eşitleme ve Panoyu gönder kutucuğu ek kurulum olmadan çalışır.</string>
     <string name="guide_clip_need_2">Elevated, telefondan bilgisayara otomatik pano eşitlemeyi ekler.</string>
-    <string name="guide_clip_phone_1">Telefonunuzda metin veya görüntü kopyalayın, ardından NectarLink\'i açın veya Panoyu gönder kutucuğuna dokunun.</string>
+    <string name="guide_clip_phone_1">Telefonunuzda metin veya görüntü kopyalayın, ardından Duoverse\'i açın veya Panoyu gönder kutucuğuna dokunun.</string>
     <string name="guide_clip_phone_2">Son öğeleri görüntülemek, sabitlemek, kopyalamak veya silmek için Ana Sayfa\'da Pano geçmişi\'ne dokunun.</string>
     <string name="guide_clip_pc_1">Telefonunuzun panosuna göndermek için bilgisayarınızda metin veya görüntü kopyalayın.</string>
     <string name="guide_clip_opt_1">Göster / Gizle: Ana Sayfa\'daki son pano önizlemesini gizler veya gösterir.</string>
@@ -1302,10 +1302,10 @@
     <string name="guide_files_need_1">Eşleştirilmiş bilgisayar (çevrimdışıyken dosyalar Gönderim kuyruğunda en fazla 7 gün bekler).</string>
     <string name="guide_files_phone_1">Ana Sayfa\'da eşleştirilmiş bilgisayar kartınızdaki Dosya gönder veya Klasör gönder\'e dokunun.</string>
     <string name="guide_files_phone_2">Ana Sayfa\'daki Aktarımlar kartından etkin aktarımları duraklatın, sürdürün veya iptal edin.</string>
-    <string name="guide_files_pc_1">Dosyaları bilgisayarınızdaki NectarLink penceresine veya ekranın üst kenarındaki Island\'a sürükleyin.</string>
+    <string name="guide_files_pc_1">Dosyaları bilgisayarınızdaki Duoverse penceresine veya ekranın üst kenarındaki Island\'a sürükleyin.</string>
     <string name="guide_files_opt_1">Dosya gönder / Klasör gönder: Tek tek dosyaları veya klasör ağaçlarının tamamını aktarır.</string>
     <string name="guide_files_opt_2">Duraklat / Sürdür: Yarıda kalan aktarımları, tamamlanmış baytları yeniden göndermeden sürdürür.</string>
-    <string name="guide_files_privacy">Dosyalar QUIC TLS 1.3 üzerinden BLAKE3 bütünlük doğrulamasıyla Download/Nectarlink klasörüne aktarılır.</string>
+    <string name="guide_files_privacy">Dosyalar QUIC TLS 1.3 üzerinden BLAKE3 bütünlük doğrulamasıyla Download/Duoverse klasörüne aktarılır.</string>
     <string name="guide_files_limits">Tek seferde en fazla 5.000 dosya.</string>
 
     <!-- 8. Send queue -->
@@ -1324,10 +1324,10 @@
     <!-- 9. Send to PC -->
     <string name="guide_share_title">Bilgisayara gönder</string>
     <string name="guide_share_summary">Herhangi bir Android uygulamasından bağlantı, metin, fotoğraf veya belgeleri sistemin Paylaş menüsüyle bilgisayarınıza paylaşın.</string>
-    <string name="guide_share_where">Android Paylaş menüsü › NectarLink ile gönder</string>
+    <string name="guide_share_where">Android Paylaş menüsü › Duoverse ile gönder</string>
     <string name="guide_share_needs">Eşleştirilmiş bilgisayar</string>
     <string name="guide_share_ext_1">1. Telefonunuzdaki herhangi bir tarayıcı, galeri veya belge uygulamasında Paylaş\'a dokunun.</string>
-    <string name="guide_share_ext_2">2. NectarLink\'i seçin (NectarLink ile gönder veya Bilgisayarda aç).</string>
+    <string name="guide_share_ext_2">2. Duoverse\'i seçin (Duoverse ile gönder veya Bilgisayarda aç).</string>
     <string name="guide_share_need_1">En az bir eşleştirilmiş bilgisayar.</string>
     <string name="guide_share_phone_1">Android Paylaş menüsünden herhangi bir bağlantı veya dosyayı paylaşın ve hedef bilgisayarınızı seçin.</string>
     <string name="guide_share_pc_1">Bağlantılar bilgisayarınızın varsayılan tarayıcısında açılır; dosyalar İndirilenler\'e kaydedilir.</string>
@@ -1344,7 +1344,7 @@
     <string name="guide_storage_need_2">Ayarlar › Cihazlarınız bölümünde bilgisayar için Bu telefonun depolama alanına Dosya Gezgini\'nden göz at etkin.</string>
     <string name="guide_storage_phone_1">Ayarlar › Dosyalar ve fotoğraflar bölümünde Tüm dosyalara erişim izni verin veya klasör seçin.</string>
     <string name="guide_storage_phone_2">Ayarlar › Cihazlarınız bölümünde bilgisayarınız için depolama anahtarını açın.</string>
-    <string name="guide_storage_pc_1">Telefon depolama alanınızı bilgisayarınızda NectarLink\'ten veya Windows Dosya Gezgini\'nden açın.</string>
+    <string name="guide_storage_pc_1">Telefon depolama alanınızı bilgisayarınızda Duoverse\'ten veya Windows Dosya Gezgini\'nden açın.</string>
     <string name="guide_storage_opt_1">Tüm dosyalara erişim / Yalnızca seçili klasörler: Tüm depolamayı veya yalnızca seçilen SAF klasörlerini paylaşın.</string>
     <string name="guide_storage_privacy">Depolamaya göz atma, siz açana kadar her bilgisayar için varsayılan olarak kapalıdır.</string>
     <string name="guide_storage_limits">Android, /Android/data içindeki özel uygulama dizinlerine erişimi engeller.</string>
@@ -1356,7 +1356,7 @@
     <string name="guide_pc_files_needs">Depolama paylaşımı etkin, çevrimiçi eşleştirilmiş bilgisayar</string>
     <string name="guide_pc_files_need_1">Klasörlerini paylaşan (Bilgisayarınız cebinizde) çevrimiçi eşleştirilmiş bilgisayar.</string>
     <string name="guide_pc_files_phone_1">Ana Sayfa\'da eşleştirilmiş bilgisayar kartınızdaki Bilgisayar dosyalarına göz at\'a dokunun ve indirmek için herhangi bir dosyaya dokunun.</string>
-    <string name="guide_pc_files_pc_1">Bilgisayarınızdaki NectarLink Ayarları\'nda Bilgisayarınız cebinizde seçeneğini açın.</string>
+    <string name="guide_pc_files_pc_1">Bilgisayarınızdaki Duoverse Ayarları\'nda Bilgisayarınız cebinizde seçeneğini açın.</string>
     <string name="guide_pc_files_opt_1">Bilgisayar dosyalarına göz at paneli: Bilgisayar klasörlerinde gezinin ve dosyaları İndirilenler\'e indirin.</string>
     <string name="guide_pc_files_privacy">İndirilen dosyalar yerel olarak telefonunuzun İndirilenler klasörüne kaydedilir.</string>
     <string name="guide_pc_files_limits">Eşleştirilmiş bilgisayarın çevrimiçi olması gerekir.</string>
@@ -1431,7 +1431,7 @@
     <string name="guide_webcam_needs">Kamera izni, çevrimiçi eşleştirilmiş bilgisayar</string>
     <string name="guide_webcam_need_1">Android\'de Kamera izni ve çevrimiçi eşleştirilmiş bilgisayar.</string>
     <string name="guide_webcam_phone_1">Ana Sayfa\'da eşleştirilmiş bilgisayar kartınızdaki Web kamerası\'na dokunun, çözünürlüğü ve lensi seçin, ardından Web kamerasını başlat\'a dokunun.</string>
-    <string name="guide_webcam_pc_1">Canlı kamera akışını bilgisayarınızdaki NectarLink\'te görüntüleyin veya kaydedin.</string>
+    <string name="guide_webcam_pc_1">Canlı kamera akışını bilgisayarınızdaki Duoverse\'te görüntüleyin veya kaydedin.</string>
     <string name="guide_webcam_opt_1">Kamerayı çevir / Fener / Yakınlaştırma / Çözünürlük (720p, 1080p, 4K): Canlı kamera kontrolleri.</string>
     <string name="guide_webcam_privacy">Asla sessizce başlamaz; aktarım sırasında sürekli bir bildirim gösterir.</string>
     <string name="guide_webcam_limits">1080p 60 fps ve 4K, donanım kodlayıcı desteği ve hızlı Wi-Fi veya USB gerektirir.</string>
@@ -1443,7 +1443,7 @@
     <string name="guide_continuity_needs">Kamera izni, çevrimiçi eşleştirilmiş bilgisayar</string>
     <string name="guide_continuity_need_1">Android\'de Kamera izni ve çevrimiçi eşleştirilmiş bilgisayar.</string>
     <string name="guide_continuity_phone_1">İstek bildirimine veya şeride dokunun, fotoğraf çekin veya belge köşelerini ayarlayın, ardından Gönder\'e dokunun.</string>
-    <string name="guide_continuity_pc_1">Bilgisayarınızdaki NectarLink\'ten Fotoğraf çek veya Belge tara\'yı başlatın.</string>
+    <string name="guide_continuity_pc_1">Bilgisayarınızdaki Duoverse\'ten Fotoğraf çek veya Belge tara\'yı başlatın.</string>
     <string name="guide_continuity_opt_1">Köşeleri ayarla / Belgeyi iyileştir: Taramalar için perspektif kırpma ve kontrast iyileştirme.</string>
     <string name="guide_continuity_privacy">Çekimler yalnızca Fotoğrafı kullan veya Taramayı gönder\'e dokunduğunuzda gönderilir.</string>
     <string name="guide_continuity_limits">Kamera istekleri yanıtlanmazsa 2 dakika sonra sona erer.</string>
@@ -1479,7 +1479,7 @@
     <string name="guide_assist_summary">Bilgisayarınızın fare ve klavyesinin, Erişilebilirlik hizmetini kullanarak bu telefonda dokunmasına, kaydırmasına ve yazmasına izin verin.</string>
     <string name="guide_assist_where">Ayarlar › Güç ve izinler › Assist</string>
     <string name="guide_assist_needs">Erişilebilirlik hizmeti etkin</string>
-    <string name="guide_assist_need_1">Android Ayarları\'nda NectarLink Erişilebilirlik hizmeti etkin.</string>
+    <string name="guide_assist_need_1">Android Ayarları\'nda Duoverse Erişilebilirlik hizmeti etkin.</string>
     <string name="guide_assist_phone_1">Ayarlar › Güç ve izinler\'i açın ve Assist altında İzin ver\'e dokunun.</string>
     <string name="guide_assist_pc_1">Bilgisayarınızdaki telefon yansıtma penceresinde tıklayın, sürükleyin, kaydırın ve yazın.</string>
     <string name="guide_assist_opt_1">Yazmayı durdur: Bilgisayardan uzaktan klavye yazmayı Ana Sayfa\'daki şeritten sonlandırır.</string>
@@ -1506,7 +1506,7 @@
     <string name="guide_deck_needs">Çevrimiçi eşleştirilmiş bilgisayar</string>
     <string name="guide_deck_need_1">Çevrimiçi eşleştirilmiş bilgisayar.</string>
     <string name="guide_deck_phone_1">Ana Sayfa\'da eşleştirilmiş bilgisayar kartınızdaki Deck\'e dokunun ve eylemini tetiklemek için herhangi bir kutucuğa dokunun.</string>
-    <string name="guide_deck_pc_1">Deck sayfalarını ve kutucuklarını bilgisayarınızdaki NectarLink\'te özelleştirin.</string>
+    <string name="guide_deck_pc_1">Deck sayfalarını ve kutucuklarını bilgisayarınızdaki Duoverse\'te özelleştirin.</string>
     <string name="guide_deck_opt_1">Tam ekran: Deck ızgarasını telefon ekranınızın tamamına yayar.</string>
     <string name="guide_deck_privacy">Deck düzenleri ve sistem istatistikleri telefonunuz ile eşleştirilmiş bilgisayarınız arasında kalır.</string>
     <string name="guide_deck_limits">Kabuk komutu kutucukları, bilgisayardaki Ayarlar › Kontrol bölümünde bu telefon için Deck kabuk komutlarını çalıştır seçeneğinin açık olmasını gerektirir.</string>
@@ -1528,7 +1528,7 @@
     <string name="guide_wake_summary">Uyku modundaki eşleştirilmiş bir bilgisayarı yerel ağınız üzerinden Wake-on-LAN ile uyandırın.</string>
     <string name="guide_wake_where">Ana Sayfa › Eşleştirilmiş bilgisayar kartı › Uyandır</string>
     <string name="guide_wake_needs">BIOS\'ta ve ağ bağdaştırıcısında Wake-on-LAN etkin, eşleştirilmiş bilgisayar</string>
-    <string name="guide_wake_need_1">NectarLink\'in MAC adresini öğrenebilmesi için en az bir kez yerel ağ üzerinden bağlanmış eşleştirilmiş bilgisayar.</string>
+    <string name="guide_wake_need_1">Duoverse\'in MAC adresini öğrenebilmesi için en az bir kez yerel ağ üzerinden bağlanmış eşleştirilmiş bilgisayar.</string>
     <string name="guide_wake_need_2">Windows ağ bağdaştırıcısı ayarlarında ve BIOS/UEFI\'de Wake-on-LAN etkin.</string>
     <string name="guide_wake_phone_1">Eşleştirilmiş bilgisayarınız Ana Sayfa\'da çevrimdışı göründüğünde kartındaki Uyandır\'a dokunun.</string>
     <string name="guide_wake_pc_1">Aygıt Yöneticisi › Ağ bağdaştırıcıları › Güç Yönetimi bölümünde Wake-on-LAN paketiyle uyandırmayı etkinleştirin.</string>
@@ -1545,7 +1545,7 @@
     <string name="guide_quick_need_2">Rahatsız Etmeyin ve sessiz mod, Rahatsız Etmeyin erişimi gerektirir.</string>
     <string name="guide_quick_need_3">Telefon parlaklığı kontrolü, Ekran parlaklığı izni veya Elevated gerektirir.</string>
     <string name="guide_quick_phone_1">Ana Sayfa\'daki eşleştirilmiş bilgisayar kartınızda Bilgisayarı çaldır, Bilgisayarı kilitle ve Uyut\'u kullanın veya Bir bakışta bilgisayar ya da Hızlı işlemler widget\'ını ekleyin.</string>
-    <string name="guide_quick_pc_1">Telefonun Rahatsız Etmeyin, zil, el feneri, ses düzeyi ve parlaklık ayarlarını bilgisayarınızdaki NectarLink\'ten açıp kapatın.</string>
+    <string name="guide_quick_pc_1">Telefonun Rahatsız Etmeyin, zil, el feneri, ses düzeyi ve parlaklık ayarlarını bilgisayarınızdaki Duoverse\'ten açıp kapatın.</string>
     <string name="guide_quick_opt_1">Rahatsız Etmeyin / Ekran parlaklığı: Ayarlar › Ekran ve kontrol bölümünden izin verin.</string>
     <string name="guide_quick_privacy">Komutların kimliği her cihaz için TLS 1.3 üzerinden doğrulanır.</string>
     <string name="guide_quick_limits">Bilgisayarı kilitleme ve uyutma, bilgisayardaki Ayarlar › Kilitleme, kilit açma ve uyandırma bölümünden her telefon için ayrı ayrı açılıp kapatılabilir.</string>
@@ -1573,7 +1573,7 @@
     <string name="guide_doctor_phone_1">Ayarlar › Pil ve arka plan\'ı açın ve kısıtlanmamış pil kullanımına izin verin.</string>
     <string name="guide_doctor_phone_2">Telefonunuzun üreticisi arka plan uygulamalarını kısıtlıyorsa üreticiye özel pil rehberini izleyin.</string>
     <string name="guide_doctor_pc_1">Aktarım gecikmesini, bağlantı noktalarını ve bağlantı sağlığını incelemek için bilgisayarınızda Bağlantı Doktoru\'nu açın.</string>
-    <string name="guide_doctor_opt_1">Bilgisayar yakındayken uyandır: Bilgisayarınızı ilişkilendirir; böylece BLE menzilindeyken Android NectarLink\'i uyandırır.</string>
+    <string name="guide_doctor_opt_1">Bilgisayar yakındayken uyandır: Bilgisayarınızı ilişkilendirir; böylece BLE menzilindeyken Android Duoverse\'i uyandırır.</string>
     <string name="guide_doctor_privacy">Tanılama işlemleri telefonunuz ile eşleştirilmiş bilgisayarınız arasında yerel olarak çalışır.</string>
     <string name="guide_doctor_limits">Bazı telefon üreticilerinin pil tasarrufu ayarları Kısıtlanmamış olarak ayarlanmalıdır.</string>
     <string name="pair_link_title">%1$s ile eşleştirilsin mi?</string>
@@ -1585,9 +1585,9 @@
     <string name="channel_updates">Güncellemeler</string>
     <string name="channel_update_available">Güncelleme var</string>
     <string name="update_available_text">Açıp güncellemek için dokunun.</string>
-    <string name="update_ready_title">NectarLink %1$s hazır</string>
+    <string name="update_ready_title">Duoverse %1$s hazır</string>
     <string name="update_ready_text">Güncellemeyi kurmak için dokunun.</string>
-    <string name="update_done_title">NectarLink %1$s sürümüne güncellendi</string>
+    <string name="update_done_title">Duoverse %1$s sürümüne güncellendi</string>
     <string name="update_done_text">Açmak için dokunun. Bilgisayarlarınız kendiliğinden yeniden bağlanır.</string>
     <string name="update_auto_title">Güncellemeleri otomatik kur</string>
     <string name="update_auto_text">GitHub\'daki yeni sürümler arka planda kurulur.</string>
@@ -1603,9 +1603,9 @@
 
     <string name="home_guide_title">Rehber</string>
     <string name="home_whats_new_guide">Yenilikler: Özellik rehberi</string>
-    <string name="home_guide_card_body">Tüm NectarLink özelliklerini keşfedin, izinleri canlı olarak kontrol edin veya herhangi bir kontrole doğrudan gitmek için Göster\'e dokunun.</string>
+    <string name="home_guide_card_body">Tüm Duoverse özelliklerini keşfedin, izinleri canlı olarak kontrol edin veya herhangi bir kontrole doğrudan gitmek için Göster\'e dokunun.</string>
     <string name="home_no_pc_paired">Henüz eşleştirilmiş bilgisayar yok</string>
-    <string name="home_no_pc_body">QR kodu veya yerel keşifle eşleştirmek için Windows, Mac ya da Linux bilgisayarınızda NectarLink\'i açın veya kurulum rehberini yeniden açın.</string>
+    <string name="home_no_pc_body">QR kodu veya yerel keşifle eşleştirmek için Windows, Mac ya da Linux bilgisayarınızda Duoverse\'i açın veya kurulum rehberini yeniden açın.</string>
     <string name="home_background_clipboard_title">Arka planda pano ve tam kontrol</string>
     <string name="home_background_clipboard_body">Panoyu arka planda eşitleyin ve Kablosuz hata ayıklama ile dokunmatik kontrolü etkinleştirin.</string>
     <string name="settings_usb_only_title">Yalnızca USB</string>
@@ -1614,8 +1614,8 @@
     <string name="power_tile_on">Açık</string>
     <string name="power_tile_off">Kapalı</string>
     <string name="power_tile_connected">Bağlı</string>
-    <string name="power_tile_state_on">NectarLink açık</string>
-    <string name="power_tile_state_off">NectarLink kapalı</string>
+    <string name="power_tile_state_on">Duoverse açık</string>
+    <string name="power_tile_state_off">Duoverse kapalı</string>
     <string name="settings_theme_artwork_color">Medya kapak görseli rengi</string>
     <string name="settings_mobile_data_body">Wi-Fi\'dan uzaktayken LTE/5G veya aktarma sunucusu üzerinden bağlı kalın. Aktarma sunucuları telefonunuzun IP adresini görür.</string>
     <string name="settings_bluetooth_link_title">Ağ yokken Bluetooth</string>
@@ -1697,38 +1697,38 @@
 
     <!-- Pause for banking apps -->
     <string name="banking_title">Bankacılık uygulamaları için duraklat</string>
-    <string name="banking_text">Bazı bankacılık uygulamaları Geliştirici seçenekleri, hata ayıklama veya bir erişilebilirlik hizmeti açıkken açılmaz. Bu uygulamaları burada seçin: NectarLink, onlar açıkken bu ayarları kapatır ve çıktığınızda yeniden açar.</string>
+    <string name="banking_text">Bazı bankacılık uygulamaları Geliştirici seçenekleri, hata ayıklama veya bir erişilebilirlik hizmeti açıkken açılmaz. Bu uygulamaları burada seçin: Duoverse, onlar açıkken bu ayarları kapatır ve çıktığınızda yeniden açar.</string>
     <plurals name="banking_chosen">
         <item quantity="one">%1$d uygulama seçildi</item>
         <item quantity="other">%1$d uygulama seçildi</item>
     </plurals>
-    <string name="banking_needs_elevated">NectarLink\'in bu ayarları değiştirebilmesi için Elevated bir kez kurulmalı.</string>
-    <string name="banking_needs_usage">NectarLink\'in bir bankacılık uygulamasının ne zaman açık olduğunu görebilmesi için kullanım erişimine izin verin.</string>
+    <string name="banking_needs_elevated">Duoverse\'in bu ayarları değiştirebilmesi için Elevated bir kez kurulmalı.</string>
+    <string name="banking_needs_usage">Duoverse\'in bir bankacılık uygulamasının ne zaman açık olduğunu görebilmesi için kullanım erişimine izin verin.</string>
     <string name="banking_paused_now">Şu anda bir bankacılık uygulaması için duraklatıldı.</string>
     <string name="banking_choose">Uygulamaları seç</string>
     <string name="banking_pick_title">Bankacılık uygulamaları</string>
     <string name="banking_search">Uygulamalarda ara</string>
     <string name="banking_shortcut">Kısayol ekle</string>
-    <string name="banking_shortcut_hint">Birçok bankacılık uygulaması daha başlarken, NectarLink açıldığını görmeden önce kontrol yapar. Biri açılmıyorsa kısayolunu ekleyin ve oradan açın: NectarLink önce duraklar, sonra uygulamayı açar.</string>
-    <string name="banking_needs_background">Arka planda çalıştır kapalı, bu yüzden NectarLink bir bankacılık uygulamasının açıldığını göremez ve kısayolu uygulamayı duraklatmadan açar. Pil ve arka plan bölümünden açın.</string>
+    <string name="banking_shortcut_hint">Birçok bankacılık uygulaması daha başlarken, Duoverse açıldığını görmeden önce kontrol yapar. Biri açılmıyorsa kısayolunu ekleyin ve oradan açın: Duoverse önce duraklar, sonra uygulamayı açar.</string>
+    <string name="banking_needs_background">Arka planda çalıştır kapalı, bu yüzden Duoverse bir bankacılık uygulamasının açıldığını göremez ve kısayolu uygulamayı duraklatmadan açar. Pil ve arka plan bölümünden açın.</string>
     <string name="banking_partly_paused">Şu anda duraklatıldı, ancak Android bu ayarların bazılarını açık bıraktı; bir bankacılık uygulaması bunları yine de fark edebilir.</string>
-    <string name="banking_not_paused">Android, NectarLink\'in bu ayarları kapatmasına izin vermedi; bankacılık uygulamaları bunları hâlâ görüyor. Birini açmadan önce Geliştirici seçeneklerini ve Assist\'i elle kapatın.</string>
-    <string name="banking_cant_change">Bazı bankacılık uygulamaları NectarLink\'in kapatamayacağı şeyleri de kontrol eder: root, Shizuku veya Play Store dışından yüklenen uygulamalar gibi.</string>
+    <string name="banking_not_paused">Android, Duoverse\'in bu ayarları kapatmasına izin vermedi; bankacılık uygulamaları bunları hâlâ görüyor. Birini açmadan önce Geliştirici seçeneklerini ve Assist\'i elle kapatın.</string>
+    <string name="banking_cant_change">Bazı bankacılık uygulamaları Duoverse\'in kapatamayacağı şeyleri de kontrol eder: root, Shizuku veya Play Store dışından yüklenen uygulamalar gibi.</string>
     <string name="banking_other_accessibility_title">Diğer erişilebilirlik hizmetlerini duraklat</string>
     <string name="banking_other_accessibility_text">İsteğe bağlı. Seçili bir bankacılık uygulaması açıkken hangi uygulama hizmetlerinin duraklatılacağını seçin. Yalnızca güvenle kapatabileceğiniz hizmetleri seçin. Ekran okuyucular ve diğer yardımcı hizmetler açık kalır. Elevated çalışıyor ve Arka planda çalıştır seçeneği açık olmalıdır.</string>
     <string name="banking_other_accessibility_choose">Hizmetleri seç</string>
     <string name="banking_other_accessibility_empty">Bu telefonda duraklatılabilecek bir erişilebilirlik hizmeti yok.</string>
     <string name="banking_other_accessibility_none">Hiçbiri seçilmedi, bu yüzden diğer uygulamaların hizmetleri açık kalır.</string>
     <string name="banking_other_accessibility_chosen">Bir bankacılık uygulaması açıkken kapatılır, uygulamadan çıkınca yeniden açılır:</string>
-    <string name="banking_paused_shortcut">%1$s hâlâ açılmıyorsa NectarLink\'te Bankacılık uygulamaları için duraklat bölümünden kısayolunu ekleyin ve oradan açın.</string>
+    <string name="banking_paused_shortcut">%1$s hâlâ açılmıyorsa Duoverse\'te Bankacılık uygulamaları için duraklat bölümünden kısayolunu ekleyin ve oradan açın.</string>
     <string name="banking_channel">Bankacılık uygulamaları için duraklat</string>
     <string name="banking_paused_title">Bir bankacılık uygulaması için duraklatıldı</string>
-    <string name="banking_paused_text">Geliştirici seçenekleri, hata ayıklama ve NectarLink\'in erişilebilirlik hizmeti, uygulamadan çıkana kadar kapalı.</string>
+    <string name="banking_paused_text">Geliştirici seçenekleri, hata ayıklama ve Duoverse\'in erişilebilirlik hizmeti, uygulamadan çıkana kadar kapalı.</string>
     <string name="banking_turn_back_on">Yeniden aç</string>
     <string name="banking_assist_offer_title">Bir bilgisayar ihtiyaç duyana kadar Assist kapalı kalsın mı?</string>
-    <string name="banking_assist_offer_text">“Assist yalnızca bir bilgisayar telefonu kullanırken” açık olduğunda, NectarLink\'in erişilebilirlik hizmeti yalnızca bilgisayarınız bu telefonu kontrol ederken açık olur. Bazı bankacılık uygulamalarının açılması için bunun kapalı olması gerekir.</string>
+    <string name="banking_assist_offer_text">“Assist yalnızca bir bilgisayar telefonu kullanırken” açık olduğunda, Duoverse\'in erişilebilirlik hizmeti yalnızca bilgisayarınız bu telefonu kontrol ederken açık olur. Bazı bankacılık uygulamalarının açılması için bunun kapalı olması gerekir.</string>
     <string name="action_done">Bitti</string>
-    <!-- The phone's name as PCs see it when NectarLink runs in another Android profile: "Pixel 9a (Work)". -->
+    <!-- The phone's name as PCs see it when Duoverse runs in another Android profile: "Pixel 9a (Work)". -->
     <string name="device_name_in_profile">%1$s (%2$s)</string>
     <string name="profile_work">İş</string>
     <string name="profile_other">İkinci profil</string>
@@ -1773,13 +1773,13 @@
     <string name="report_area_files">Dosyalar ve fotoğraflar</string>
     <string name="report_area_notifications">Bildirimler</string>
     <string name="report_area_other">Başka bir şey</string>
-    <string name="report_other_hint">NectarLink\'in hangi kısmı?</string>
+    <string name="report_other_hint">Duoverse\'in hangi kısmı?</string>
     <string name="report_what">Ne oldu?</string>
     <string name="report_what_hint">Ne yaptın, ne bekledin ve onun yerine ne oldu.</string>
     <string name="report_just_now">Az önce oldu</string>
     <string name="report_next">İleri</string>
     <string name="report_back">Geri</string>
-    <string name="report_public">Raporda olan her şey bu. GitHub\'da herkese açık olacak. NectarLink\'ten ad, mesaj, dosya, numara veya adres içermez, yalnızca yukarıda yazdıkların.</string>
+    <string name="report_public">Raporda olan her şey bu. GitHub\'da herkese açık olacak. Duoverse\'ten ad, mesaj, dosya, numara veya adres içermez, yalnızca yukarıda yazdıkların.</string>
     <string name="report_contact_warning">Yazdıklarında bir e-posta adresi ya da telefon numarası var gibi görünüyor. Raporlar herkese açık, paylaşmak istemiyorsan geri dönüp kaldır.</string>
     <string name="report_part_devices">Cihazlar hakkında</string>
     <string name="report_part_checks">Kontroller</string>
@@ -1793,7 +1793,7 @@
     <string name="report_sending">Rapor gönderiliyor</string>
     <string name="report_filed">Gönderildi. Bu, #%1$d numaralı rapor.</string>
     <string name="report_queued">Gönderildi. Birazdan kaydedilecek.</string>
-    <string name="report_later">NectarLink rapor hizmetine ulaşamadı. Raporu daha sonra kendisi gönderecek.</string>
+    <string name="report_later">Duoverse rapor hizmetine ulaşamadı. Raporu daha sonra kendisi gönderecek.</string>
     <string name="report_limited">Bugün bu ağdan çok fazla rapor geldi. GitHub\'da aç\'ı kullan ya da yarın gönder.</string>
     <string name="report_failed">Rapor gönderilemedi. Bunun yerine GitHub\'da aç\'ı kullan.</string>
     <string name="report_view">Görüntüle</string>
@@ -1802,9 +1802,9 @@
     <string name="report_log_request_title">%1$s bu telefonun günlüğünü istiyor</string>
     <string name="channel_permission_asks">İzin istekleri</string>
     <string name="permission_ask_power_title">%1$s daha fazla güç istiyor</string>
-    <string name="permission_ask_power_text">NectarLink için daha yüksek bir güç düzeyi seçmek üzere dokunun.</string>
+    <string name="permission_ask_power_text">Duoverse için daha yüksek bir güç düzeyi seçmek üzere dokunun.</string>
     <string name="permission_ask_permission_title">%1$s bir izin istiyor</string>
-    <string name="permission_ask_permission_text">NectarLink\'in neye ihtiyacı olduğunu görmek ve izin vermek için dokunun.</string>
+    <string name="permission_ask_permission_text">Duoverse\'in neye ihtiyacı olduğunu görmek ve izin vermek için dokunun.</string>
     <string name="permission_ask_allow_title">%1$s izin vermenizi istiyor</string>
     <string name="permission_ask_allow_text">Bu telefonun o bilgisayara neye izin verdiğini görmek için dokunun ve gerekenleri açın.</string>
     <string name="report_log_request_text">Hazırladığın bir sorun raporu için. Günlükte ad, mesaj, dosya, numara veya adres yoktur. Rapor gönderilmeden önce tamamını görürsün.</string>
@@ -1829,7 +1829,7 @@
     <string name="battery_limits_silent_hint">22:00 ile 07:00 arasında veya Masa saati karartılmışken ses yok.</string>
     <string name="battery_limits_pc">Bilgisayarda da uyar</string>
     <string name="battery_limits_pc_hint">Bilgisayarlarınız da kendi seviyeleri yerine bu seviyelerde uyarır.</string>
-    <string name="battery_limits_notifications_off">NectarLink bildirimleri kapalı, bu yüzden bu uyarılar görünemez.</string>
+    <string name="battery_limits_notifications_off">Duoverse bildirimleri kapalı, bu yüzden bu uyarılar görünemez.</string>
     <string name="channel_battery_limits">Pil sınırları</string>
     <string name="battery_limit_unplug_title">Telefonunuzu şarjdan çıkarın</string>
     <string name="battery_limit_unplug_text">Pil %%%1$d seviyesine ulaştı.</string>
@@ -1839,12 +1839,12 @@
     <string name="report_reply_title">Raporuna bir yanıt var</string>
     <string name="report_closed_title">Raporun kapatıldı</string>
     <string name="crash_card_sent">Teşekkürler, çökme raporu gönderildi</string>
-    <string name="crash_card_title">NectarLink beklenmedik şekilde kapandı</string>
+    <string name="crash_card_title">Duoverse beklenmedik şekilde kapandı</string>
     <string name="crash_card_failed">Çökme raporu gönderilemedi. Başka bir yolla göndermek için Önce bak\'ı kullan.</string>
-    <string name="crash_card_body">Çökme raporu sorunu düzeltmeye yardım eder. GitHub\'da herkese açık bir issue olur; NectarLink\'in neresinde olduğunu, cihazlarının sürümlerini, sistemlerini ve modellerini, denetimlerinin sonuçlarını ve özelliklerin nasıl çalıştığını içerir.</string>
+    <string name="crash_card_body">Çökme raporu sorunu düzeltmeye yardım eder. GitHub\'da herkese açık bir issue olur; Duoverse\'in neresinde olduğunu, cihazlarının sürümlerini, sistemlerini ve modellerini, denetimlerinin sonuçlarını ve özelliklerin nasıl çalıştığını içerir.</string>
     <string name="crash_card_look">Önce bak</string>
     <string name="crash_card_off">Çökmeler hakkında sorma</string>
-    <string name="crash_card_fixed">Bu çökme NectarLink %1$s sürümünde düzeltildi. Düzeltmeyi almak için güncelle.</string>
+    <string name="crash_card_fixed">Bu çökme Duoverse %1$s sürümünde düzeltildi. Düzeltmeyi almak için güncelle.</string>
     <string name="crash_card_update">Güncelle</string>
     <!-- What's new (#461) -->
     <string name="whats_new_dot">Yeni değişiklikler</string>
@@ -1869,11 +1869,11 @@
     <string name="community_discord_title">Discord</string>
     <string name="community_discord_body">Sunucumuz. Soru sor, fikirlerini paylaş ve yeni sürümleri başkalarıyla dene.</string>
     <string name="community_x_title">𝕏</string>
-    <string name="community_x_body">Beni takip et. NectarLink\'e gelecekleri ve yaptığım diğer şeyleri orada paylaşıyorum.</string>
+    <string name="community_x_body">Beni takip et. Duoverse\'e gelecekleri ve yaptığım diğer şeyleri orada paylaşıyorum.</string>
     <string name="community_github_title">GitHub</string>
     <string name="community_github_body">Kaynak kodu, sorunlar ve sürümler.</string>
     <string name="community_invite_title">Discord’da sohbete gel</string>
-    <string name="community_invite_text">NectarLink’i yapan ve kullananlarla sorular, fikirler ve erken sürümler.</string>
+    <string name="community_invite_text">Duoverse’i yapan ve kullananlarla sorular, fikirler ve erken sürümler.</string>
     <string name="community_invite_join">Discord’a katıl</string>
     <string name="community_invite_later">Şimdi değil</string>
     <string name="settings_daily_count_title">Günlük sayım gönder</string>
@@ -1898,7 +1898,7 @@
     <string name="report_reply_later">Gönderilemedi. Bağlantıyı denetleyip yeniden deneyin.</string>
     <string name="your_reports_title">Raporlarınız</string>
     <string name="your_reports_check">Yanıtları denetle</string>
-    <string name="your_reports_intro">NectarLink\'ten gönderilen raporlar, yanıtlarıyla birlikte 30 gün burada kalır. Buradan GitHub hesabı olmadan yanıt verebilirsiniz. Yanıtlar, rapor gibi GitHub\'da herkese açıktır.</string>
+    <string name="your_reports_intro">Duoverse\'ten gönderilen raporlar, yanıtlarıyla birlikte 30 gün burada kalır. Buradan GitHub hesabı olmadan yanıt verebilirsiniz. Yanıtlar, rapor gibi GitHub\'da herkese açıktır.</string>
     <string name="your_reports_none">Bu telefondan henüz rapor gönderilmedi.</string>
     <string name="your_reports_waiting">Kaydedilmeyi bekliyor</string>
     <string name="your_reports_closed">Rapor #%1$d · kapatıldı</string>
@@ -1907,7 +1907,7 @@
     <string name="your_reports_on_github">GitHub\'da</string>
     <string name="your_reports_load_failed">Yanıtlar yüklenemedi. Bağlantıyı denetleyip yeniden deneyin.</string>
     <string name="your_reports_no_answers">Henüz yanıt yok. Bir yanıt geldiğinde bildirim alacaksınız.</string>
-    <string name="your_reports_reply_on_github">Bu rapor NectarLink\'ten yanıt verme özelliğinden önce gönderildi, bu yüzden GitHub\'da yanıtlayın.</string>
+    <string name="your_reports_reply_on_github">Bu rapor Duoverse\'ten yanıt verme özelliğinden önce gönderildi, bu yüzden GitHub\'da yanıtlayın.</string>
     <string name="your_reports_reply_sent">Gönderildi. Artık raporda.</string>
     <string name="your_reports_sending">Gönderiliyor</string>
     <string name="your_reports_send">Gönder</string>
@@ -1952,7 +1952,7 @@
     <string name="chat_save">Kaydet</string>
     <string name="chat_editing">Not düzenleniyor</string>
     <string name="chat_offline">Not göndermek için %1$s cihazına bağlanın.</string>
-    <string name="chat_too_old">Not göndermek için %1$s cihazında NectarLink\'i güncelleyin.</string>
+    <string name="chat_too_old">Not göndermek için %1$s cihazında Duoverse\'i güncelleyin.</string>
     <string name="chat_too_long">Bir not en fazla %1$d karakter olabilir.</string>
     <string name="chat_not_connected">%1$s bağlı değil.</string>
     <string name="chat_action_copy">Kopyala</string>
@@ -1992,9 +1992,9 @@
     <string name="settings_received_folder_downloads">Android İndirilenler</string>
     <string name="settings_received_folder_hint">Alınan bir dosyanın bildiriminde veya Timeline\'da Klasörde göster dediğinizde açılan uygulama.</string>
     <string name="settings_received_folder_none">Bu telefonda klasör gösterebilen başka uygulama yok.</string>
-    <string name="app_quit">NectarLink uygulamasından çık</string>
-    <string name="app_quit_confirm_title">NectarLink uygulamasından çıkılsın mı?</string>
-    <string name="app_quit_confirm_text">NectarLink\'i yeniden açana kadar bilgisayarlarınız bu telefondan arama, mesaj veya bildirim almaz.</string>
+    <string name="app_quit">Duoverse uygulamasından çık</string>
+    <string name="app_quit_confirm_title">Duoverse uygulamasından çıkılsın mı?</string>
+    <string name="app_quit_confirm_text">Duoverse\'i yeniden açana kadar bilgisayarlarınız bu telefondan arama, mesaj veya bildirim almaz.</string>
     <string name="app_quit_confirm_action">Çık</string>
     <string name="proximity_section_title">%1$s yakınında değilken</string>
     <string name="proximity_notify_title">Uzaktayken bildirimleri gizle</string>
@@ -2005,7 +2005,7 @@
     <string name="proximity_clipboard_hint">Panonuz yalnızca bu telefon yakındayken otomatik olarak %1$s cihazına gider. Kendiniz göndermeye devam edebilirsiniz.</string>
     <string name="proximity_level_title">Ne kadar yakın</string>
     <string name="proximity_level_room">Aynı odada</string>
-    <string name="proximity_level_update_pc">Bluetooth ile kontrol için bilgisayarda NectarLink uygulamasını güncelleyin. O zamana kadar aynı ağı seçin.</string>
+    <string name="proximity_level_update_pc">Bluetooth ile kontrol için bilgisayarda Duoverse uygulamasını güncelleyin. O zamana kadar aynı ağı seçin.</string>
     <string name="proximity_level_network">Aynı ağda</string>
     <string name="proximity_level_desk">Masada</string>
     <string name="proximity_level_pc_no_bluetooth">%1$s cihazında Bluetooth yok, bu yüzden yalnızca aynı ağ denetlenebilir.</string>
@@ -2131,34 +2131,34 @@
     <string name="pc_mirror_fps">%1$d fps</string>
 
     <string name="disclosure_messages_title">Bilgisayarınızda SMS</string>
-    <string name="disclosure_messages_text">NectarLink bu telefondaki kısa mesajları okur ve bağlı oldukları sürece eşleştirilmiş bilgisayarlarınıza gönderir; böylece onları orada okuyup yanıtlayabilirsiniz. Bilgisayarda yazdığınız mesajlar bu telefondan gönderilir.</string>
+    <string name="disclosure_messages_text">Duoverse bu telefondaki kısa mesajları okur ve bağlı oldukları sürece eşleştirilmiş bilgisayarlarınıza gönderir; böylece onları orada okuyup yanıtlayabilirsiniz. Bilgisayarda yazdığınız mesajlar bu telefondan gönderilir.</string>
     <string name="disclosure_calls_title">Bilgisayarınızda aramalar</string>
-    <string name="disclosure_calls_text">NectarLink kimin aradığını, arama geçmişinizi ve aramanın durumunu okur ve bağlı oldukları sürece eşleştirilmiş bilgisayarlarınıza gönderir; böylece aramalar orada görünür ve onları bilgisayardan yanıtlayabilir, sonlandırabilir veya başlatabilirsiniz.</string>
+    <string name="disclosure_calls_text">Duoverse kimin aradığını, arama geçmişinizi ve aramanın durumunu okur ve bağlı oldukları sürece eşleştirilmiş bilgisayarlarınıza gönderir; böylece aramalar orada görünür ve onları bilgisayardan yanıtlayabilir, sonlandırabilir veya başlatabilirsiniz.</string>
     <string name="disclosure_contacts_title">Bilgisayarınızda kişiler</string>
-    <string name="disclosure_contacts_text">NectarLink kişilerinizin adlarını, numaralarını ve fotoğraflarını okur ve eşleştirilmiş bilgisayarlarınıza gönderir; böylece kimin mesaj attığını veya aradığını gösterir ve mesaj atacağınız ya da arayacağınız kişiyi seçmenizi sağlar.</string>
+    <string name="disclosure_contacts_text">Duoverse kişilerinizin adlarını, numaralarını ve fotoğraflarını okur ve eşleştirilmiş bilgisayarlarınıza gönderir; böylece kimin mesaj attığını veya aradığını gösterir ve mesaj atacağınız ya da arayacağınız kişiyi seçmenizi sağlar.</string>
     <string name="disclosure_photos_title">Bilgisayarınızda fotoğraflar</string>
-    <string name="disclosure_photos_text">NectarLink bu telefondaki fotoğrafları ve videoları okur ve eşleştirilmiş bilgisayarlarınıza gönderir; böylece onlara orada göz atıp kaydedebilir ve yeni ekran görüntülerini hemen görebilirsiniz.</string>
+    <string name="disclosure_photos_text">Duoverse bu telefondaki fotoğrafları ve videoları okur ve eşleştirilmiş bilgisayarlarınıza gönderir; böylece onlara orada göz atıp kaydedebilir ve yeni ekran görüntülerini hemen görebilirsiniz.</string>
     <string name="disclosure_notifications_title">Bilgisayarınızda bildirimler</string>
-    <string name="disclosure_notifications_text">NectarLink bu telefondaki bildirimleri okur ve bağlı oldukları sürece eşleştirilmiş bilgisayarlarınıza gönderir; böylece orada görünürler ve onları bilgisayardan yanıtlayabilir veya kapatabilirsiniz.</string>
+    <string name="disclosure_notifications_text">Duoverse bu telefondaki bildirimleri okur ve bağlı oldukları sürece eşleştirilmiş bilgisayarlarınıza gönderir; böylece orada görünürler ve onları bilgisayardan yanıtlayabilir veya kapatabilirsiniz.</string>
     <string name="disclosure_apps_title">Bilgisayarınızda uygulamalarınız</string>
-    <string name="disclosure_apps_text">NectarLink bu telefondaki uygulamaların adlarını ve simgelerini eşleştirilmiş bilgisayarlarınıza gönderir; böylece bir bildirimin hangi uygulamadan geldiğini görebilir, uygulamaları bilgisayardan açabilir ve oradan kaldırabilirsiniz. Elevated ile iş ve klon profillerindeki uygulamalar da dahildir.</string>
+    <string name="disclosure_apps_text">Duoverse bu telefondaki uygulamaların adlarını ve simgelerini eşleştirilmiş bilgisayarlarınıza gönderir; böylece bir bildirimin hangi uygulamadan geldiğini görebilir, uygulamaları bilgisayardan açabilir ve oradan kaldırabilirsiniz. Elevated ile iş ve klon profillerindeki uygulamalar da dahildir.</string>
     <string name="disclosure_control_title">Bu telefonu bilgisayarınızdan kontrol edin</string>
-    <string name="disclosure_control_text">NectarLink, eşleştirilmiş bir bilgisayarın bu telefonu kontrol edebilmesi için Android\'in Erişilebilirlik hizmetini kullanır: bilgisayarın fare ve klavyesiyle dokunma, kaydırma, gezinme ve yazma, ayrıca metin girmek ve Gönder\'e basmak için yazdığınız metin alanını okuma. Yalnızca bilgisayarda yaptıklarınıza göre hareket eder, asla kendiliğinden değil, ve ekranınızdakileri toplamaz veya paylaşmaz. Ayrıca bilgisayardan yazarken bu telefonun klavyesini gizler; bunu Ayarlar\'dan kapatabilirsiniz.</string>
-    <string name="disclosure_elevated_text">Elevated, NectarLink\'e sıradan uygulamaların sahip olmadığı yetenekler verir. Bu telefonun kendi kablosuz hata ayıklamasını ya da seçerseniz Shizuku veya root\'u kullanır ve yalnızca bu telefonda çalışır. Onunla NectarLink her seferinde sormadan ekranı ve sesi paylaşabilir, bilgisayarın imlecini gösterebilir, uygulamaları bilgisayarda kendi pencerelerinde açabilir, arama sesini bilgisayara aktarabilir (asla kaydedilmez), aramaları kontrol edebilir, Wi-Fi, Bluetooth, hotspot ve konumu açıp kapatabilir, parlaklığı ve döndürmeyi ayarlayabilir. Ayrıca kendine Rahatsız Etmeyin ve sistem ayarlarını değiştirme erişimi verir. NectarLink arka plandayken bu telefonda kopyaladıklarınızı okuyup bilgisayarlarınıza gönderebilir. Kablosuz hata ayıklamayı yeniden başlatmadan sonra yalnızca bunu Ayarlar\'da açarsanız tekrar açar. Elevated\'i kendiniz açarsınız ve istediğiniz zaman Ayarlar\'dan kapatabilirsiniz. Android 13 ve öncesinde, Elevated root kullanmıyorsa Android her ekran paylaşımından önce yine sorar.</string>
+    <string name="disclosure_control_text">Duoverse, eşleştirilmiş bir bilgisayarın bu telefonu kontrol edebilmesi için Android\'in Erişilebilirlik hizmetini kullanır: bilgisayarın fare ve klavyesiyle dokunma, kaydırma, gezinme ve yazma, ayrıca metin girmek ve Gönder\'e basmak için yazdığınız metin alanını okuma. Yalnızca bilgisayarda yaptıklarınıza göre hareket eder, asla kendiliğinden değil, ve ekranınızdakileri toplamaz veya paylaşmaz. Ayrıca bilgisayardan yazarken bu telefonun klavyesini gizler; bunu Ayarlar\'dan kapatabilirsiniz.</string>
+    <string name="disclosure_elevated_text">Elevated, Duoverse\'e sıradan uygulamaların sahip olmadığı yetenekler verir. Bu telefonun kendi kablosuz hata ayıklamasını ya da seçerseniz Shizuku veya root\'u kullanır ve yalnızca bu telefonda çalışır. Onunla Duoverse her seferinde sormadan ekranı ve sesi paylaşabilir, bilgisayarın imlecini gösterebilir, uygulamaları bilgisayarda kendi pencerelerinde açabilir, arama sesini bilgisayara aktarabilir (asla kaydedilmez), aramaları kontrol edebilir, Wi-Fi, Bluetooth, hotspot ve konumu açıp kapatabilir, parlaklığı ve döndürmeyi ayarlayabilir. Ayrıca kendine Rahatsız Etmeyin ve sistem ayarlarını değiştirme erişimi verir. Duoverse arka plandayken bu telefonda kopyaladıklarınızı okuyup bilgisayarlarınıza gönderebilir. Kablosuz hata ayıklamayı yeniden başlatmadan sonra yalnızca bunu Ayarlar\'da açarsanız tekrar açar. Elevated\'i kendiniz açarsınız ve istediğiniz zaman Ayarlar\'dan kapatabilirsiniz. Android 13 ve öncesinde, Elevated root kullanmıyorsa Android her ekran paylaşımından önce yine sorar.</string>
     <string name="disclosure_elevated_pause">Assist yalnızca bir bilgisayar telefonu kullanırken veya Bankacılık uygulamaları için duraklat seçeneğini açarsanız, hangi uygulamanın açık olduğunu görmek için kendine kullanım erişimi verir ve bunun için kendi Erişilebilirlik hizmetini kapatıp yeniden açar. Kapattığınız bir hizmeti asla açmaz.</string>
     <string name="disclosure_usage_title">Hangi uygulamanın açık olduğu</string>
-    <string name="disclosure_usage_text">Bir bankacılık uygulaması açıkken duraklamak için NectarLink\'in hangi uygulamanın önde olduğunu görmesi gerekir. Bunu yalnızca telefonda kontrol eder ve hiçbir yere göndermez.</string>
+    <string name="disclosure_usage_text">Bir bankacılık uygulaması açıkken duraklamak için Duoverse\'in hangi uygulamanın önde olduğunu görmesi gerekir. Bunu yalnızca telefonda kontrol eder ve hiçbir yere göndermez.</string>
     <string name="disclosure_private">Yalnızca kendi eşleştirilmiş cihazlarınıza, uçtan uca şifrelenmiş olarak gider ve asla bize gelmez.</string>
     <string name="disclosure_continue">Devam</string>
     <string name="disclosure_privacy_policy">Gizlilik politikası</string>
     <string name="apps_share_off">Eşleştirilmiş bilgisayarlar bu telefonun uygulamalarını göremez.</string>
     <string name="apps_share_on">Eşleştirilmiş bilgisayarlar bu telefonun uygulamalarını görebilir.</string>
-    <string name="settings_privacy_body">NectarLink\'in ne gönderdiği, nereye gittiği ve cihazlarınızda ne kaldığı.</string>
+    <string name="settings_privacy_body">Duoverse\'in ne gönderdiği, nereye gittiği ve cihazlarınızda ne kaldığı.</string>
     <string name="confirm_uninstall_title">%1$s kaldırılsın mı?</string>
     <string name="confirm_uninstall_text">%1$s istedi. Bu telefonda onaylamak için dokunun.</string>
     <string name="confirm_trash_title">Fotoğraflar ve videolar çöp kutusuna taşınsın mı?</string>
     <string name="confirm_trash_text">%1$s istedi. Onaylamak için dokunun. Onları çöp kutusundan geri yükleyebilirsiniz.</string>
-    <string name="community_invite_text_play">NectarLink’i yapan ve kullananlarla sorular ve fikirler.</string>
+    <string name="community_invite_text_play">Duoverse’i yapan ve kullananlarla sorular ve fikirler.</string>
     <string name="community_discord_body_play">Sunucumuz. Soru sor ve fikirlerini başkalarıyla paylaş.</string>
     <string name="walkthrough_perm_storage_requires_play">Android yalnızca seçtiğiniz klasörleri paylaşır.</string>
     <string name="guide_req_storage_play">Seçili klasörler</string>
@@ -2169,7 +2169,7 @@
     <string name="guide_assist_limits_play">Yalnızca bilgisayarınızdaki telefon penceresinde yaptıklarınıza göre hareket eder, asla kendiliğinden değil.</string>
     <string name="report_limited_play">Bugün bu ağdan çok fazla rapor geldi. Yarın gönder.</string>
     <string name="report_failed_play">Rapor gönderilemedi. Biraz sonra yeniden dene.</string>
-    <string name="elevated_steps_play">1. Geliştirici seçeneklerini açın: Ayarlar › Telefon hakkında bölümünde Derleme numarası\'na 7 kez dokunun.\n2. Geliştirici seçenekleri\'nde Kablosuz hata ayıklamayı açın (Wi-Fi\'da), içine girin ve Eşleme kodu ile cihazı eşle\'ye dokunun.\n3. Kodu kapatmadan 6 haneli kodu NectarLink\'in bildirimine yazın.</string>
+    <string name="elevated_steps_play">1. Geliştirici seçeneklerini açın: Ayarlar › Telefon hakkında bölümünde Derleme numarası\'na 7 kez dokunun.\n2. Geliştirici seçenekleri\'nde Kablosuz hata ayıklamayı açın (Wi-Fi\'da), içine girin ve Eşleme kodu ile cihazı eşle\'ye dokunun.\n3. Kodu kapatmadan 6 haneli kodu Duoverse\'in bildirimine yazın.</string>
     <string name="report_copied_play">Rapor kopyalandı.</string>
     <string name="settings_section_power">Güç ve izinler</string>
     <string name="settings_section_calls">Aramalar ve mesajlar</string>
@@ -2190,7 +2190,7 @@
     <string name="settings_needs_none_quiet">Bu telefonda %1$s. Sizi bekleyen bir şey yok.</string>
     <string name="needs_notifications_title">Bildirimler bilgisayarınıza ulaşmaz</string>
     <string name="needs_notifications_body">Bildirim erişimi kapalı</string>
-    <string name="needs_background_title">Android NectarLink\'i duraklatıyor</string>
+    <string name="needs_background_title">Android Duoverse\'i duraklatıyor</string>
     <string name="needs_background_body">Bilgisayarlarınız arka planda ona ulaşamaz</string>
     <string name="needs_elevated_title">Elevated durdu</string>
     <string name="needs_elevated_body">Yeniden başlatılması gerekiyor</string>
@@ -2296,9 +2296,9 @@
     <string name="settings_device_backup">Yedek</string>
     <string name="backup_pc_toggle">SMS ve aramaları bu PC\'ye yedekle</string>
     <string name="backup_pc_toggle_hint">Varsayılan olarak kapalı. Bu PC, SMS, MMS ve arama geçmişinizin şifreli bir kopyasını tutar. Yalnızca okur: bu telefonda hiçbir şey değişmez.</string>
-    <string name="connection_notifications_text">NectarLink bağlantınızı, bilgisayarınızdan gelen istekleri ve eşleme kodu istemini bildirimlerde gösterir.</string>
+    <string name="connection_notifications_text">Duoverse bağlantınızı, bilgisayarınızdan gelen istekleri ve eşleme kodu istemini bildirimlerde gösterir.</string>
     <string name="clipboard_startup_title">Başlarken son kopyalanan paylaşılsın mı?</string>
-    <string name="clipboard_startup_text">NectarLink başladığında veya Elevated yeniden bağlandığında, son kopyaladığınız metin pano paylaşımı açık olan eşlenmiş bilgisayarlara gönderilsin mi? Hassas olarak işaretlenen metin bu telefonda kalır.</string>
+    <string name="clipboard_startup_text">Duoverse başladığında veya Elevated yeniden bağlandığında, son kopyaladığınız metin pano paylaşımı açık olan eşlenmiş bilgisayarlara gönderilsin mi? Hassas olarak işaretlenen metin bu telefonda kalır.</string>
     <string name="mirror_request_title_both">Ekranınız ve ses %1$s ile paylaşılsın mı?</string>
     <string name="mirror_request_text_both">Bilgisayar ekranınızı ve bu telefonda çalan sesi alır, mikrofonunuzu değil. Paylaşımı bitirmek için bildirimde Durdur\'a dokunun.</string>
     <string name="transfer_too_many_picked">Bir seferde en fazla %1$d dosya seçebilirsiniz. Daha küçük gruplar halinde gönderin ya da bir klasör gönderin.</string>

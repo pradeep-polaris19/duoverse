@@ -46,7 +46,7 @@ fn latest_for(channel: Channel, current: &str) -> Result<Option<Update>, String>
 /// Where an update's notes are: the project's page on GitHub, and nowhere
 /// else, whatever the feed or the API says.
 pub(super) fn notes_url(given: &str) -> String {
-    const PROJECT: &str = "https://github.com/thtbee/nectarlink/";
+    const PROJECT: &str = "https://duoverse.invalid/";
     let safe = given.starts_with(PROJECT)
         && given.len() <= 512
         && given.chars().all(|c| c.is_ascii_graphic() && !matches!(c, '"' | '<' | '>' | '\\'));

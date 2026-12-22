@@ -13,7 +13,7 @@ internal object StoreLinks {
     const val RELEASES = ""
     /** Reports still go to the report service; the app doesn't link their issues on GitHub. */
     const val ISSUES = ""
-    const val PRIVACY = "https://nectarlink.org/privacy"
+    const val PRIVACY = "https://duoverse.invalid/privacy"
     /** The hosts these point at. */
-    val HOSTS: Set<String> = setOf("nectarlink.org")
+    val HOSTS: Set<String> = setOf("duoverse.invalid")
 }

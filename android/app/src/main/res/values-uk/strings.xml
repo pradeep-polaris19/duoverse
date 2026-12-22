@@ -1,17 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
 <resources>
-    <string name="app_name">NectarLink</string>
+    <string name="app_name">Duoverse</string>
 
     <!-- Pairing -->
     <string name="pair_title">Спарити з ПК</string>
     <string name="pair_show_title">Спарити телефон чи планшет</string>
-    <string name="pair_show_hint">На іншому телефоні чи планшеті відкрийте NectarLink, натисніть «Спарити» й відскануйте цей код.</string>
+    <string name="pair_show_hint">На іншому телефоні чи планшеті відкрийте Duoverse, натисніть «Спарити» й відскануйте цей код.</string>
     <string name="pair_show_qr_desc">Код спарювання для іншого телефона чи планшета</string>
     <string name="action_show_code">Натомість спарити телефон чи планшет</string>
-    <string name="pair_scan_hint">На ПК відкрийте NectarLink. Наведіть камеру на код, який він показує. Інший телефон чи планшет показує свій код у розділі «Спарити телефон чи планшет».</string>
+    <string name="pair_scan_hint">На ПК відкрийте Duoverse. Наведіть камеру на код, який він показує. Інший телефон чи планшет показує свій код у розділі «Спарити телефон чи планшет».</string>
     <string name="pair_nearby_title">Спарити поблизу</string>
-    <string name="pair_nearby_hint">На ПК відкрийте NectarLink і не закривайте екран спарювання. ПК з\'явиться тут.</string>
+    <string name="pair_nearby_hint">На ПК відкрийте Duoverse і не закривайте екран спарювання. ПК з\'явиться тут.</string>
     <string name="pair_looking">Шукаємо ПК…</string>
     <string name="pair_joining">Спарювання…</string>
     <string name="pair_connecting">Підключення до %1$s…</string>
@@ -24,11 +24,11 @@
     <string name="pair_failed_rejected">Коди не збіглися, тому нічого не спарено.</string>
     <string name="pair_failed_declined">Спарювання відхилено на одному з пристроїв.</string>
     <string name="pair_failed_expired">Термін дії коду минув. Покажіть новий на ПК.</string>
-    <string name="pair_failed_unreachable">Не вдалося зв\'язатися з ПК. Переконайтеся, що обидва пристрої в одній мережі. Якщо ПК так і не показує цей телефон, відкрийте «Діагностику з\'єднання» в NectarLink на ПК.</string>
+    <string name="pair_failed_unreachable">Не вдалося зв\'язатися з ПК. Переконайтеся, що обидва пристрої в одній мережі. Якщо ПК так і не показує цей телефон, відкрийте «Діагностику з\'єднання» в Duoverse на ПК.</string>
     <string name="pair_failed_not_pairing">Інший пристрій не готовий до спарювання. Відкрийте на ньому екран спарювання й спробуйте ще раз.</string>
-    <string name="pair_failed_other">Це не код спарювання NectarLink, або щось пішло не так.</string>
+    <string name="pair_failed_other">Це не код спарювання Duoverse, або щось пішло не так.</string>
     <string name="your_pc">ваш ПК</string>
-    <string name="camera_permission_needed">NectarLink потребує камеру, щоб відсканувати код спарювання. Нічого не записується.</string>
+    <string name="camera_permission_needed">Duoverse потребує камеру, щоб відсканувати код спарювання. Нічого не записується.</string>
 
     <!-- Home -->
     <string name="home_title">Головна</string>
@@ -66,10 +66,10 @@
     <string name="settings_about">Про застосунок</string>
     <string name="settings_notifications">Сповіщення</string>
     <string name="notifications_title">Показувати сповіщення на ПК</string>
-    <string name="notifications_off">NectarLink потребує доступу до сповіщень, щоб показувати сповіщення цього телефона на ПК.</string>
+    <string name="notifications_off">Duoverse потребує доступу до сповіщень, щоб показувати сповіщення цього телефона на ПК.</string>
     <string name="notifications_restricted">Перемикач неактивний? Відкрийте «Про застосунок», натисніть ⋮, виберіть «Дозволити обмежені налаштування» й спробуйте ще раз.</string>
     <string name="action_allow">Дозволити</string>
-    <string name="clip_share_label">Надіслати через NectarLink</string>
+    <string name="clip_share_label">Надіслати через Duoverse</string>
     <string name="process_text_send">Надіслати на ПК</string>
     <string name="drop_send_to">Відпустіть, щоб надіслати на %1$s</string>
     <string name="drop_send">Відпустіть, щоб надіслати</string>
@@ -84,10 +84,10 @@
     <string name="media_seek">Позиція в треку</string>
     <string name="action_send_files">Надіслати файли</string>
     <string name="action_send_folder">Надіслати папку</string>
-    <string name="input_service_label">NectarLink: керування з ПК</string>
+    <string name="input_service_label">Duoverse: керування з ПК</string>
     <string name="input_service_description">Дозволяє миші й клавіатурі ПК торкатися, проводити й друкувати на цьому телефоні, поки ви показуєте його екран на спареному ПК або друкуєте на ньому з ПК. Більше нічого не зчитує.</string>
     <string name="control_title">Миша й клавіатура ПК</string>
-    <string name="control_off">Торкайтеся, гортайте й друкуйте з ПК, поки він показує цей екран. Увімкніть NectarLink у спеціальних можливостях.</string>
+    <string name="control_off">Торкайтеся, гортайте й друкуйте з ПК, поки він показує цей екран. Увімкніть Duoverse у спеціальних можливостях.</string>
     <string name="control_harmony_blocked">Недоступно в HarmonyOS. HarmonyOS не дає застосункам Android керувати екраном.</string>
     <string name="elevated_harmony_unavailable">Потрібне бездротове налагодження Android, якого HarmonyOS не надає застосункам Android.</string>
     <string name="dnd_access_title">«Не турбувати» й беззвучний режим</string>
@@ -95,40 +95,40 @@
     <string name="write_settings_title">Яскравість екрана</string>
     <string name="write_settings_off">Дозвольте ПК змінювати яскравість екрана цього телефона.</string>
     <string name="local_network_title">Доступ до ПК у цій мережі</string>
-    <string name="local_network_text">Android питає, перш ніж застосунок звернеться до пристроїв у вашій мережі. NectarLink це потрібно, щоб дістатися ПК.</string>
+    <string name="local_network_text">Android питає, перш ніж застосунок звернеться до пристроїв у вашій мережі. Duoverse це потрібно, щоб дістатися ПК.</string>
     <string name="channel_elevated">Налаштування бездротового налагодження</string>
     <string name="elevated_title">Elevated</string>
     <string name="elevated_not_set_up">Сенсорне введення в реальному часі, усі клавіші, а також вимкнення мікрофона, утримання й клавіатура під час дзвінків з ПК.</string>
     <string name="elevated_turn_on_wireless">Вмикати бездротове налагодження автоматично</string>
     <string name="elevated_turn_on_wireless_hint">Воно потрібне для Elevated, тож вмикається знову, коли виявиться вимкненим, але лише в мережах, де воно вже працювало. Вимкніть це, щоб вмикати його самостійно в параметрах розробника.</string>
-    <string name="elevated_watchdog_title">Повертати NectarLink, якщо телефон його закриє</string>
-    <string name="elevated_watchdog_hint">Поки працює Elevated, він знову запускає NectarLink, якщо телефон закрив його у фоні. Після виходу або примусової зупинки NectarLink залишається вимкненим.</string>
+    <string name="elevated_watchdog_title">Повертати Duoverse, якщо телефон його закриє</string>
+    <string name="elevated_watchdog_hint">Поки працює Elevated, він знову запускає Duoverse, якщо телефон закрив його у фоні. Після виходу або примусової зупинки Duoverse залишається вимкненим.</string>
     <string name="elevated_waiting">Чекаємо на бездротове налагодження. Увімкніть його в параметрах розробника.</string>
     <string name="elevated_starting">Запуск…</string>
     <string name="elevated_running">Увімкнено: миша й клавіатура ПК працюють як справжній сенсорний екран і клавіатура.</string>
     <string name="elevated_failed">Не вдалося запустити. Перевірте, чи ввімкнено бездротове налагодження, і спробуйте ще раз.</string>
-    <string name="elevated_not_paired">Телефон забув спарювання з NectarLink. Налаштуйте його знову.</string>
+    <string name="elevated_not_paired">Телефон забув спарювання з Duoverse. Налаштуйте його знову.</string>
     <string name="elevated_start_with">Запускати через</string>
     <string name="elevated_method_wireless">Бездротово</string>
     
     <string name="elevated_set_up">Налаштувати</string>
     <string name="elevated_root_hint">Цей телефон має root, тож Elevated може запускатися через root: без спарювання, і він сам відновлюється після перезавантаження чи поза Wi-Fi. Він отримує ті самі дозволи, що й через бездротове налагодження.</string>
     <string name="elevated_running_root">Увімкнено через root: миша й клавіатура ПК працюють як справжній сенсорний екран і клавіатура.</string>
-    <string name="elevated_root_failed">Root не дозволено, або ваш менеджер root не може запустити помічник NectarLink від імені користувача shell. У KernelSU чи APatch спершу додайте NectarLink до списку Superuser і спробуйте ще раз. Або налаштуйте через бездротове налагодження.</string>
-    <string name="elevated_root_no_groups">Ваш менеджер root запустив помічник NectarLink від імені користувача shell, але без груп користувача shell, тож помічник не зміг відкрити з’єднання. Magisk 26 або новіший їх надає: оновіть Magisk і спробуйте ще раз. Або налаштуйте через бездротове налагодження.</string>
+    <string name="elevated_root_failed">Root не дозволено, або ваш менеджер root не може запустити помічник Duoverse від імені користувача shell. У KernelSU чи APatch спершу додайте Duoverse до списку Superuser і спробуйте ще раз. Або налаштуйте через бездротове налагодження.</string>
+    <string name="elevated_root_no_groups">Ваш менеджер root запустив помічник Duoverse від імені користувача shell, але без груп користувача shell, тож помічник не зміг відкрити з’єднання. Magisk 26 або новіший їх надає: оновіть Magisk і спробуйте ще раз. Або налаштуйте через бездротове налагодження.</string>
     <string name="elevated_shizuku_hint">Shizuku встановлено, тож Elevated може запускатися через нього: без власного спарювання, і він працює поза Wi-Fi, поки працює Shizuku. Він отримує ті самі дозволи, що й через бездротове налагодження.</string>
     <string name="elevated_running_shizuku">Увімкнено через Shizuku: миша й клавіатура ПК працюють як справжній сенсорний екран і клавіатура.</string>
-    <string name="elevated_shizuku_waiting">Чекаємо на Shizuku. Запустіть його в застосунку Shizuku, а потім відкрийте NectarLink.</string>
+    <string name="elevated_shizuku_waiting">Чекаємо на Shizuku. Запустіть його в застосунку Shizuku, а потім відкрийте Duoverse.</string>
     <string name="elevated_shizuku_not_running">Shizuku не запущено. Запустіть його в застосунку Shizuku й спробуйте ще раз.</string>
-    <string name="elevated_shizuku_denied">Shizuku не впустив NectarLink. Дозвольте це в Shizuku (і оновіть Shizuku, якщо він старий), а потім спробуйте ще раз.</string>
+    <string name="elevated_shizuku_denied">Shizuku не впустив Duoverse. Дозвольте це в Shizuku (і оновіть Shizuku, якщо він старий), а потім спробуйте ще раз.</string>
     <string name="elevated_shizuku_root">Shizuku працює з root, а Elevated запускає свій помічник лише від імені користувача shell. Запустіть Shizuku через бездротове налагодження або використовуйте root.</string>
     <string name="elevated_open_shizuku">Відкрити Shizuku</string>
     <string name="elevated_turn_off">Вимкнути</string>
     <string name="elevated_try_again">Спробувати ще раз</string>
     <string name="elevated_steps_title">Налаштування бездротового налагодження</string>
-    <string name="elevated_steps">Одноразові коди в сповіщеннях, які Android приховує як чутливі, теж надходять на ПК.\n\n1. Увімкніть параметри розробника: у Налаштування › Про телефон натисніть «Номер збірки» 7 разів.\n2. У параметрах розробника ввімкніть «Бездротове налагодження» (у мережі Wi-Fi), відкрийте його й натисніть «Підключити пристрій за допомогою коду».\n3. Введіть 6-значний код у сповіщенні NectarLink, не закриваючи вікно з кодом.</string>
+    <string name="elevated_steps">Одноразові коди в сповіщеннях, які Android приховує як чутливі, теж надходять на ПК.\n\n1. Увімкніть параметри розробника: у Налаштування › Про телефон натисніть «Номер збірки» 7 разів.\n2. У параметрах розробника ввімкніть «Бездротове налагодження» (у мережі Wi-Fi), відкрийте його й натисніть «Підключити пристрій за допомогою коду».\n3. Введіть 6-значний код у сповіщенні Duoverse, не закриваючи вікно з кодом.</string>
     <string name="elevated_open_developer">Відкрити параметри розробника</string>
-    <string name="elevated_pair_title">Спарити NectarLink з бездротовим налагодженням</string>
+    <string name="elevated_pair_title">Спарити Duoverse з бездротовим налагодженням</string>
     <string name="elevated_pair_text">У «Бездротовому налагодженні» натисніть «Підключити пристрій за допомогою коду» й введіть код тут.</string>
     <string name="elevated_pair_action">Ввести код</string>
     <string name="elevated_pair_collapsed">Потягніть це сповіщення вниз (на телефонах Xiaomi — утримуйте його), а потім натисніть «Ввести код».</string>
@@ -136,7 +136,7 @@
     <string name="elevated_pair_hint">6-значний код спарювання</string>
     <string name="elevated_pair_type">Ввести в застосунку</string>
     <string name="elevated_pair_type_code">Ввести код</string>
-    <string name="elevated_pair_no_reply">Код не надійшов. Натисніть «Ввести в застосунку», щоб ввести його в NectarLink.</string>
+    <string name="elevated_pair_no_reply">Код не надійшов. Натисніть «Ввести в застосунку», щоб ввести його в Duoverse.</string>
     <string name="elevated_pair_beside">Введіть 6-значний код із «Підключити пристрій за допомогою коду». Налаштування скидають код, щойно їх щось закриває, тож тримайте їх відкритими поруч із цим вікном: на планшеті в режимі розділеного екрана.</string>
     <string name="elevated_pair_open_beside">Відкрити налаштування поруч</string>
     <string name="elevated_pair_button">Спарити</string>
@@ -183,7 +183,7 @@
     <string name="transfer_pause">Пауза</string>
     <string name="transfer_resume">Продовжити</string>
     <string name="transfer_paused_progress">Призупинено · %1$s / %2$s</string>
-    <string name="transfer_received_from">Від %1$s · у Download/Nectarlink</string>
+    <string name="transfer_received_from">Від %1$s · у Download/Duoverse</string>
     <string name="transfer_app_received_from">Від %1$s · натисніть, щоб встановити</string>
     <string name="transfer_install">Встановити</string>
     <string name="transfer_sent_to">Надіслано на %1$s</string>
@@ -208,7 +208,7 @@
     <string name="clip_auto_image_too_large_title">Скопійоване зображення не надіслано</string>
     <string name="clip_auto_image_too_large">Зображення понад %1$d МБ не надсилаються автоматично.</string>
     <string name="clip_image_unreadable">Не вдається прочитати це зображення.</string>
-    <string name="clip_image_unsupported">Оновіть NectarLink на %1$s, щоб надсилати туди зображення.</string>
+    <string name="clip_image_unsupported">Оновіть Duoverse на %1$s, щоб надсилати туди зображення.</string>
     <string name="clip_nothing_shared">Немає тексту для надсилання.</string>
     <string name="clipboard_history_title">Історія буфера обміну</string>
     <string name="clipboard_history_subtitle">Останні 50 фрагментів з вашими ПК і закріплені, зашифровані на цьому телефоні.</string>
@@ -247,22 +247,22 @@
     <string name="clip_image_received_from">Зображення скопійовано з %1$s</string>
     <string name="clip_image_save_prompt">Натисніть «Зберегти», щоб залишити копію у «Фото»</string>
     <string name="settings_clipboard_save_images">Автоматично зберігати скопійовані зображення</string>
-    <string name="settings_clipboard_save_images_hint">Зберігає копію зображень, скопійованих на ПК, у Pictures/Nectarlink, щоб ними можна було поділитися в будь-якому застосунку.</string>
+    <string name="settings_clipboard_save_images_hint">Зберігає копію зображень, скопійованих на ПК, у Pictures/Duoverse, щоб ними можна було поділитися в будь-якому застосунку.</string>
     <string name="background_title">Лишатися доступним у фоні</string>
-    <string name="background_text">Android призупиняє NectarLink, щоб заощадити заряд, тож ПК не може до нього дістатися. Дозвольте йому працювати у фоні.</string>
+    <string name="background_text">Android призупиняє Duoverse, щоб заощадити заряд, тож ПК не може до нього дістатися. Дозвольте йому працювати у фоні.</string>
     <string name="background_on">Дозволено лишатися на зв\'язку у фоні</string>
     <string name="settings_run_in_background">Працювати у фоні</string>
-    <string name="settings_run_in_background_hint">Тримає цей телефон доступним для ПК. Коли вимкнено, NectarLink підключається лише тоді, коли відкритий, і сповіщення зникає.</string>
+    <string name="settings_run_in_background_hint">Тримає цей телефон доступним для ПК. Коли вимкнено, Duoverse підключається лише тоді, коли відкритий, і сповіщення зникає.</string>
     <string name="home_background_off_title">Фонове з\'єднання вимкнено</string>
-    <string name="home_background_off_text">NectarLink підключається лише тоді, коли застосунок відкритий. Увімкніть, щоб цей телефон лишався доступним для ПК.</string>
+    <string name="home_background_off_text">Duoverse підключається лише тоді, коли застосунок відкритий. Увімкніть, щоб цей телефон лишався доступним для ПК.</string>
     <string name="battery_open_oem_settings">Налаштування батареї</string>
-    <string name="battery_guide_samsung">На Samsung: відкрийте Про застосунок › Батарея › виберіть «Без обмежень», а в Обслуговування пристрою › Батарея › Обмеження використання у фоні переконайтеся, що NectarLink ніколи не переводиться в сон.</string>
-    <string name="battery_guide_xiaomi">На Xiaomi / HyperOS / MIUI: увімкніть «Автозапуск» для NectarLink, а в Про застосунок › Економія заряду виберіть «Без обмежень».</string>
+    <string name="battery_guide_samsung">На Samsung: відкрийте Про застосунок › Батарея › виберіть «Без обмежень», а в Обслуговування пристрою › Батарея › Обмеження використання у фоні переконайтеся, що Duoverse ніколи не переводиться в сон.</string>
+    <string name="battery_guide_xiaomi">На Xiaomi / HyperOS / MIUI: увімкніть «Автозапуск» для Duoverse, а в Про застосунок › Економія заряду виберіть «Без обмежень».</string>
     <string name="battery_guide_oneplus">На OnePlus / OxygenOS: відкрийте Про застосунок › Використання батареї › увімкніть «Дозволити фонову активність» і «Дозволити автозапуск».</string>
     <string name="battery_guide_oppo_realme">На Oppo / Realme: відкрийте Про застосунок › Використання батареї › увімкніть «Дозволити фонову активність» і «Дозволити автозапуск».</string>
     <string name="battery_guide_vivo">На Vivo / Funtouch / OriginOS: відкрийте Про застосунок › Батарея › виберіть «Без обмежень» (високе енергоспоживання у фоні) і дозвольте автозапуск.</string>
-    <string name="battery_guide_huawei">На Huawei / Honor: відкрийте Запуск застосунків (Диспетчер телефона) › вимкніть «Керувати автоматично» для NectarLink і залиште ввімкненими «Автозапуск», «Вторинний запуск» і «Робота у фоні».</string>
-    <string name="battery_guide_transsion">На Infinix / Tecno / itel: відкрийте Про застосунок › Батарея й виберіть «Без обмежень», а потім відкрийте Налаштування › Батарея › Power Consumption Ranking › NectarLink і в Power Consumption Behavior Control виберіть No Restrictions. Якщо на телефоні є Phone Master, також увімкніть у ньому автозапуск або додайте віджет NectarLink на головний екран.</string>
+    <string name="battery_guide_huawei">На Huawei / Honor: відкрийте Запуск застосунків (Диспетчер телефона) › вимкніть «Керувати автоматично» для Duoverse і залиште ввімкненими «Автозапуск», «Вторинний запуск» і «Робота у фоні».</string>
+    <string name="battery_guide_transsion">На Infinix / Tecno / itel: відкрийте Про застосунок › Батарея й виберіть «Без обмежень», а потім відкрийте Налаштування › Батарея › Power Consumption Ranking › Duoverse і в Power Consumption Behavior Control виберіть No Restrictions. Якщо на телефоні є Phone Master, також увімкніть у ньому автозапуск або додайте віджет Duoverse на головний екран.</string>
     <string name="battery_guide_pixel">На Pixel: відкрийте Про застосунок › Використання батареї застосунком › натисніть «Дозволити використання у фоні» й виберіть «Без обмежень».</string>
     <string name="action_manage">Керувати</string>
     <string name="action_app_info">Про застосунок</string>
@@ -271,11 +271,11 @@
     <string name="hive_invite_text">Мед на вугільному тлі або теплий віск із живими стільниками за застосунком. Змінити можна будь-коли в налаштуваннях.</string>
     <string name="hive_invite_try">Спробувати Hive</string>
     <string name="hive_invite_dismiss">Не зараз</string>
-    <string name="star_channel">Проєкт NectarLink</string>
-    <string name="star_title">Подобається NectarLink?</string>
+    <string name="star_channel">Проєкт Duoverse</string>
+    <string name="star_title">Подобається Duoverse?</string>
     <string name="star_text">Натисніть, щоб поставити зірку на GitHub. Це допоможе іншим його знайти.</string>
-    <string name="support_title">Підтримати NectarLink</string>
-    <string name="support_body">NectarLink безкоштовний і з відкритим кодом. Якщо він хоч трохи полегшує вам життя, ви можете допомогти йому розвиватися. Дякуємо!</string>
+    <string name="support_title">Підтримати Duoverse</string>
+    <string name="support_body">Duoverse безкоштовний і з відкритим кодом. Якщо він хоч трохи полегшує вам життя, ви можете допомогти йому розвиватися. Дякуємо!</string>
     <string name="support_action">Підтримати</string>
     <string name="settings_comb_motion">Анімовані стільники</string>
     <string name="settings_comb_motion_hint">Стільники дихають і пульсують. Вони нерухомі, коли ввімкнено «Вимкнути анімацію» або економію заряду.</string>
@@ -284,10 +284,10 @@
     <string name="mode_system">Системний</string>
     <string name="mode_light">Світлий</string>
     <string name="mode_dark">Темний</string>
-    <string name="about_version">NectarLink %1$s</string>
+    <string name="about_version">Duoverse %1$s</string>
     <string name="unpair_title">Розірвати спарювання з %1$s?</string>
     <string name="unpair_text">Обидва пристрої забудуть одне одного. Спарити їх знову можна будь-коли.</string>
-    <string name="core_failed">Не вдалося запустити NectarLink: %1$s</string>
+    <string name="core_failed">Не вдалося запустити Duoverse: %1$s</string>
 
     <!-- Actions -->
     <string name="action_pair">Спарити</string>
@@ -309,32 +309,32 @@
     <string name="action_pair_new">Спарити ще один ПК</string>
     <string name="action_refresh">Оновити</string>
     <string name="action_update">Оновити</string>
-    <string name="update_title">Доступний NectarLink %1$s</string>
+    <string name="update_title">Доступний Duoverse %1$s</string>
     <string name="update_text">Отримайте найновіші покращення й виправлення.</string>
     <string name="update_downloading">Завантаження…</string>
     <string name="update_downloading_progress">Завантаження · %1$s з %2$s</string>
     <string name="update_waiting_network">Чекаємо на з\'єднання. Завантаження продовжиться з місця зупинки.</string>
     <string name="update_installing">Встановлення. Android може попросити підтвердження.</string>
-    <string name="update_not_allowed">Дозвольте NectarLink встановлювати свої оновлення. Оновлення продовжиться, коли ви повернетеся.</string>
+    <string name="update_not_allowed">Дозвольте Duoverse встановлювати свої оновлення. Оновлення продовжиться, коли ви повернетеся.</string>
     <string name="update_damaged">Завантаження пошкоджене, тому його не встановлено. Спробуйте ще раз.</string>
     <string name="update_offline">Не вдалося завантажити оновлення. Спробуйте ще раз, коли будете в мережі.</string>
     <string name="update_install_failed">Android не встановив оновлення. Спробуйте ще раз.</string>
     <string name="update_whats_new">Що нового</string>
     <string name="update_check">Перевірити оновлення</string>
     <string name="update_checking">Перевірка оновлень…</string>
-    <string name="update_up_to_date_version">NectarLink %1$s — остання версія.</string>
-    <string name="update_current_version">У вас NectarLink %1$s.</string>
+    <string name="update_up_to_date_version">Duoverse %1$s — остання версія.</string>
+    <string name="update_current_version">У вас Duoverse %1$s.</string>
     <string name="update_check_failed">Не вдалося перевірити оновлення. Перевірте інтернет-з\'єднання.</string>
-    <string name="update_unverified">Не вдалося перевірити оновлення: список оновлень не підписаний NectarLink. Спробуйте пізніше.</string>
+    <string name="update_unverified">Не вдалося перевірити оновлення: список оновлень не підписаний Duoverse. Спробуйте пізніше.</string>
     <string name="action_lock_pc">Заблокувати ПК</string>
     <string name="action_unlock_pc">Розблокувати ПК</string>
     <string name="pc_unlock_unavailable">Заблокуйте ПК і спробуйте ще раз, коли обидва пристрої будуть у тій самій мережі.</string>
-    <string name="pc_unlock_off">Розблокування вимкнено для %1$s. Увімкніть його в NectarLink на ПК і на цьому телефоні.</string>
+    <string name="pc_unlock_off">Розблокування вимкнено для %1$s. Увімкніть його в Duoverse на ПК і на цьому телефоні.</string>
     <string name="pc_unlock_away">Підключіть цей телефон до тієї самої мережі, що й %1$s, і спробуйте ще раз.</string>
     <string name="pc_unlock_not_locked">%1$s не заблоковано, тож розблоковувати нічого.</string>
     <string name="pc_unlock_password_first">Увійдіть на %1$s один раз із паролем. Після перезапуску це потрібно, перш ніж цей телефон зможе його розблокувати.</string>
-    <string name="pc_unlock_not_enrolled">Розблокування цим телефоном не налаштовано для облікового запису на %1$s. Увімкніть його в NectarLink на ПК.</string>
-    <string name="pc_unlock_not_ready">Зараз %1$s не можна розблокувати звідси. Перезапустіть NectarLink на ПК і спробуйте ще раз.</string>
+    <string name="pc_unlock_not_enrolled">Розблокування цим телефоном не налаштовано для облікового запису на %1$s. Увімкніть його в Duoverse на ПК.</string>
+    <string name="pc_unlock_not_ready">Зараз %1$s не можна розблокувати звідси. Перезапустіть Duoverse на ПК і спробуйте ще раз.</string>
     <string name="pc_unlock_busy">%1$s уже розблоковується. Спробуйте ще раз за кілька секунд.</string>
     <string name="action_sleep_pc">Сон</string>
     <string name="action_hibernate_pc">Глибокий сон</string>
@@ -407,12 +407,12 @@
     </plurals>
     <string name="reconnect_forget">Забути їх</string>
     <string name="reconnect_give_up_title">Припинити пошук через</string>
-    <string name="reconnect_give_up_body">Якщо ПК недоступний так довго, телефон припиняє пошук, доки не зміниться мережа або ви не відкриєте NectarLink. З варіантом «Не припиняти» телефон шукає без зупинки.</string>
+    <string name="reconnect_give_up_body">Якщо ПК недоступний так довго, телефон припиняє пошук, доки не зміниться мережа або ви не відкриєте Duoverse. З варіантом «Не припиняти» телефон шукає без зупинки.</string>
     <string name="reconnect_give_up_never_stop">Не припиняти</string>
     <string name="reconnect_give_up_15_min">15 хв</string>
     <string name="reconnect_give_up_1_hour">1 година</string>
     <string name="reconnect_give_up_4_hours">4 години</string>
-    <string name="notification_stopped_looking">Пошук ПК припинено. Відкрийте NectarLink, щоб шукати знову</string>
+    <string name="notification_stopped_looking">Пошук ПК припинено. Відкрийте Duoverse, щоб шукати знову</string>
     <string name="notification_unknown_network">У цій мережі ПК не шукається</string>
     <string name="notification_not_paired">Ще не спарено з жодним ПК</string>
     <plurals name="transfer_files">
@@ -450,11 +450,11 @@
     <string name="settings_ring_sound_unnamed">вибраний звук</string>
     <string name="settings_ring_sound_picker">Звук, коли ПК дзвонить на цей телефон</string>
     <string name="settings_hide_from_recents">Приховати з нещодавніх застосунків</string>
-    <string name="settings_hide_from_recents_hint">NectarLink не показується на екрані нещодавніх застосунків, тож його не закриєте випадково, очищаючи цей екран.</string>
+    <string name="settings_hide_from_recents_hint">Duoverse не показується на екрані нещодавніх застосунків, тож його не закриєте випадково, очищаючи цей екран.</string>
     <string name="settings_assist_on_demand">Assist лише тоді, коли ПК використовує телефон</string>
     <string name="settings_assist_on_demand_hint">З Elevated служба Assist вмикається, поки ПК показує цей телефон чи друкує на ньому, і вимикається трохи згодом. Для застосунків, які не відкриваються, поки ввімкнено службу спеціальних можливостей.</string>
     <string name="settings_assist_always_listed">Завжди показувати Assist у спеціальних можливостях Android</string>
-    <string name="settings_assist_always_listed_hint">Поки Assist вимкнено, NectarLink приховує його від Android, щоб банківські застосунки його не бачили. Увімкніть, якщо NectarLink зник із налаштувань спеціальних можливостей Android. Банківські застосунки тоді теж його бачитимуть.</string>
+    <string name="settings_assist_always_listed_hint">Поки Assist вимкнено, Duoverse приховує його від Android, щоб банківські застосунки його не бачили. Увімкніть, якщо Duoverse зник із налаштувань спеціальних можливостей Android. Банківські застосунки тоді теж його бачитимуть.</string>
     <string name="settings_hide_phone_keyboard">Ховати клавіатуру телефону під час друку з ПК</string>
     <string name="settings_hide_phone_keyboard_hint">Приховує екранну клавіатуру, поки ПК друкує на цьому телефоні, і повертає її, щойно ви зупинитесь. Потрібна служба Assist.</string>
     <string name="settings_touchpad_sensitivity">Швидкість тачпада</string>
@@ -520,11 +520,11 @@
     <string name="remote_dictate_no_recognizer">На цьому телефоні не встановлено розпізнавання мовлення.</string>
     <string name="remote_dictate_no_speech">Нічого не почули. Натисніть або утримуйте «Диктувати», щоб спробувати ще раз.</string>
     <string name="remote_dictate_error">Розпізнавання мовлення не завершилося. Натисніть або утримуйте «Диктувати», щоб спробувати ще раз.</string>
-    <string name="remote_dictate_permission_needed">NectarLink потребує доступу до мікрофона, щоб диктувати в %1$s.</string>
+    <string name="remote_dictate_permission_needed">Duoverse потребує доступу до мікрофона, щоб диктувати в %1$s.</string>
     <string name="remote_denied_title">Дозвольте керування на %1$s</string>
-    <string name="remote_denied_text">На %1$s дозвольте керування з цього телефона в запиті NectarLink або в Налаштування › Керування › Віддалена миша, клавіатура й Deck.</string>
+    <string name="remote_denied_text">На %1$s дозвольте керування з цього телефона в запиті Duoverse або в Налаштування › Керування › Віддалена миша, клавіатура й Deck.</string>
     <string name="remote_offline_text">%1$s зараз не підключено.</string>
-    <string name="remote_unsupported_text">Оновіть NectarLink на %1$s, щоб керувати ним із цього телефона.</string>
+    <string name="remote_unsupported_text">Оновіть Duoverse на %1$s, щоб керувати ним із цього телефона.</string>
     <string name="remote_slide_next">Наступний слайд</string>
     <string name="remote_slide_prev">Попередній</string>
     <string name="remote_slide_start">Почати показ</string>
@@ -584,7 +584,7 @@
     <string name="screen_controls_monitor">Перемкнути монітор</string>
     <string name="screen_controls_quality">Якість трансляції</string>
     <string name="screen_controls_missing_tile">Плитка Deck недоступна</string>
-    <string name="screen_controls_update_deck">Оновіть NectarLink на ПК, щоб додати раніше створені плитки Deck.</string>
+    <string name="screen_controls_update_deck">Оновіть Duoverse на ПК, щоб додати раніше створені плитки Deck.</string>
 
     <!-- Voice recorder to PC -->
     <string name="action_record_pc">Запис</string>
@@ -599,7 +599,7 @@
     <string name="call_audio_notification_text">Ви говорите й слухаєте через ПК.</string>
     <string name="call_audio_back">Повернути на телефон</string>
     <string name="call_audio_lost_title">Звук дзвінка знову на телефоні</string>
-    <string name="call_audio_lost_text">Цей телефон перестав дозволяти NectarLink передавати звук дзвінка на %1$s, тому цей дзвінок залишається на телефоні.</string>
+    <string name="call_audio_lost_text">Цей телефон перестав дозволяти Duoverse передавати звук дзвінка на %1$s, тому цей дзвінок залишається на телефоні.</string>
     <string name="mic_request_title">%1$s хоче використати мікрофон цього телефона</string>
     <string name="mic_request_text">Натисніть, щоб почати. Він працює, доки ви чи ПК його не зупините.</string>
     <string name="mic_request_start">Почати</string>
@@ -617,10 +617,10 @@
     <string name="unlock_prompt_text">Підтверджуйте, лише якщо ви зараз за цим ПК.</string>
     <string name="unlock_pc_toggle">Розблоковувати цей ПК відбитком пальця</string>
     <string name="unlock_pc_toggle_hint">Увімкніть тут і на ПК. Кожне розблокування питає відбиток пальця.</string>
-    <string name="unlock_prompt_directly_hint">Щоб одразу бачити запит відбитка пальця замість сповіщення, яке треба натиснути, дозвольте NectarLink показуватися поверх інших застосунків.</string>
+    <string name="unlock_prompt_directly_hint">Щоб одразу бачити запит відбитка пальця замість сповіщення, яке треба натиснути, дозвольте Duoverse показуватися поверх інших застосунків.</string>
     <string name="unlock_prompt_directly_action">Дозволити</string>
     <string name="unlock_key_refused_title">Не вдається налаштувати розблокування %1$s</string>
-    <string name="unlock_key_refused_text">Захищене сховище ключів цього телефона відхилило ключ, тож він не може розблокувати ваш ПК. Надішліть звіт із NectarLink, щоб ми могли розібратися.</string>
+    <string name="unlock_key_refused_text">Захищене сховище ключів цього телефона відхилило ключ, тож він не може розблокувати ваш ПК. Надішліть звіт із Duoverse, щоб ми могли розібратися.</string>
     <string name="mic_pc_toggle_hint_auto">Увімкнено за замовчуванням. Цей ПК може попросити мікрофон, і він одразу вмикається.</string>
     <string name="start_without_asking_toggle">Вмикати камеру й мікрофон без запиту</string>
     <string name="start_without_asking_hint">Коли цей ПК попросить, вони вмикаються одразу, без натискання на телефоні. Потрібен Elevated. Без нього телефон питає як завжди.</string>
@@ -635,7 +635,7 @@
     <string name="recorder_notification_recording">Запис для %1$s</string>
     <string name="recorder_notification_paused">Запис призупинено (%1$s)</string>
     <string name="recorder_permission_title">Дозвольте доступ до мікрофона</string>
-    <string name="recorder_permission_text">NectarLink використовує мікрофон лише під час запису голосової нотатки для %1$s.</string>
+    <string name="recorder_permission_text">Duoverse використовує мікрофон лише під час запису голосової нотатки для %1$s.</string>
     <string name="recorder_allow_mic">Дозволити мікрофон</string>
     <string name="recorder_offline_hint">Записи зберігаються на цьому телефоні й надсилаються автоматично, коли %1$s під\'єднається.</string>
     <string name="recorder_status_ready">Готово до запису для %1$s</string>
@@ -669,9 +669,9 @@
     <string name="deck_muted">Звук вимкнено</string>
     <string name="deck_live">Наживо</string>
     <string name="deck_volume_percent">%1$d%%</string>
-    <string name="deck_empty_page">На цій сторінці ще немає плиток. Додайте їх у NectarLink на %1$s.</string>
+    <string name="deck_empty_page">На цій сторінці ще немає плиток. Додайте їх у Duoverse на %1$s.</string>
     <string name="deck_commands_denied_title">Дозвольте команди на %1$s</string>
-    <string name="deck_commands_denied_text">Щоб виконувати команди оболонки з цього телефона, увімкніть «Виконувати команди оболонки з Deck» для цього телефона в NectarLink › Налаштування › Керування на %1$s.</string>
+    <string name="deck_commands_denied_text">Щоб виконувати команди оболонки з цього телефона, увімкніть «Виконувати команди оболонки з Deck» для цього телефона в Duoverse › Налаштування › Керування на %1$s.</string>
     <string name="deck_hint">Налаштовуйте плитки в Deck на %1$s</string>
     <string name="pc_audio_volume">Гучність</string>
     <string name="pc_audio_mute">Вимкнути звук</string>
@@ -710,7 +710,7 @@
     <string name="webcam_request_title">%1$s хоче використати вашу камеру</string>
     <string name="webcam_request_text">Натисніть, щоб відкрити керування вебкамерою й почати трансляцію.</string>
     <string name="webcam_permission_title">Дозвольте доступ до камери</string>
-    <string name="webcam_permission_text">NectarLink використовує камеру лише під час трансляції відео на %1$s як вебкамери.</string>
+    <string name="webcam_permission_text">Duoverse використовує камеру лише під час трансляції відео на %1$s як вебкамери.</string>
     <string name="webcam_allow_camera">Дозволити камеру</string>
     <string name="webcam_status_connecting">Підключення камери до %1$s…</string>
     <string name="webcam_status_ready">Готово до трансляції на %1$s</string>
@@ -789,7 +789,7 @@
     <string name="settings_localsend_subtitle">Надсилайте й отримуйте файли з пристроями LocalSend поблизу. Вимкнено за замовчуванням. Про вхідні файли завжди спершу питає.</string>
     <string name="localsend_card_title">LocalSend поблизу</string>
     <string name="localsend_card_empty">У цій мережі Wi-Fi ще не знайдено пристроїв LocalSend.</string>
-    <string name="localsend_card_paired_note">Спарені пристрої надсилають через NectarLink і тут не показуються.</string>
+    <string name="localsend_card_paired_note">Спарені пристрої надсилають через Duoverse і тут не показуються.</string>
     <string name="localsend_nearby_device">Пристрій поблизу</string>
     <string name="action_accept">Прийняти</string>
     <string name="action_decline">Відхилити</string>
@@ -939,7 +939,7 @@
     <string name="widget_choose_pc">Виберіть ПК</string>
     <string name="widget_power_offline">Керування живленням з\'являється, поки %1$s підключено.</string>
     <string name="widget_pc_no_pc">Немає спареного ПК</string>
-    <string name="widget_pc_tap_to_pair">Натисніть, щоб відкрити NectarLink і спарити ПК</string>
+    <string name="widget_pc_tap_to_pair">Натисніть, щоб відкрити Duoverse і спарити ПК</string>
     <string name="widget_pc_connected">Підключено</string>
     <string name="widget_pc_offline">Не в мережі</string>
     <string name="widget_pc_waking">Пробудження…</string>
@@ -954,8 +954,8 @@
 
     <!-- Companion Device Manager proximity wake -->
     <string name="companion_wake_title">Пробуджувати, коли ПК поруч (Companion Device)</string>
-    <string name="companion_wake_on">Пов\'язано · Android пробуджує NectarLink, коли ПК поруч</string>
-    <string name="companion_wake_off">Пов\'яжіть ПК, щоб Android пробуджував NectarLink, коли його BLE-маяк у зоні досяжності</string>
+    <string name="companion_wake_on">Пов\'язано · Android пробуджує Duoverse, коли ПК поруч</string>
+    <string name="companion_wake_off">Пов\'яжіть ПК, щоб Android пробуджував Duoverse, коли його BLE-маяк у зоні досяжності</string>
     <string name="companion_wake_associate">Пов\'язати</string>
 
     <!-- Flick to Send sheet -->
@@ -972,9 +972,9 @@
     <string name="pc_files_downloading">Завантаження %1$s…</string>
     <string name="pc_files_saved">%1$s збережено в «Завантаження»</string>
     <string name="pc_files_failed">Не вдалося завантажити %1$s</string>
-    <string name="pc_files_not_shared">Увімкніть «Ваш ПК у кишені» в налаштуваннях NectarLink на %1$s.</string>
+    <string name="pc_files_not_shared">Увімкніть «Ваш ПК у кишені» в налаштуваннях Duoverse на %1$s.</string>
     <string name="pc_files_offline">%1$s не підключено.</string>
-    <string name="pc_files_update">Оновіть NectarLink на %1$s, щоб переглядати його файли.</string>
+    <string name="pc_files_update">Оновіть Duoverse на %1$s, щоб переглядати його файли.</string>
     <string name="pc_files_not_found">Цієї папки вже немає на %1$s.</string>
     <string name="pc_files_error">Не вдалося показати цю папку на %1$s. Спробуйте ще раз.</string>
     <string name="pc_files_folder_downloads">Завантаження</string>
@@ -990,7 +990,7 @@
     <string name="mirror_allow_pc_control">Дозволити керування мишею ПК</string>
     <string name="action_open_controls">Керування</string>
     <string name="remote_input_requested_title">ПК намагався керувати цим телефоном</string>
-    <string name="remote_input_requested_text">Увімкніть «NectarLink: керування з ПК» у спеціальних можливостях, щоб користуватися мишею й клавіатурою ПК на цьому телефоні.</string>
+    <string name="remote_input_requested_text">Увімкніть «Duoverse: керування з ПК» у спеціальних можливостях, щоб користуватися мишею й клавіатурою ПК на цьому телефоні.</string>
     <string name="permissions_setup_title">Дозволи й налаштування (лишилося %1$d)</string>
     <string name="permissions_setup_subtitle">Сповіщення, дзвінки, SMS, фото й робота у фоні</string>
     <string name="permissions_setup_hide">Сховати картку налаштування</string>
@@ -1104,10 +1104,10 @@
 
     <string name="walkthrough_perm_access_title">Assist</string>
     <string name="walkthrough_perm_access_does">Керуйте дубльованим екраном телефона з ПК мишею й клавіатурою.</string>
-    <string name="walkthrough_perm_access_requires">Android вимагає служби спеціальних можливостей NectarLink або Elevated.</string>
+    <string name="walkthrough_perm_access_requires">Android вимагає служби спеціальних можливостей Duoverse або Elevated.</string>
 
     <string name="walkthrough_pair_title">Спарити з ПК</string>
-    <string name="walkthrough_pair_subtitle">Відкрийте NectarLink на ПК. Відскануйте його QR-код або виберіть ПК нижче.</string>
+    <string name="walkthrough_pair_subtitle">Відкрийте Duoverse на ПК. Відскануйте його QR-код або виберіть ПК нижче.</string>
     <string name="walkthrough_pair_ready_title">Спарений ПК</string>
     <string name="walkthrough_pair_badge_paired">Спарено</string>
     <string name="walkthrough_pair_device_online">%1$s · Підключено</string>
@@ -1146,7 +1146,7 @@
     <string name="walkthrough_power_elevated_step3">3. Увімкніть «Бездротове налагодження», натисніть «Підключити пристрій за допомогою коду» й введіть 6-значний код у сповіщенні.</string>
 
     <string name="walkthrough_done_title">Налаштування завершено</string>
-    <string name="walkthrough_done_subtitle">NectarLink готовий. Повторно відкрити це налаштування можна будь-коли в Налаштування › Довідка й про застосунок.</string>
+    <string name="walkthrough_done_subtitle">Duoverse готовий. Повторно відкрити це налаштування можна будь-коли в Налаштування › Довідка й про застосунок.</string>
     <string name="walkthrough_done_summary_heading">Ваше налаштування</string>
     <string name="walkthrough_done_paired_label">Спарений ПК</string>
     <string name="walkthrough_done_no_pc">Поки немає · спарте будь-коли на головній</string>
@@ -1158,7 +1158,7 @@
     <string name="walkthrough_done_no_permissions">Ще жодного не надано</string>
     <string name="walkthrough_done_try_heading">Спробуйте спершу</string>
     <string name="walkthrough_done_try_1">1. Скопіюйте текст і натисніть плитку «Надіслати буфер обміну», щоб вставити його на ПК.</string>
-    <string name="walkthrough_done_try_2">2. Поділіться будь-яким файлом чи посиланням з NectarLink через меню «Поділитися» Android.</string>
+    <string name="walkthrough_done_try_2">2. Поділіться будь-яким файлом чи посиланням з Duoverse через меню «Поділитися» Android.</string>
 
     <!-- Features Guide Chrome -->
     <string name="guide_back">Назад</string>
@@ -1220,12 +1220,12 @@
     <string name="guide_notif_summary">Бачте сповіщення телефона на ПК, закривайте їх або відповідайте на місці.</string>
     <string name="guide_notif_where">Налаштування › Сповіщення</string>
     <string name="guide_notif_needs">Доступ до сповіщень, перемикач «Сповіщення» для ПК увімкнено</string>
-    <string name="guide_notif_need_1">Доступ до сповіщень Android для NectarLink увімкнено.</string>
+    <string name="guide_notif_need_1">Доступ до сповіщень Android для Duoverse увімкнено.</string>
     <string name="guide_notif_need_2">На Android 13+ у «Про застосунок» увімкнено «Дозволити обмежені налаштування», якщо застосунок встановлено з файлу.</string>
     <string name="guide_notif_need_3">ПК спарено й він у мережі.</string>
     <string name="guide_notif_phone_1">Відкрийте Налаштування › Сповіщення й натисніть «Дозволити».</string>
-    <string name="guide_notif_phone_2">Увімкніть NectarLink у доступі до сповіщень Android.</string>
-    <string name="guide_notif_pc_1">Переглядайте сповіщення телефона в центрі сповіщень ПК або у вікні NectarLink.</string>
+    <string name="guide_notif_phone_2">Увімкніть Duoverse у доступі до сповіщень Android.</string>
+    <string name="guide_notif_pc_1">Переглядайте сповіщення телефона в центрі сповіщень ПК або у вікні Duoverse.</string>
     <string name="guide_notif_pc_2">Введіть відповідь у картці й натисніть «Надіслати» або закрийте, щоб прибрати на обох пристроях.</string>
     <string name="guide_notif_opt_1">Дозволити / Керувати: відкриває налаштування доступу до сповіщень Android.</string>
     <string name="guide_notif_opt_2">Перемикач «Сповіщення» для кожного ПК: визначає, чи отримує спарений ПК сповіщення.</string>
@@ -1284,7 +1284,7 @@
     <string name="guide_clip_needs">Спарений ПК; Elevated для автоматичної фонової синхронізації з телефона на ПК</string>
     <string name="guide_clip_need_1">Синхронізація буфера обміну з ПК на телефон і плитка «Надіслати буфер обміну» працюють одразу.</string>
     <string name="guide_clip_need_2">Elevated додає автоматичну синхронізацію буфера обміну з телефона на ПК.</string>
-    <string name="guide_clip_phone_1">Скопіюйте текст чи зображення на телефоні, а потім відкрийте NectarLink або натисніть плитку «Надіслати буфер обміну».</string>
+    <string name="guide_clip_phone_1">Скопіюйте текст чи зображення на телефоні, а потім відкрийте Duoverse або натисніть плитку «Надіслати буфер обміну».</string>
     <string name="guide_clip_phone_2">Натисніть «Історія буфера обміну» на головній, щоб переглядати, закріплювати, копіювати чи видаляти нещодавні фрагменти.</string>
     <string name="guide_clip_pc_1">Скопіюйте текст чи зображення на ПК, щоб надіслати їх у буфер обміну телефона.</string>
     <string name="guide_clip_opt_1">Показати / Сховати: приховує чи показує попередній перегляд останнього фрагмента на головній.</string>
@@ -1316,10 +1316,10 @@
     <string name="guide_files_need_1">Спарений ПК (поки він не в мережі, файли чекають у черзі надсилання до 7 днів).</string>
     <string name="guide_files_phone_1">На головній натисніть «Надіслати файли» або «Надіслати папку» в картці спареного ПК.</string>
     <string name="guide_files_phone_2">Ставте на паузу, продовжуйте чи скасовуйте передачі в картці «Передачі» на головній.</string>
-    <string name="guide_files_pc_1">Перетягніть файли у вікно NectarLink або на Nectar Island біля верхнього краю на ПК.</string>
+    <string name="guide_files_pc_1">Перетягніть файли у вікно Duoverse або на Nectar Island біля верхнього краю на ПК.</string>
     <string name="guide_files_opt_1">Надіслати файли / Надіслати папку: передає окремі файли чи цілі дерева папок.</string>
     <string name="guide_files_opt_2">Пауза / Продовжити: продовжує перервані передачі без повторного надсилання вже переданих байтів.</string>
-    <string name="guide_files_privacy">Файли передаються через QUIC TLS 1.3 з перевіркою цілісності BLAKE3 у Download/Nectarlink.</string>
+    <string name="guide_files_privacy">Файли передаються через QUIC TLS 1.3 з перевіркою цілісності BLAKE3 у Download/Duoverse.</string>
     <string name="guide_files_limits">До 5 000 файлів за раз.</string>
 
     <!-- 8. Send queue -->
@@ -1338,10 +1338,10 @@
     <!-- 9. Send to PC -->
     <string name="guide_share_title">Надіслати на ПК</string>
     <string name="guide_share_summary">Надсилайте посилання, текст, фото чи документи з будь-якого застосунку Android на ПК через системне меню «Поділитися».</string>
-    <string name="guide_share_where">Меню «Поділитися» Android › Надіслати через NectarLink</string>
+    <string name="guide_share_where">Меню «Поділитися» Android › Надіслати через Duoverse</string>
     <string name="guide_share_needs">Спарений ПК</string>
     <string name="guide_share_ext_1">1. Натисніть «Поділитися» в будь-якому браузері, галереї чи застосунку для документів на телефоні.</string>
-    <string name="guide_share_ext_2">2. Виберіть NectarLink («Надіслати через NectarLink» або «Відкрити на ПК»).</string>
+    <string name="guide_share_ext_2">2. Виберіть Duoverse («Надіслати через Duoverse» або «Відкрити на ПК»).</string>
     <string name="guide_share_need_1">Принаймні один спарений ПК.</string>
     <string name="guide_share_phone_1">Поділіться будь-яким посиланням чи файлом через меню Android і виберіть потрібний ПК.</string>
     <string name="guide_share_pc_1">Посилання відкриваються в типовому браузері ПК; файли зберігаються в «Завантаження».</string>
@@ -1358,7 +1358,7 @@
     <string name="guide_storage_need_2">«Переглядати сховище цього телефона у Провіднику» увімкнено для ПК у Налаштування › Ваші пристрої.</string>
     <string name="guide_storage_phone_1">Надайте доступ до всіх файлів або виберіть папки в Налаштування › Файли й фото.</string>
     <string name="guide_storage_phone_2">Увімкніть перемикач сховища для ПК у Налаштування › Ваші пристрої.</string>
-    <string name="guide_storage_pc_1">Відкрийте сховище телефона з NectarLink або Провідника Windows на ПК.</string>
+    <string name="guide_storage_pc_1">Відкрийте сховище телефона з Duoverse або Провідника Windows на ПК.</string>
     <string name="guide_storage_opt_1">Доступ до всіх файлів / Лише вибрані папки: діліться всім сховищем або лише вибраними папками SAF.</string>
     <string name="guide_storage_privacy">Перегляд сховища вимкнено за замовчуванням для кожного ПК, доки ви його не ввімкнете.</string>
     <string name="guide_storage_limits">Android блокує доступ до приватних каталогів застосунків у /Android/data.</string>
@@ -1370,7 +1370,7 @@
     <string name="guide_pc_files_needs">Спарений ПК у мережі з увімкненим спільним доступом до сховища</string>
     <string name="guide_pc_files_need_1">Спарений ПК у мережі, що ділиться своїми папками («Ваш ПК у кишені»).</string>
     <string name="guide_pc_files_phone_1">На головній натисніть «Переглянути файли ПК» в картці спареного ПК і торкніться файлу, щоб завантажити.</string>
-    <string name="guide_pc_files_pc_1">Увімкніть «Ваш ПК у кишені» в налаштуваннях NectarLink на ПК.</string>
+    <string name="guide_pc_files_pc_1">Увімкніть «Ваш ПК у кишені» в налаштуваннях Duoverse на ПК.</string>
     <string name="guide_pc_files_opt_1">Панель «Переглянути файли ПК»: переходьте папками ПК і завантажуйте файли в «Завантаження».</string>
     <string name="guide_pc_files_privacy">Завантажені файли зберігаються локально в папці «Завантаження» телефона.</string>
     <string name="guide_pc_files_limits">Спарений ПК має бути в мережі.</string>
@@ -1445,7 +1445,7 @@
     <string name="guide_webcam_needs">Дозвіл на камеру, спарений ПК у мережі</string>
     <string name="guide_webcam_need_1">Дозвіл на камеру в Android і спарений ПК у мережі.</string>
     <string name="guide_webcam_phone_1">На головній натисніть «Вебкамера» в картці спареного ПК, виберіть роздільність і об\'єктив і натисніть «Запустити вебкамеру».</string>
-    <string name="guide_webcam_pc_1">Дивіться чи записуйте живу трансляцію камери в NectarLink на ПК.</string>
+    <string name="guide_webcam_pc_1">Дивіться чи записуйте живу трансляцію камери в Duoverse на ПК.</string>
     <string name="guide_webcam_opt_1">Перемкнути камеру / Ліхтарик / Масштаб / Роздільність (720p, 1080p, 4K): керування камерою наживо.</string>
     <string name="guide_webcam_privacy">Ніколи не вмикається непомітно; під час трансляції показує постійне сповіщення.</string>
     <string name="guide_webcam_limits">1080p 60 кадр/с і 4K потребують апаратного кодувальника й швидкого Wi-Fi чи USB.</string>
@@ -1457,7 +1457,7 @@
     <string name="guide_continuity_needs">Дозвіл на камеру, спарений ПК у мережі</string>
     <string name="guide_continuity_need_1">Дозвіл на камеру в Android і спарений ПК у мережі.</string>
     <string name="guide_continuity_phone_1">Натисніть сповіщення чи банер запиту, зробіть фото або налаштуйте кути документа й натисніть «Надіслати».</string>
-    <string name="guide_continuity_pc_1">Запустіть «Сфотографувати» чи «Відсканувати документ» з NectarLink на ПК.</string>
+    <string name="guide_continuity_pc_1">Запустіть «Сфотографувати» чи «Відсканувати документ» з Duoverse на ПК.</string>
     <string name="guide_continuity_opt_1">Налаштувати кути / Покращити документ: виправлення перспективи й контрасту для сканів.</string>
     <string name="guide_continuity_privacy">Знімки надсилаються лише тоді, коли ви натиснете «Використати фото» чи «Надіслати скан».</string>
     <string name="guide_continuity_limits">Запити камери спливають через 2 хвилини без відповіді.</string>
@@ -1493,7 +1493,7 @@
     <string name="guide_assist_summary">Дозвольте миші й клавіатурі ПК торкатися, гортати й друкувати на цьому телефоні через службу спеціальних можливостей.</string>
     <string name="guide_assist_where">Налаштування › Потужність і дозволи › Assist</string>
     <string name="guide_assist_needs">Службу спеціальних можливостей увімкнено</string>
-    <string name="guide_assist_need_1">Службу спеціальних можливостей NectarLink увімкнено в налаштуваннях Android.</string>
+    <string name="guide_assist_need_1">Службу спеціальних можливостей Duoverse увімкнено в налаштуваннях Android.</string>
     <string name="guide_assist_phone_1">Відкрийте Налаштування › Потужність і дозволи і натисніть «Дозволити» під «Assist».</string>
     <string name="guide_assist_pc_1">Клацайте, перетягуйте, прокручуйте й друкуйте у вікні дублювання телефона на ПК.</string>
     <string name="guide_assist_opt_1">Припинити друк: зупиняє друк з клавіатури ПК з банера головної.</string>
@@ -1520,7 +1520,7 @@
     <string name="guide_deck_needs">Спарений ПК у мережі</string>
     <string name="guide_deck_need_1">Спарений ПК у мережі.</string>
     <string name="guide_deck_phone_1">На головній натисніть Deck у картці спареного ПК і торкніться будь-якої плитки, щоб виконати її дію.</string>
-    <string name="guide_deck_pc_1">Налаштовуйте сторінки й плитки Deck у NectarLink на ПК.</string>
+    <string name="guide_deck_pc_1">Налаштовуйте сторінки й плитки Deck у Duoverse на ПК.</string>
     <string name="guide_deck_opt_1">На весь екран: розгортає сітку Deck на весь екран телефона.</string>
     <string name="guide_deck_privacy">Макети Deck і показники системи лишаються між телефоном і спареним ПК.</string>
     <string name="guide_deck_limits">Плитки команд оболонки потребують увімкненого «Виконувати команди оболонки з Deck» для цього телефона в Налаштування ПК › Керування.</string>
@@ -1542,7 +1542,7 @@
     <string name="guide_wake_summary">Пробуджуйте спарений ПК зі сну через локальну мережу за допомогою Wake-on-LAN.</string>
     <string name="guide_wake_where">Головна › Картка спареного ПК › Пробудити</string>
     <string name="guide_wake_needs">Спарений ПК з увімкненим Wake-on-LAN у BIOS і мережевому адаптері</string>
-    <string name="guide_wake_need_1">Спарений ПК, хоч раз підключений через локальну мережу, щоб NectarLink дізнався його MAC-адресу.</string>
+    <string name="guide_wake_need_1">Спарений ПК, хоч раз підключений через локальну мережу, щоб Duoverse дізнався його MAC-адресу.</string>
     <string name="guide_wake_need_2">Wake-on-LAN увімкнено в налаштуваннях мережевого адаптера Windows і в BIOS/UEFI.</string>
     <string name="guide_wake_phone_1">Коли спарений ПК на головній не в мережі, натисніть «Пробудити» в його картці.</string>
     <string name="guide_wake_pc_1">Увімкніть пробудження пакетом Wake-on-LAN у Диспетчер пристроїв › Мережеві адаптери › Керування живленням.</string>
@@ -1559,7 +1559,7 @@
     <string name="guide_quick_need_2">«Не турбувати» й беззвучний режим потребують доступу до «Не турбувати».</string>
     <string name="guide_quick_need_3">Керування яскравістю телефона потребує дозволу на яскравість екрана або Elevated.</string>
     <string name="guide_quick_phone_1">Користуйтеся «Подзвонити на ПК», «Заблокувати ПК» і «Сон» у картці спареного ПК на головній або додайте віджет «ПК одним поглядом» чи «Швидкі дії».</string>
-    <string name="guide_quick_pc_1">Перемикайте «Не турбувати», режим дзвінка, ліхтарик, гучність і яскравість телефона з NectarLink на ПК.</string>
+    <string name="guide_quick_pc_1">Перемикайте «Не турбувати», режим дзвінка, ліхтарик, гучність і яскравість телефона з Duoverse на ПК.</string>
     <string name="guide_quick_opt_1">«Не турбувати» / Яскравість екрана: надайте в Налаштування › Екран і керування.</string>
     <string name="guide_quick_privacy">Команди автентифікуються для кожного пристрою через TLS 1.3.</string>
     <string name="guide_quick_limits">Блокування й сон ПК можна вмикати окремо для кожного телефона в Налаштування ПК › Блокування, розблокування й пробудження.</string>
@@ -1587,7 +1587,7 @@
     <string name="guide_doctor_phone_1">Відкрийте Налаштування › Батарея і фон й дозвольте використання батареї без обмежень.</string>
     <string name="guide_doctor_phone_2">Скористайтеся інструкцією для батареї вашого виробника, якщо він обмежує фонові застосунки.</string>
     <string name="guide_doctor_pc_1">Відкрийте «Діагностику з\'єднання» на ПК, щоб перевірити затримку, порти й стан з\'єднання.</string>
-    <string name="guide_doctor_opt_1">Пробуджувати, коли ПК поруч: пов\'язує ПК, щоб Android пробуджував NectarLink у зоні дії BLE.</string>
+    <string name="guide_doctor_opt_1">Пробуджувати, коли ПК поруч: пов\'язує ПК, щоб Android пробуджував Duoverse у зоні дії BLE.</string>
     <string name="guide_doctor_privacy">Діагностика виконується локально між телефоном і спареним ПК.</string>
     <string name="guide_doctor_limits">Економію заряду деяких виробників треба перевести в режим «Без обмежень».</string>
     <string name="pair_link_title">Спарити з %1$s?</string>
@@ -1599,9 +1599,9 @@
     <string name="channel_updates">Оновлення</string>
     <string name="channel_update_available">Доступне оновлення</string>
     <string name="update_available_text">Натисніть, щоб відкрити й оновити.</string>
-    <string name="update_ready_title">NectarLink %1$s готовий</string>
+    <string name="update_ready_title">Duoverse %1$s готовий</string>
     <string name="update_ready_text">Натисніть, щоб встановити оновлення.</string>
-    <string name="update_done_title">NectarLink оновлено до %1$s</string>
+    <string name="update_done_title">Duoverse оновлено до %1$s</string>
     <string name="update_done_text">Натисніть, щоб відкрити. ПК перепідключаться самі.</string>
     <string name="update_auto_title">Встановлювати оновлення автоматично</string>
     <string name="update_auto_text">Нові версії з GitHub встановлюються у фоні.</string>
@@ -1617,9 +1617,9 @@
 
     <string name="home_guide_title">Посібник</string>
     <string name="home_whats_new_guide">Нове: огляд функцій</string>
-    <string name="home_guide_card_body">Перегляньте всі функції NectarLink, перевірте дозволи або натисніть «Показати», щоб перейти просто до будь-якого керування.</string>
+    <string name="home_guide_card_body">Перегляньте всі функції Duoverse, перевірте дозволи або натисніть «Показати», щоб перейти просто до будь-якого керування.</string>
     <string name="home_no_pc_paired">ПК ще не спарено</string>
-    <string name="home_no_pc_body">Відкрийте NectarLink на ПК з Windows, macOS чи Linux, щоб спарити за QR-кодом або через виявлення в мережі, або знову відкрийте покрокове налаштування.</string>
+    <string name="home_no_pc_body">Відкрийте Duoverse на ПК з Windows, macOS чи Linux, щоб спарити за QR-кодом або через виявлення в мережі, або знову відкрийте покрокове налаштування.</string>
     <string name="home_background_clipboard_title">Буфер обміну у фоні й повне керування</string>
     <string name="home_background_clipboard_body">Синхронізуйте буфер обміну у фоні й увімкніть сенсорне керування через бездротове налагодження.</string>
     <string name="settings_theme_artwork_color">Колір обкладинки медіа</string>
@@ -1629,8 +1629,8 @@
     <string name="power_tile_on">Увімк.</string>
     <string name="power_tile_off">Вимк.</string>
     <string name="power_tile_connected">Підключено</string>
-    <string name="power_tile_state_on">NectarLink увімкнено</string>
-    <string name="power_tile_state_off">NectarLink вимкнено</string>
+    <string name="power_tile_state_on">Duoverse увімкнено</string>
+    <string name="power_tile_state_off">Duoverse вимкнено</string>
     <string name="settings_mobile_data_body">Лишатися на зв\'язку через LTE/5G або ретранслятор поза Wi-Fi. Сервери-ретранслятори бачать IP-адресу телефона.</string>
     <string name="settings_guide_card_body">Перегляньте всі функції, перевірте вимоги або переходьте просто до керування.</string>
     <string name="settings_walkthrough_body">Знову відкрити посібник з налаштування дозволів, спарювання й рівнів можливостей.</string>
@@ -1700,40 +1700,40 @@
 
     <!-- Pause for banking apps -->
     <string name="banking_title">Пауза для банківських застосунків</string>
-    <string name="banking_text">Деякі банківські застосунки не відкриваються, поки ввімкнено параметри розробника, налагодження чи службу спеціальних можливостей. Виберіть їх тут: NectarLink вимикатиме це, поки вони відкриті, і вмикатиме знову, коли ви з них вийдете.</string>
+    <string name="banking_text">Деякі банківські застосунки не відкриваються, поки ввімкнено параметри розробника, налагодження чи службу спеціальних можливостей. Виберіть їх тут: Duoverse вимикатиме це, поки вони відкриті, і вмикатиме знову, коли ви з них вийдете.</string>
     <plurals name="banking_chosen">
         <item quantity="one">Вибрано %1$d застосунок</item>
         <item quantity="few">Вибрано %1$d застосунки</item>
         <item quantity="many">Вибрано %1$d застосунків</item>
         <item quantity="other">Вибрано %1$d застосунку</item>
     </plurals>
-    <string name="banking_needs_elevated">Потрібно один раз налаштувати Elevated, щоб NectarLink міг змінювати ці налаштування.</string>
-    <string name="banking_needs_usage">Дозвольте доступ до статистики використання, щоб NectarLink бачив, коли відкрито банківський застосунок.</string>
+    <string name="banking_needs_elevated">Потрібно один раз налаштувати Elevated, щоб Duoverse міг змінювати ці налаштування.</string>
+    <string name="banking_needs_usage">Дозвольте доступ до статистики використання, щоб Duoverse бачив, коли відкрито банківський застосунок.</string>
     <string name="banking_paused_now">Зараз призупинено для банківського застосунку.</string>
     <string name="banking_choose">Вибрати застосунки</string>
     <string name="banking_pick_title">Банківські застосунки</string>
     <string name="banking_search">Пошук застосунків</string>
     <string name="banking_shortcut">Додати ярлик</string>
-    <string name="banking_shortcut_hint">Багато банківських застосунків перевіряють це одразу під час запуску, раніше, ніж NectarLink встигає їх помітити. Якщо застосунок не відкривається, додайте ярлик і відкривайте його звідти: NectarLink спершу призупиниться, а потім відкриє його.</string>
-    <string name="banking_needs_background">«Працювати у фоні» вимкнено, тож NectarLink не бачить, коли відкривається банківський застосунок, а ярлик відкриває його без паузи. Увімкніть це в розділі «Батарея і фон».</string>
+    <string name="banking_shortcut_hint">Багато банківських застосунків перевіряють це одразу під час запуску, раніше, ніж Duoverse встигає їх помітити. Якщо застосунок не відкривається, додайте ярлик і відкривайте його звідти: Duoverse спершу призупиниться, а потім відкриє його.</string>
+    <string name="banking_needs_background">«Працювати у фоні» вимкнено, тож Duoverse не бачить, коли відкривається банківський застосунок, а ярлик відкриває його без паузи. Увімкніть це в розділі «Батарея і фон».</string>
     <string name="banking_partly_paused">Зараз призупинено, але Android залишив частину цих налаштувань увімкненими, тож банківський застосунок усе ще може їх помітити.</string>
-    <string name="banking_not_paused">Android не дозволив NectarLink вимкнути ці налаштування, тож банківські застосунки й далі їх бачать. Перед відкриттям такого застосунку вимкніть параметри розробника та Assist вручну.</string>
-    <string name="banking_cant_change">Деякі банківські застосунки перевіряють і те, що NectarLink вимкнути не може: root, Shizuku або застосунки, встановлені не з Play Маркету.</string>
+    <string name="banking_not_paused">Android не дозволив Duoverse вимкнути ці налаштування, тож банківські застосунки й далі їх бачать. Перед відкриттям такого застосунку вимкніть параметри розробника та Assist вручну.</string>
+    <string name="banking_cant_change">Деякі банківські застосунки перевіряють і те, що Duoverse вимкнути не може: root, Shizuku або застосунки, встановлені не з Play Маркету.</string>
     <string name="banking_other_accessibility_title">Призупиняти інші служби спеціальних можливостей</string>
     <string name="banking_other_accessibility_text">Необов’язково. Виберіть, які служби застосунків призупиняти, поки відкрито вибраний банківський застосунок. Вибирайте лише служби, які можна безпечно вимкнути. Програми зчитування з екрана та інші допоміжні служби продовжать працювати. Потрібні активний режим Elevated і ввімкнене налаштування «Працювати у фоні».</string>
     <string name="banking_other_accessibility_choose">Вибрати служби</string>
     <string name="banking_other_accessibility_empty">На цьому телефоні немає служб спеціальних можливостей, які можна призупинити.</string>
     <string name="banking_other_accessibility_none">Нічого не вибрано, тому служби інших застосунків залишаються ввімкненими.</string>
     <string name="banking_other_accessibility_chosen">Вимикаються, поки відкрито банківський застосунок, і знову вмикаються, коли ви з нього виходите:</string>
-    <string name="banking_paused_shortcut">Якщо %1$s однаково не відкривається, додайте ярлик у NectarLink у розділі «Пауза для банківських застосунків» і відкривайте його звідти.</string>
+    <string name="banking_paused_shortcut">Якщо %1$s однаково не відкривається, додайте ярлик у Duoverse у розділі «Пауза для банківських застосунків» і відкривайте його звідти.</string>
     <string name="banking_channel">Пауза для банківських застосунків</string>
     <string name="banking_paused_title">Призупинено для банківського застосунку</string>
-    <string name="banking_paused_text">Параметри розробника, налагодження й служба спеціальних можливостей NectarLink вимкнені, доки ви з нього не вийдете.</string>
+    <string name="banking_paused_text">Параметри розробника, налагодження й служба спеціальних можливостей Duoverse вимкнені, доки ви з нього не вийдете.</string>
     <string name="banking_turn_back_on">Увімкнути знову</string>
     <string name="banking_assist_offer_title">Тримати Assist вимкненим, доки він не потрібен ПК?</string>
-    <string name="banking_assist_offer_text">З параметром «Assist лише тоді, коли ПК використовує телефон» служба спеціальних можливостей NectarLink працює лише тоді, коли ПК керує цим телефоном. Деяким банківським застосункам потрібно, щоб вона була вимкнена для відкриття.</string>
+    <string name="banking_assist_offer_text">З параметром «Assist лише тоді, коли ПК використовує телефон» служба спеціальних можливостей Duoverse працює лише тоді, коли ПК керує цим телефоном. Деяким банківським застосункам потрібно, щоб вона була вимкнена для відкриття.</string>
     <string name="action_done">Готово</string>
-    <!-- The phone's name as PCs see it when NectarLink runs in another Android profile: "Pixel 9a (Work)". -->
+    <!-- The phone's name as PCs see it when Duoverse runs in another Android profile: "Pixel 9a (Work)". -->
     <string name="device_name_in_profile">%1$s (%2$s)</string>
     <string name="profile_work">Робочий</string>
     <string name="profile_other">Другий профіль</string>
@@ -1777,13 +1777,13 @@
     <string name="report_area_files">Файли й фото</string>
     <string name="report_area_notifications">Сповіщення</string>
     <string name="report_area_other">Щось інше</string>
-    <string name="report_other_hint">Яка частина NectarLink?</string>
+    <string name="report_other_hint">Яка частина Duoverse?</string>
     <string name="report_what">Що сталося?</string>
     <string name="report_what_hint">Що ви робили, чого очікували і що сталося натомість.</string>
     <string name="report_just_now">Це сталося щойно</string>
     <string name="report_next">Далі</string>
     <string name="report_back">Назад</string>
-    <string name="report_public">Це все, що є у звіті. Він буде публічним на GitHub. У ньому немає імен, повідомлень, файлів, номерів чи адрес з NectarLink, лише те, що ви написали вище.</string>
+    <string name="report_public">Це все, що є у звіті. Він буде публічним на GitHub. У ньому немає імен, повідомлень, файлів, номерів чи адрес з Duoverse, лише те, що ви написали вище.</string>
     <string name="report_contact_warning">Схоже, у написаному є адреса електронної пошти чи номер телефона. Звіти публічні, тож поверніться й вилучіть їх, якщо не хочете ними ділитися.</string>
     <string name="report_part_devices">Про пристрої</string>
     <string name="report_part_checks">Перевірки</string>
@@ -1797,7 +1797,7 @@
     <string name="report_sending">Надсилання звіту</string>
     <string name="report_filed">Надіслано. Це звіт №%1$d.</string>
     <string name="report_queued">Надіслано. Невдовзі його буде зареєстровано.</string>
-    <string name="report_later">NectarLink не зміг зв\'язатися зі службою звітів. Він сам надішле звіт пізніше.</string>
+    <string name="report_later">Duoverse не зміг зв\'язатися зі службою звітів. Він сам надішле звіт пізніше.</string>
     <string name="report_limited">Із цієї мережі сьогодні надійшло забагато звітів. Скористайтеся «Відкрити на GitHub» або надішліть завтра.</string>
     <string name="report_failed">Не вдалося надіслати звіт. Скористайтеся «Відкрити на GitHub».</string>
     <string name="report_view">Переглянути</string>
@@ -1806,9 +1806,9 @@
     <string name="report_log_request_title">%1$s просить журнал цього телефона</string>
     <string name="channel_permission_asks">Запити на дозвіл</string>
     <string name="permission_ask_power_title">%1$s просить більше можливостей</string>
-    <string name="permission_ask_power_text">Торкніться, щоб вибрати вищий рівень можливостей для NectarLink.</string>
+    <string name="permission_ask_power_text">Торкніться, щоб вибрати вищий рівень можливостей для Duoverse.</string>
     <string name="permission_ask_permission_title">%1$s просить дозвіл</string>
-    <string name="permission_ask_permission_text">Торкніться, щоб побачити, що потрібно NectarLink, і дозволити це.</string>
+    <string name="permission_ask_permission_text">Торкніться, щоб побачити, що потрібно Duoverse, і дозволити це.</string>
     <string name="permission_ask_allow_title">%1$s просить дозволити</string>
     <string name="permission_ask_allow_text">Торкніться, щоб побачити, що цей телефон дозволяє тому ПК, і ввімкніть потрібне.</string>
     <string name="report_log_request_text">Для звіту про проблему, який ви створюєте. У журналі немає імен, повідомлень, файлів, номерів чи адрес. Ви побачите весь звіт перед надсиланням.</string>
@@ -1833,7 +1833,7 @@
     <string name="battery_limits_silent_hint">Без звуку з 22:00 до 07:00 і поки Настільний годинник затемнений.</string>
     <string name="battery_limits_pc">Сповіщати й на ПК</string>
     <string name="battery_limits_pc_hint">Ваші ПК теж сповіщатимуть на цих рівнях замість власних.</string>
-    <string name="battery_limits_notifications_off">Сповіщення NectarLink вимкнено, тому ці нагадування не з’являться.</string>
+    <string name="battery_limits_notifications_off">Сповіщення Duoverse вимкнено, тому ці нагадування не з’являться.</string>
     <string name="channel_battery_limits">Межі заряду</string>
     <string name="battery_limit_unplug_title">Від’єднайте телефон від зарядки</string>
     <string name="battery_limit_unplug_text">Заряд досяг %1$d%%.</string>
@@ -1843,12 +1843,12 @@
     <string name="report_reply_title">На ваш звіт відповіли</string>
     <string name="report_closed_title">Ваш звіт закрито</string>
     <string name="crash_card_sent">Дякуємо, звіт про збій надіслано</string>
-    <string name="crash_card_title">NectarLink несподівано закрився</string>
+    <string name="crash_card_title">Duoverse несподівано закрився</string>
     <string name="crash_card_failed">Не вдалося надіслати звіт про збій. Натисніть «Спершу переглянути», щоб надіслати його іншим способом.</string>
-    <string name="crash_card_body">Звіт про збій допоможе його виправити. Він стає публічним issue на GitHub: місце в NectarLink, де стався збій, версії, системи й моделі ваших пристроїв, результати їхніх перевірок і те, як працювали функції.</string>
+    <string name="crash_card_body">Звіт про збій допоможе його виправити. Він стає публічним issue на GitHub: місце в Duoverse, де стався збій, версії, системи й моделі ваших пристроїв, результати їхніх перевірок і те, як працювали функції.</string>
     <string name="crash_card_look">Спершу переглянути</string>
     <string name="crash_card_off">Не питати про збої</string>
-    <string name="crash_card_fixed">Цей збій виправлено в NectarLink %1$s. Оновіться, щоб отримати виправлення.</string>
+    <string name="crash_card_fixed">Цей збій виправлено в Duoverse %1$s. Оновіться, щоб отримати виправлення.</string>
     <string name="crash_card_update">Оновити</string>
     <!-- What's new (#461) -->
     <string name="whats_new_dot">Нові зміни</string>
@@ -1873,11 +1873,11 @@
     <string name="community_discord_title">Discord</string>
     <string name="community_discord_body">Наш сервер. Ставте запитання, діліться ідеями й пробуйте нові збірки разом з іншими.</string>
     <string name="community_x_title">𝕏</string>
-    <string name="community_x_body">Стежте за мною. Я пишу про те, що готується в NectarLink, і про інші свої проєкти.</string>
+    <string name="community_x_body">Стежте за мною. Я пишу про те, що готується в Duoverse, і про інші свої проєкти.</string>
     <string name="community_github_title">GitHub</string>
     <string name="community_github_body">Вихідний код, issues і релізи.</string>
     <string name="community_invite_title">Поспілкуймося в Discord</string>
-    <string name="community_invite_text">Запитання, ідеї й ранні збірки — разом з тими, хто створює NectarLink і користується ним.</string>
+    <string name="community_invite_text">Запитання, ідеї й ранні збірки — разом з тими, хто створює Duoverse і користується ним.</string>
     <string name="community_invite_join">Приєднатися до Discord</string>
     <string name="community_invite_later">Не зараз</string>
     <string name="settings_daily_count_title">Надсилати щоденний підрахунок</string>
@@ -1902,7 +1902,7 @@
     <string name="report_reply_later">Не вдалося надіслати. Перевірте з\'єднання й спробуйте знову.</string>
     <string name="your_reports_title">Ваші звіти</string>
     <string name="your_reports_check">Перевірити відповіді</string>
-    <string name="your_reports_intro">Звіти, надіслані з NectarLink, лишаються тут 30 днів разом із відповідями. Відповідати можна звідси без облікового запису GitHub. Відповіді публічні на GitHub, як і звіт.</string>
+    <string name="your_reports_intro">Звіти, надіслані з Duoverse, лишаються тут 30 днів разом із відповідями. Відповідати можна звідси без облікового запису GitHub. Відповіді публічні на GitHub, як і звіт.</string>
     <string name="your_reports_none">З цього телефона ще не надсилали звітів.</string>
     <string name="your_reports_waiting">Чекає на реєстрацію</string>
     <string name="your_reports_closed">Звіт #%1$d · закрито</string>
@@ -1911,7 +1911,7 @@
     <string name="your_reports_on_github">На GitHub</string>
     <string name="your_reports_load_failed">Не вдалося завантажити відповіді. Перевірте з\'єднання й спробуйте знову.</string>
     <string name="your_reports_no_answers">Відповідей поки немає. Коли з\'явиться відповідь, прийде сповіщення.</string>
-    <string name="your_reports_reply_on_github">Цей звіт надіслано до появи відповідей із NectarLink, тож відповідайте на GitHub.</string>
+    <string name="your_reports_reply_on_github">Цей звіт надіслано до появи відповідей із Duoverse, тож відповідайте на GitHub.</string>
     <string name="your_reports_reply_sent">Надіслано. Відповідь тепер у звіті.</string>
     <string name="your_reports_sending">Надсилання</string>
     <string name="your_reports_send">Надіслати</string>
@@ -1968,7 +1968,7 @@
     <string name="chat_save">Зберегти</string>
     <string name="chat_editing">Редагування нотатки</string>
     <string name="chat_offline">Підключіть %1$s, щоб надсилати нотатки.</string>
-    <string name="chat_too_old">Оновіть NectarLink на пристрої %1$s, щоб надсилати нотатки.</string>
+    <string name="chat_too_old">Оновіть Duoverse на пристрої %1$s, щоб надсилати нотатки.</string>
     <string name="chat_too_long">Нотатка може містити до %1$d символів.</string>
     <string name="chat_not_connected">Немає з\'єднання з %1$s.</string>
     <string name="chat_action_copy">Копіювати</string>
@@ -2008,9 +2008,9 @@
     <string name="settings_received_folder_downloads">Завантаження Android</string>
     <string name="settings_received_folder_hint">Застосунок, який відкриває «Показати в папці» в сповіщенні про отриманий файл або в Timeline.</string>
     <string name="settings_received_folder_none">Інших застосунків, які можуть показати папку, на цьому телефоні немає.</string>
-    <string name="app_quit">Вийти з NectarLink</string>
-    <string name="app_quit_confirm_title">Вийти з NectarLink?</string>
-    <string name="app_quit_confirm_text">Ваші ПК не отримуватимуть дзвінки, повідомлення та сповіщення з цього телефона, доки ви знову не відкриєте NectarLink.</string>
+    <string name="app_quit">Вийти з Duoverse</string>
+    <string name="app_quit_confirm_title">Вийти з Duoverse?</string>
+    <string name="app_quit_confirm_text">Ваші ПК не отримуватимуть дзвінки, повідомлення та сповіщення з цього телефона, доки ви знову не відкриєте Duoverse.</string>
     <string name="app_quit_confirm_action">Вийти</string>
     <string name="proximity_section_title">Коли ви далеко від %1$s</string>
     <string name="proximity_notify_title">Приховувати сповіщення, коли мене немає поруч</string>
@@ -2021,7 +2021,7 @@
     <string name="proximity_clipboard_hint">Буфер обміну автоматично надходить на %1$s, лише поки цей телефон поруч. Надіслати вручну можна завжди.</string>
     <string name="proximity_level_title">Наскільки близько</string>
     <string name="proximity_level_room">У тій самій кімнаті</string>
-    <string name="proximity_level_update_pc">Оновіть NectarLink на ПК для перевірки через Bluetooth. Поки що виберіть ту саму мережу.</string>
+    <string name="proximity_level_update_pc">Оновіть Duoverse на ПК для перевірки через Bluetooth. Поки що виберіть ту саму мережу.</string>
     <string name="proximity_level_network">У тій самій мережі</string>
     <string name="proximity_level_desk">За столом</string>
     <string name="proximity_level_pc_no_bluetooth">%1$s не має Bluetooth, тому можна перевірити лише ту саму мережу.</string>
@@ -2147,34 +2147,34 @@
     <string name="pc_mirror_fps">%1$d кадрів/с</string>
 
     <string name="disclosure_messages_title">SMS на ПК</string>
-    <string name="disclosure_messages_text">NectarLink читає SMS на цьому телефоні й надсилає їх на спарені ПК, поки вони підключені, щоб ви могли читати їх і відповідати там. Повідомлення, написані на ПК, надсилаються з цього телефона.</string>
+    <string name="disclosure_messages_text">Duoverse читає SMS на цьому телефоні й надсилає їх на спарені ПК, поки вони підключені, щоб ви могли читати їх і відповідати там. Повідомлення, написані на ПК, надсилаються з цього телефона.</string>
     <string name="disclosure_calls_title">Дзвінки на ПК</string>
-    <string name="disclosure_calls_text">NectarLink читає, хто дзвонить, журнал дзвінків і стан дзвінка й надсилає їх на спарені ПК, поки вони підключені, щоб дзвінки показувалися там і ви могли відповідати, завершувати чи здійснювати їх з ПК.</string>
+    <string name="disclosure_calls_text">Duoverse читає, хто дзвонить, журнал дзвінків і стан дзвінка й надсилає їх на спарені ПК, поки вони підключені, щоб дзвінки показувалися там і ви могли відповідати, завершувати чи здійснювати їх з ПК.</string>
     <string name="disclosure_contacts_title">Контакти на ПК</string>
-    <string name="disclosure_contacts_text">NectarLink читає імена, номери й фото ваших контактів і надсилає їх на спарені ПК, щоб показувати, хто пише чи дзвонить, і вибирати, кому написати чи подзвонити.</string>
+    <string name="disclosure_contacts_text">Duoverse читає імена, номери й фото ваших контактів і надсилає їх на спарені ПК, щоб показувати, хто пише чи дзвонить, і вибирати, кому написати чи подзвонити.</string>
     <string name="disclosure_photos_title">Фото на ПК</string>
-    <string name="disclosure_photos_text">NectarLink читає фото й відео на цьому телефоні й надсилає їх на спарені ПК, щоб ви могли переглядати й зберігати їх там і одразу бачити нові знімки екрана.</string>
+    <string name="disclosure_photos_text">Duoverse читає фото й відео на цьому телефоні й надсилає їх на спарені ПК, щоб ви могли переглядати й зберігати їх там і одразу бачити нові знімки екрана.</string>
     <string name="disclosure_notifications_title">Сповіщення на ПК</string>
-    <string name="disclosure_notifications_text">NectarLink читає сповіщення на цьому телефоні й надсилає їх на спарені ПК, поки вони підключені, щоб вони з\'являлися там і ви могли відповідати на них чи закривати їх з ПК.</string>
+    <string name="disclosure_notifications_text">Duoverse читає сповіщення на цьому телефоні й надсилає їх на спарені ПК, поки вони підключені, щоб вони з\'являлися там і ви могли відповідати на них чи закривати їх з ПК.</string>
     <string name="disclosure_apps_title">Ваші застосунки на ПК</string>
-    <string name="disclosure_apps_text">NectarLink надсилає назви й значки застосунків цього телефона на спарені ПК, щоб ви бачили, від якого застосунку сповіщення, відкривали застосунки з ПК і видаляли їх звідти. З Elevated сюди входять і застосунки в робочому та клонованому профілях.</string>
+    <string name="disclosure_apps_text">Duoverse надсилає назви й значки застосунків цього телефона на спарені ПК, щоб ви бачили, від якого застосунку сповіщення, відкривали застосунки з ПК і видаляли їх звідти. З Elevated сюди входять і застосунки в робочому та клонованому профілях.</string>
     <string name="disclosure_control_title">Керування телефоном з ПК</string>
-    <string name="disclosure_control_text">NectarLink використовує службу спеціальних можливостей Android, щоб спарений ПК міг керувати цим телефоном: дотики, свайпи, гортання й введення з миші та клавіатури ПК, а також читання поля, у якому ви друкуєте, щоб вставити туди текст і натиснути «Надіслати». Він діє лише за вашими діями на ПК, ніколи сам, і не збирає та не передає те, що на екрані. Також він ховає клавіатуру цього телефона, поки ви друкуєте з ПК, якщо ви не вимкнете це в налаштуваннях.</string>
-    <string name="disclosure_elevated_text">Elevated дає NectarLink можливості, яких немає у звичайних застосунків. Він використовує бездротове налагодження цього телефона або Shizuku чи root, якщо ви їх виберете, і працює лише на цьому телефоні. З ним NectarLink може показувати екран і передавати звук без запиту щоразу, показувати вказівник ПК, відкривати застосунки в окремих вікнах на ПК, передавати звук дзвінка на ПК (ніколи не записується), керувати дзвінками, вмикати й вимикати Wi-Fi, Bluetooth, точку доступу й геолокацію, а також змінювати яскравість і поворот екрана. Ще він дає собі доступ до режиму «Не турбувати» й змінення системних налаштувань. Він може читати те, що ви копіюєте на цьому телефоні, поки NectarLink працює у фоні, щоб надіслати це на ваші ПК. Бездротове налагодження після перезапуску він вмикає знову, лише якщо ви ввімкнете це в налаштуваннях. Elevated ви вмикаєте самі й можете вимкнути в налаштуваннях будь-коли. На Android 13 і старіших Android однаково питає перед кожним показом екрана, якщо Elevated не використовує root.</string>
+    <string name="disclosure_control_text">Duoverse використовує службу спеціальних можливостей Android, щоб спарений ПК міг керувати цим телефоном: дотики, свайпи, гортання й введення з миші та клавіатури ПК, а також читання поля, у якому ви друкуєте, щоб вставити туди текст і натиснути «Надіслати». Він діє лише за вашими діями на ПК, ніколи сам, і не збирає та не передає те, що на екрані. Також він ховає клавіатуру цього телефона, поки ви друкуєте з ПК, якщо ви не вимкнете це в налаштуваннях.</string>
+    <string name="disclosure_elevated_text">Elevated дає Duoverse можливості, яких немає у звичайних застосунків. Він використовує бездротове налагодження цього телефона або Shizuku чи root, якщо ви їх виберете, і працює лише на цьому телефоні. З ним Duoverse може показувати екран і передавати звук без запиту щоразу, показувати вказівник ПК, відкривати застосунки в окремих вікнах на ПК, передавати звук дзвінка на ПК (ніколи не записується), керувати дзвінками, вмикати й вимикати Wi-Fi, Bluetooth, точку доступу й геолокацію, а також змінювати яскравість і поворот екрана. Ще він дає собі доступ до режиму «Не турбувати» й змінення системних налаштувань. Він може читати те, що ви копіюєте на цьому телефоні, поки Duoverse працює у фоні, щоб надіслати це на ваші ПК. Бездротове налагодження після перезапуску він вмикає знову, лише якщо ви ввімкнете це в налаштуваннях. Elevated ви вмикаєте самі й можете вимкнути в налаштуваннях будь-коли. На Android 13 і старіших Android однаково питає перед кожним показом екрана, якщо Elevated не використовує root.</string>
     <string name="disclosure_elevated_pause">Якщо ви ввімкнете «Assist лише тоді, коли ПК використовує телефон» або «Пауза для банківських застосунків», він дає собі доступ до статистики використання, щоб бачити, який застосунок відкрито, і для цього вимикає та знову вмикає свою службу спеціальних можливостей. Службу, яку ви вимкнули, він ніколи не вмикає.</string>
     <string name="disclosure_usage_title">Який застосунок відкрито</string>
-    <string name="disclosure_usage_text">Щоб ставити паузу, поки відкрито банківський застосунок, NectarLink має бачити, який застосунок на екрані. Він перевіряє це лише на телефоні й нікуди це не надсилає.</string>
+    <string name="disclosure_usage_text">Щоб ставити паузу, поки відкрито банківський застосунок, Duoverse має бачити, який застосунок на екрані. Він перевіряє це лише на телефоні й нікуди це не надсилає.</string>
     <string name="disclosure_private">Дані йдуть лише на ваші власні спарені пристрої, з наскрізним шифруванням, і ніколи до нас.</string>
     <string name="disclosure_continue">Продовжити</string>
     <string name="disclosure_privacy_policy">Політика конфіденційності</string>
     <string name="apps_share_off">Спарені ПК не бачать застосунки цього телефона.</string>
     <string name="apps_share_on">Спарені ПК бачать застосунки цього телефона.</string>
-    <string name="settings_privacy_body">Що NectarLink надсилає, куди й що лишається на ваших пристроях.</string>
+    <string name="settings_privacy_body">Що Duoverse надсилає, куди й що лишається на ваших пристроях.</string>
     <string name="confirm_uninstall_title">Видалити %1$s?</string>
     <string name="confirm_uninstall_text">Запит від %1$s. Торкніться, щоб підтвердити на цьому телефоні.</string>
     <string name="confirm_trash_title">Перемістити фото й відео в кошик?</string>
     <string name="confirm_trash_text">Запит від %1$s. Торкніться, щоб підтвердити. Їх можна буде відновити з кошика.</string>
-    <string name="community_invite_text_play">Запитання й ідеї разом з тими, хто створює NectarLink і користується ним.</string>
+    <string name="community_invite_text_play">Запитання й ідеї разом з тими, хто створює Duoverse і користується ним.</string>
     <string name="community_discord_body_play">Наш сервер. Ставте запитання й діліться ідеями разом з іншими.</string>
     <string name="walkthrough_perm_storage_requires_play">Android відкриває лише вибрані вами папки.</string>
     <string name="guide_req_storage_play">Вибрані папки</string>
@@ -2185,7 +2185,7 @@
     <string name="guide_assist_limits_play">Він діє лише за вашими діями у вікні телефона на ПК, ніколи сам.</string>
     <string name="report_limited_play">Із цієї мережі сьогодні надійшло забагато звітів. Надішліть завтра.</string>
     <string name="report_failed_play">Не вдалося надіслати звіт. Спробуйте ще раз трохи згодом.</string>
-    <string name="elevated_steps_play">1. Увімкніть параметри розробника: у Налаштування › Про телефон натисніть «Номер збірки» 7 разів.\n2. У параметрах розробника ввімкніть «Бездротове налагодження» (у мережі Wi-Fi), відкрийте його й натисніть «Підключити пристрій за допомогою коду».\n3. Введіть 6-значний код у сповіщенні NectarLink, не закриваючи вікно з кодом.</string>
+    <string name="elevated_steps_play">1. Увімкніть параметри розробника: у Налаштування › Про телефон натисніть «Номер збірки» 7 разів.\n2. У параметрах розробника ввімкніть «Бездротове налагодження» (у мережі Wi-Fi), відкрийте його й натисніть «Підключити пристрій за допомогою коду».\n3. Введіть 6-значний код у сповіщенні Duoverse, не закриваючи вікно з кодом.</string>
     <string name="report_copied_play">Звіт скопійовано.</string>
     <string name="settings_section_power">Потужність і дозволи</string>
     <string name="settings_section_calls">Дзвінки й повідомлення</string>
@@ -2206,7 +2206,7 @@
     <string name="settings_needs_none_quiet">%1$s на цьому телефоні. Ніщо не потребує уваги.</string>
     <string name="needs_notifications_title">Сповіщення не дійдуть до ПК</string>
     <string name="needs_notifications_body">Доступ до сповіщень вимкнено</string>
-    <string name="needs_background_title">Android призупиняє NectarLink</string>
+    <string name="needs_background_title">Android призупиняє Duoverse</string>
     <string name="needs_background_body">ПК не можуть дістатися до нього у фоні</string>
     <string name="needs_elevated_title">Elevated зупинився</string>
     <string name="needs_elevated_body">Його треба запустити знову</string>
@@ -2320,9 +2320,9 @@
     <string name="settings_device_backup">Резервна копія</string>
     <string name="backup_pc_toggle">Копіювати SMS і дзвінки на цей ПК</string>
     <string name="backup_pc_toggle_hint">Типово вимкнено. Цей ПК зберігає зашифровану копію SMS, MMS та журналу дзвінків. Він лише читає їх: на телефоні нічого не змінюється.</string>
-    <string name="connection_notifications_text">NectarLink показує в сповіщеннях підключення, запити з ПК і запит коду спряження.</string>
+    <string name="connection_notifications_text">Duoverse показує в сповіщеннях підключення, запити з ПК і запит коду спряження.</string>
     <string name="clipboard_startup_title">Надсилати останнє скопійоване під час запуску?</string>
-    <string name="clipboard_startup_text">Коли NectarLink запускається або Elevated знову підключається, надсилати останній скопійований текст на спряжені ПК зі спільним буфером обміну? Текст, позначений як конфіденційний, лишається на цьому телефоні.</string>
+    <string name="clipboard_startup_text">Коли Duoverse запускається або Elevated знову підключається, надсилати останній скопійований текст на спряжені ПК зі спільним буфером обміну? Текст, позначений як конфіденційний, лишається на цьому телефоні.</string>
     <string name="mirror_request_title_both">Показати екран і звук на %1$s?</string>
     <string name="mirror_request_text_both">ПК отримує ваш екран і звук, що грає на цьому телефоні, але не мікрофон. Щоб завершити показ, натисніть «Стоп» у сповіщенні.</string>
     <string name="transfer_too_many_picked">Можна вибрати до %1$d файлів за раз. Надішліть їх меншими групами або надішліть папку.</string>

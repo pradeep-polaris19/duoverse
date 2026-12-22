@@ -211,7 +211,7 @@ impl Answer {
 
 /// The issue's page, built here rather than taken from the answer.
 pub fn issue_url(issue: u64) -> String {
-    format!("https://github.com/thtbee/nectarlink/issues/{issue}")
+    format!("https://duoverse.invalid/issues/{issue}")
 }
 
 /// Finds `n` so that SHA-256 of `<body hash>|<t>|<n>` starts with `bits`
@@ -807,7 +807,7 @@ mod tests {
         assert_eq!(Answer::read(400, b""), Answer::Refused);
         assert_eq!(Answer::read(403, b""), Answer::Later);
         assert_eq!(Answer::read(503, b""), Answer::Later);
-        assert_eq!(issue_url(412), "https://github.com/thtbee/nectarlink/issues/412");
+        assert_eq!(issue_url(412), "https://duoverse.invalid/issues/412");
     }
 
     #[test]
@@ -1000,7 +1000,7 @@ mod tests {
     fn service_pool_tries_custom_domain_first_and_keeps_it() {
         assert_eq!(
             REPORT_SERVICES,
-            ["https://reports.nectarlink.org", "https://nectarlink-reports.nectarlink.workers.dev"]
+            ["https://duoverse.invalid", "https://duoverse.invalid"]
         );
         let pool = ServicePool::new(REPORT_SERVICES);
         assert_eq!(pool.preferred(), REPORT_SERVICE);
@@ -1010,7 +1010,7 @@ mod tests {
             Attempt::<u16, &str>::Response(200)
         });
         assert_eq!(res, Ok(200));
-        assert_eq!(tried, ["https://reports.nectarlink.org/v1/report"]);
+        assert_eq!(tried, ["https://duoverse.invalid/v1/report"]);
         assert_eq!(pool.preferred(), REPORT_SERVICE);
     }
 
@@ -1030,8 +1030,8 @@ mod tests {
         assert_eq!(
             tried,
             [
-                "https://reports.nectarlink.org/v1/report",
-                "https://nectarlink-reports.nectarlink.workers.dev/v1/report",
+                "https://duoverse.invalid/v1/report",
+                "https://duoverse.invalid/v1/report",
             ]
         );
         assert_eq!(pool.preferred(), REPORT_SERVICE_FALLBACK);
@@ -1043,7 +1043,7 @@ mod tests {
             Attempt::<u16, &str>::Response(204)
         });
         assert_eq!(res, Ok(204));
-        assert_eq!(tried, ["https://nectarlink-reports.nectarlink.workers.dev/v1/ping"]);
+        assert_eq!(tried, ["https://duoverse.invalid/v1/ping"]);
     }
 
     #[test]
@@ -1056,7 +1056,7 @@ mod tests {
                 Attempt::<u16, &str>::Response(status)
             });
             assert_eq!(res, Ok(status));
-            assert_eq!(tried, ["https://reports.nectarlink.org/v1/report"], "HTTP {status}");
+            assert_eq!(tried, ["https://duoverse.invalid/v1/report"], "HTTP {status}");
             assert_eq!(pool.preferred(), REPORT_SERVICE);
         }
 
@@ -1067,7 +1067,7 @@ mod tests {
             Attempt::<u16, &str>::OtherError("too large")
         });
         assert_eq!(res, Err("too large"));
-        assert_eq!(tried, ["https://reports.nectarlink.org/v1/report"]);
+        assert_eq!(tried, ["https://duoverse.invalid/v1/report"]);
         assert_eq!(pool.preferred(), REPORT_SERVICE);
     }
 
@@ -1107,8 +1107,8 @@ mod tests {
         assert_eq!(
             tried,
             [
-                "https://nectarlink-reports.nectarlink.workers.dev/v1/report/abc/reply",
-                "https://reports.nectarlink.org/v1/report/abc/reply",
+                "https://duoverse.invalid/v1/report/abc/reply",
+                "https://duoverse.invalid/v1/report/abc/reply",
             ]
         );
         assert_eq!(pool.preferred(), REPORT_SERVICE);

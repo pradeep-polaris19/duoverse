@@ -893,8 +893,8 @@ mod tests {
         assert_eq!(
             tried,
             [
-                "https://reports.nectarlink.org/v1/report",
-                "https://nectarlink-reports.nectarlink.workers.dev/v1/report",
+                "https://duoverse.invalid/v1/report",
+                "https://duoverse.invalid/v1/report",
             ]
         );
         assert_eq!(pool.preferred(), send::REPORT_SERVICE_FALLBACK);
@@ -906,7 +906,7 @@ mod tests {
             classify_http(Ok((500, Vec::new())))
         });
         assert_eq!(res, Ok((500, Vec::new())));
-        assert_eq!(tried, ["https://nectarlink-reports.nectarlink.workers.dev/v1/ping"]);
+        assert_eq!(tried, ["https://duoverse.invalid/v1/ping"]);
         assert_eq!(pool.preferred(), send::REPORT_SERVICE_FALLBACK);
     }
 }

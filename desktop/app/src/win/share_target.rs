@@ -641,15 +641,15 @@ mod tests {
     #[test]
     fn only_folders_inside_program_files_count_as_program_files() {
         let bases = [PathBuf::from(r"C:\Program Files"), PathBuf::from(r"C:\Program Files (x86)\")];
-        assert!(is_under(Path::new(r"C:\Program Files\Nectarlink"), &bases));
-        assert!(is_under(Path::new(r"c:\program files (x86)\Nectarlink"), &bases));
+        assert!(is_under(Path::new(r"C:\Program Files\Duoverse"), &bases));
+        assert!(is_under(Path::new(r"c:\program files (x86)\Duoverse"), &bases));
         assert!(!is_under(Path::new(r"C:\Program Files"), &bases));
         assert!(!is_under(Path::new(r"C:\Program Files\"), &bases));
-        assert!(!is_under(Path::new(r"C:\Program Files Extra\Nectarlink"), &bases));
-        assert!(!is_under(Path::new(r"D:\Nectarlink"), &bases));
-        assert!(!is_under(Path::new(r"C:\Program Files\Nectarlink"), &[]));
+        assert!(!is_under(Path::new(r"C:\Program Files Extra\Duoverse"), &bases));
+        assert!(!is_under(Path::new(r"D:\Duoverse"), &bases));
+        assert!(!is_under(Path::new(r"C:\Program Files\Duoverse"), &[]));
         assert!(in_program_files(&super::super::install_dir::default_dir()));
-        assert!(!in_program_files(Path::new(r"C:\Nectarlink")));
+        assert!(!in_program_files(Path::new(r"C:\Duoverse")));
     }
 
     #[test]
@@ -688,7 +688,7 @@ mod tests {
 
     #[test]
     fn a_package_that_isnt_there_is_not_registered() {
-        assert!(!registered("Nectarlink.NoSuchPackage"));
+        assert!(!registered("Duoverse.NoSuchPackage"));
     }
 
     #[test]
