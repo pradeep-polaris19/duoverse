@@ -51,12 +51,15 @@ Card {
                 glowColor: Theme.dark ? Qt.rgba(1.0, 0.62, 0.18, 0.70) : Qt.rgba(1.0, 0.72, 0.37, 0.75)
                 origin: Qt.point(width / 2, height / 2)
             }
-            PathIcon {
+            Image {
                 anchors.centerIn: parent
-                size: 22
-                path: Icons.mark
-                largePath: Icons.markLarge
-                color: Theme.brandMark
+                width: 34; height: 34
+                source: "qrc:/brand/duoverse-logo.png"
+                sourceSize: Qt.size(68, 68)
+                smooth: true
+                mipmap: true
+                Accessible.role: Accessible.Graphic
+                Accessible.name: qsTr("Duoverse")
             }
         }
         Column {

@@ -71,7 +71,7 @@ function Test-OthersMayReplace($path) {
 function UpdateTask {
     $scheduler = New-Object -ComObject Schedule.Service
     $scheduler.Connect()
-    try { $scheduler.GetFolder('\').GetTask('Nectarlink Update') } catch { $null }
+    try { $scheduler.GetFolder('\').GetTask('Duoverse Update') } catch { $null }
 }
 
 Write-Host "Installing $Setup"

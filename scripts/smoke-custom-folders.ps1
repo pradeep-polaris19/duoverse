@@ -42,7 +42,7 @@ function Describe-Activity {
             $item = Get-Item -LiteralPath $folder -Force
             Write-Host "created $($item.CreationTimeUtc.ToString('o')), now $([DateTime]::UtcNow.ToString('o'))"
         }
-        $task = Get-ScheduledTask -TaskName 'Nectarlink Update' -ErrorAction SilentlyContinue
+        $task = Get-ScheduledTask -TaskName 'Duoverse Update' -ErrorAction SilentlyContinue
         if ($task) {
             $info = $task | Get-ScheduledTaskInfo
             Write-Host "update task: $($task.State), last run $($info.LastRunTime), result $($info.LastTaskResult), runs $($task.Actions.Execute) $($task.Actions.Arguments)"
@@ -87,7 +87,7 @@ function Upgrade($folder, $mode) {
     Check-Install $folder $mode
     if (Test-Path $stale) { throw 'Old QML contents left in place' }
     if ((Get-FileHash "$folder\nectarlink-desktop.exe").Hash -ne $expected) { throw 'App not replaced' }
-    $task = Get-ScheduledTask -TaskName 'Nectarlink Update' -ErrorAction SilentlyContinue
+    $task = Get-ScheduledTask -TaskName 'Duoverse Update' -ErrorAction SilentlyContinue
     if ([bool]$task -ne [bool]$mode) { throw 'Wrong update task state' }
 }
 
@@ -295,7 +295,7 @@ Invoke-Setup $Setup "/ADMINONLY=0 /D=\\?\$dotted" -refusal 'Setup '
 if (Test-Path -LiteralPath $folder) { throw "$folder made for a path still holding .." }
 Invoke-Setup $Setup "/ADMINONLY=0 /D=$dotted"
 Check-Install $folder 0
-if (Get-ScheduledTask -TaskName 'Nectarlink Update' -ErrorAction SilentlyContinue) { throw 'Update task added' }
+if (Get-ScheduledTask -TaskName 'Duoverse Update' -ErrorAction SilentlyContinue) { throw 'Update task added' }
 Check-Closed $folder
 Invoke-Setup "$folder\uninstall.exe" "_?=\\?\$dotted" -refusal "Couldn't uninstall NectarLink"
 Check-Install $folder 0

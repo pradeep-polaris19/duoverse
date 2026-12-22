@@ -1,25 +1,14 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-//! The Duoverse mark, the Waggle Dance (`assets/brand/icon.svg`): two loops,
-//! the phone and the PC, around a drop of nectar, tilted like a bee's waggle
-//! run, on an espresso tile with a warm glow. Drawn in code at any pixel
-//! size: the tray, window and toast icons at runtime, and the executable's
-//! icon at build time (`build.rs` includes this file), so every size is sharp
-//! without bitmap assets. At 32 px and below the strokes are heavier and the
-//! tile fills more of the square, as in the hand-tuned small sizes.
+//! The Duoverse logo: the gradient interlocking D on its honeycomb tile
+//! (the confirmed final icon, also `desktop/app/duoverse.ico` and
+//! `qml/duoverse-logo.png`). The colour mark is that bitmap, embedded as
+//! zlib-compressed RGBA and box-averaged down to any size: the tray, window
+//! and toast icons at runtime and the setup window's emblem.
 //!
 //! The one-colour glyph (tray, menu bar, symbolic icon, the app's own mark)
 //! keeps the drop fused to the loops below 32 device pixels, where a gap
 //! would break it into fragments, and from 32 up masks a gap around a
 //! smaller drop so the drop reads as its own element ([`KNOCKOUT_FROM`]).
-
-/// Espresso tile, its glow, the honey rim, and the two loops and the drop
-/// (docs/design/tokens.json, Honey palette).
-const TILE: [f32; 3] = rgb(0x0B, 0x10, 0x26);
-const GLOW: [f32; 3] = rgb(0x2A, 0x1B, 0x4D);
-const RIM: [f32; 3] = rgb(0x8B, 0x5C, 0xF6);
-const PHONE: [f32; 3] = rgb(0x38, 0xBD, 0xF8);
-const PC: [f32; 3] = rgb(0xC0, 0x84, 0xFC);
-const NECTAR: [f32; 3] = rgb(0xFB, 0x92, 0x3C);
 
 /// The loops in a 100×100 design grid, before the tilt: each is two cubic
 /// Béziers (start, control, control, end, control, control, end).
@@ -50,83 +39,48 @@ const KNOCKOUT_GAP: f32 = 5.0;
 /// Supersampling grid per pixel (SS×SS samples) for smooth edges.
 const SS: usize = 4;
 
-const fn rgb(r: u8, g: u8, b: u8) -> [f32; 3] {
-    [r as f32, g as f32, b as f32]
-}
+/// The final logo at 256×256, straight-alpha RGBA, zlib-compressed.
+const LOGO_ZLIB: &[u8] = include_bytes!("duoverse-logo.rgba.zlib");
+const LOGO_SIZE: usize = 256;
 
-/// Sizes in the design grid: the small sizes are drawn bolder.
-struct Geometry {
-    inset: f32,
-    corner: f32,
-    stroke: f32,
-    drop: f32,
-}
-
-impl Geometry {
-    fn for_size(size: usize) -> Self {
-        if size <= 32 {
-            Geometry { inset: 2.0, corner: 20.0, stroke: 11.4, drop: 8.8 }
-        } else {
-            Geometry { inset: 4.0, corner: 22.0, stroke: 10.4, drop: 8.2 }
-        }
-    }
-}
-
-/// Renders the mark as straight-alpha RGBA, row by row, `size`×`size`.
+/// Renders the logo as straight-alpha RGBA, row by row, `size`×`size`:
+/// area-averaged from the 256 px master (premultiplied, so the transparent
+/// corners don't darken the tile's edge).
 pub fn render(size: usize) -> Vec<u8> {
-    let g = Geometry::for_size(size);
-    let unit = 100.0 / size as f32;
-    let left = Stroke::new(&LEFT_LOOP);
-    let right = Stroke::new(&RIGHT_LOOP);
-    let (sin, cos) = (TILT_SIN, TILT_COS);
-    // The rim is at least about a pixel wide, so the tile keeps an edge on dark taskbars.
-    let rim = (1.5f32).max(unit * 0.6);
-
+    let logo = miniz_oxide::inflate::decompress_to_vec_zlib(LOGO_ZLIB).expect("the embedded logo");
+    debug_assert_eq!(logo.len(), LOGO_SIZE * LOGO_SIZE * 4);
     let mut out = vec![0u8; size * size * 4];
+    let scale = LOGO_SIZE as f32 / size as f32;
     for py in 0..size {
         for px in 0..size {
-            let mut color = [0f32; 3];
-            let mut covered = 0usize;
-            for sy in 0..SS {
-                for sx in 0..SS {
-                    // The sample in the design grid.
-                    let x = (px as f32 + (sx as f32 + 0.5) / SS as f32) * unit;
-                    let y = (py as f32 + (sy as f32 + 0.5) / SS as f32) * unit;
-                    let edge = rounded_square_distance(x, y, g.inset, g.corner);
-                    if edge > 0.0 {
-                        continue;
-                    }
-                    covered += 1;
-                    // Undo the tilt to test against the upright loops.
-                    let (dx, dy) = (x - 50.0, y - 50.0);
-                    let (ux, uy) = (50.0 + dx * cos - dy * sin, 50.0 + dx * sin + dy * cos);
-                    let half = g.stroke / 2.0;
-                    let paint = if (dx * dx + dy * dy).sqrt() <= g.drop {
-                        NECTAR
-                    } else if left.within((ux, uy), half) {
-                        PHONE
-                    } else if right.within((ux, uy), half) {
-                        PC
-                    } else if -edge <= rim {
-                        mix(TILE, RIM, 0.34)
-                    } else {
-                        // The glow fades from the middle to the tile color at 40 units.
-                        let t = ((dx * dx + dy * dy).sqrt() / 40.0).min(1.0);
-                        mix(GLOW, TILE, t)
-                    };
+            let (x0, y0) = (px as f32 * scale, py as f32 * scale);
+            let (x1, y1) = (x0 + scale, y0 + scale);
+            let mut acc = [0f32; 4];
+            let mut sy = y0.floor() as usize;
+            while (sy as f32) < y1 && sy < LOGO_SIZE {
+                let wy = (y1.min(sy as f32 + 1.0) - y0.max(sy as f32)).max(0.0);
+                let mut sx = x0.floor() as usize;
+                while (sx as f32) < x1 && sx < LOGO_SIZE {
+                    let wx = (x1.min(sx as f32 + 1.0) - x0.max(sx as f32)).max(0.0);
+                    let i = (sy * LOGO_SIZE + sx) * 4;
+                    let a = f32::from(logo[i + 3]) / 255.0;
                     for c in 0..3 {
-                        color[c] += paint[c];
+                        acc[c] += f32::from(logo[i + c]) * a * wx * wy;
                     }
+                    acc[3] += a * wx * wy;
+                    sx += 1;
                 }
+                sy += 1;
             }
-            if covered == 0 {
-                continue;
-            }
+            let area = scale * scale;
+            let alpha = acc[3] / area;
             let i = (py * size + px) * 4;
-            for c in 0..3 {
-                out[i + c] = (color[c] / covered as f32).round() as u8;
+            if alpha > 0.0 {
+                for c in 0..3 {
+                    out[i + c] = (acc[c] / area / alpha).round().clamp(0.0, 255.0) as u8;
+                }
+                out[i + 3] = (alpha * 255.0).round() as u8;
             }
-            out[i + 3] = ((covered as f32 / (SS * SS) as f32) * 255.0).round() as u8;
         }
     }
     out
@@ -487,25 +441,6 @@ fn crc32(bytes: &[u8]) -> u32 {
     !crc
 }
 
-fn mix(a: [f32; 3], b: [f32; 3], t: f32) -> [f32; 3] {
-    [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t, a[2] + (b[2] - a[2]) * t]
-}
-
-/// How far (x, y) is outside the rounded square from `inset` to
-/// `100 - inset` with corner radius `r` (negative inside).
-fn rounded_square_distance(x: f32, y: f32, inset: f32, r: f32) -> f32 {
-    let (lo, hi) = (inset + r, 100.0 - inset - r);
-    let qx = (x.clamp(lo, hi) - x).abs();
-    let qy = (y.clamp(lo, hi) - y).abs();
-    if x > lo && x < hi || y > lo && y < hi {
-        // Along a straight side.
-        let to_x = (x - inset).min(100.0 - inset - x);
-        let to_y = (y - inset).min(100.0 - inset - y);
-        return -to_x.min(to_y);
-    }
-    (qx * qx + qy * qy).sqrt() - r
-}
-
 /// A loop's two Béziers as points close enough together to measure against.
 fn polyline(loop_points: &[(f32, f32); 7]) -> Vec<(f32, f32)> {
     const STEPS: usize = 32;
@@ -625,27 +560,29 @@ mod tests {
     }
 
     #[test]
-    fn corners_are_transparent_and_the_drop_sits_in_the_middle() {
+    fn corners_are_transparent_and_the_tile_is_opaque_inside() {
         let size = 64;
         let img = render(size);
         assert_eq!(img.len(), size * size * 4);
-        assert_eq!(pixel(&img, size, 0, 0)[3], 0, "rounded corner");
-        let middle = pixel(&img, size, 32, 32);
-        assert_eq!(middle, [0xFF, 0xB9, 0x5F, 255], "the nectar drop");
-        // Near the top edge, between the loops: the dark tile.
-        let tile = pixel(&img, size, 32, 8);
-        assert!(tile[0] < 0x80 && tile[3] == 255, "{tile:?}");
+        assert_eq!(pixel(&img, size, 0, 0)[3], 0, "transparent corner");
+        assert_eq!(pixel(&img, size, 32, 32)[3], 255, "the logo's middle");
+        assert_eq!(pixel(&img, size, 32, 8)[3], 255, "the honeycomb tile");
     }
 
     #[test]
-    fn both_loops_are_drawn() {
+    fn the_logo_has_its_gradient_colours() {
         let size = 128;
         let img = render(size);
-        let light = |p: [u8; 4]| p[0] > 0xF0 && p[3] == 255;
-        // Somewhere left and right of the drop there's loop ink.
-        let left = (8..56).any(|x| light(pixel(&img, size, x, 64)) || light(pixel(&img, size, x, 70)));
-        let right = (72..120).any(|x| light(pixel(&img, size, x, 64)) || light(pixel(&img, size, x, 58)));
-        assert!(left && right);
+        // The cyan D on the left, the purple/orange D on the right.
+        let cyan = (8..56).any(|x| {
+            let p = pixel(&img, size, x, 64);
+            p[2] > 0xC0 && p[0] < 0x80
+        });
+        let warm = (72..120).any(|x| {
+            let p = pixel(&img, size, x, 80);
+            p[0] > 0xC0 && p[2] < 0x80
+        });
+        assert!(cyan && warm);
     }
 
     #[test]

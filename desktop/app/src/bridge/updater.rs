@@ -280,7 +280,11 @@ impl qobject::Updater {
     }
 
     pub fn whats_new(&self) -> QString {
-        QString::from(&nectarlink_core::whats_new::json(&core_host::host().data_dir))
+        // Release notes are written upstream; show this app's name.
+        let json = nectarlink_core::whats_new::json(&core_host::host().data_dir)
+            .replace("NectarLink", "Duoverse")
+            .replace("Nectarlink", "Duoverse");
+        QString::from(&json)
     }
 
     pub fn open_whats_new(self: Pin<&mut Self>) {

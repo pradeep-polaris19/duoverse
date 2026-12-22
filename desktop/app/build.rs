@@ -391,6 +391,21 @@ fn shaders_qrc() -> PathBuf {
     qrc_path
 }
 
+/// The final Duoverse logo, served under `qrc:/brand/` for the sidebar,
+/// welcome and Home marks.
+fn brand_qrc() -> PathBuf {
+    let src = Path::new(env!("CARGO_MANIFEST_DIR")).join("qml/duoverse-logo.png");
+    println!("cargo:rerun-if-changed={}", src.display());
+    let path = src.display().to_string().replace('\\', "/");
+    let qrc = format!(
+        "<RCC>\n  <qresource prefix=\"/brand\">\n    \\
+         <file alias=\"duoverse-logo.png\">{path}</file>\n  </qresource>\n</RCC>\n"
+    );
+    let qrc_path = PathBuf::from(std::env::var_os("OUT_DIR").expect("OUT_DIR")).join("brand.qrc");
+    write_if_changed(&qrc_path, qrc);
+    qrc_path
+}
+
 /// The .exe's icon and version information (what Explorer, shortcuts and
 /// Task Manager show).
 fn windows_resources() {
@@ -860,6 +875,7 @@ fn main() {
         ])
         .qrc(fonts_qrc())
         .qrc(shaders_qrc())
+        .qrc(brand_qrc())
         .files([
             "src/bridge/native.rs",
             "src/bridge/app.rs",

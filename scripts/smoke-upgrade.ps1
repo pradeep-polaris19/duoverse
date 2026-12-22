@@ -110,7 +110,7 @@ Check 'setup finished' ($update.ExitCode -eq 0)
 Check "$newVersion replaced it" ((DisplayVersion) -eq $newVersion)
 $scheduler = New-Object -ComObject Schedule.Service
 $scheduler.Connect()
-$task = try { $scheduler.GetFolder('\').GetTask('Nectarlink Update') } catch { $null }
+$task = try { $scheduler.GetFolder('\').GetTask('Duoverse Update') } catch { $null }
 Check "the update task is there after the update" ($null -ne $task -and $task.Definition.Actions.Item(1).Path.Trim('"') -eq $exe)
 # Windows' camera service can hold the webcam DLL open; the update must still
 # put the new one in place rather than skip it.

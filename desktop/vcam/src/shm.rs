@@ -872,12 +872,10 @@ pub fn bgrx_to_nv12(bgrx: &[u8], width: u32, height: u32, nv12: &mut [u8]) {
 
 const FIGTREE_TTF: &[u8] = include_bytes!("../../../assets/fonts/Figtree.ttf");
 
-/// Honey primary (`docs/design/tokens.json`) and white ink for the NectarLink mark.
-const MARK_BG_BGR: [u8; 3] = [0x00, 0x51, 0x8A];
-const MARK_INK_BGR: [u8; 3] = [0xFF, 0xFF, 0xFF];
-const MARK_HEXAGON: [(f32, f32); 6] =
-    [(12.0, 2.5), (20.2, 7.25), (20.2, 16.75), (12.0, 21.5), (3.8, 16.75), (3.8, 7.25)];
-const MARK_BAR: ((f32, f32), (f32, f32)) = ((9.0, 12.0), (15.0, 12.0));
+/// The final Duoverse logo (gradient interlocking D on honeycomb) at
+/// 88×88, straight-alpha RGBA: the placeholder card's mark.
+const LOGO_RGBA: &[u8] = include_bytes!("duoverse-logo-88.rgba");
+const LOGO_SIZE: usize = 88;
 
 struct CachedPlaceholderCard {
     width: u32,
@@ -892,7 +890,7 @@ struct CachedPlaceholderCard {
 
 static PLACEHOLDER_CACHE: std::sync::Mutex<Option<CachedPlaceholderCard>> = std::sync::Mutex::new(None);
 
-/// Renders a clean, calm placeholder frame with the NectarLink mark and
+/// Renders a clean, calm placeholder frame with the Duoverse logo and
 /// `"Start the webcam on <phone>"` in anti-aliased Figtree into `bgrx` (`width * height * 4`).
 pub fn render_placeholder_bgrx(bgrx: &mut [u8], width: u32, height: u32, phone_name: &str) {
     let w = width as usize;
@@ -1052,20 +1050,8 @@ fn draw_rounded_card(
 }
 
 fn blend_mark(bgrx: &mut [u8], w: usize, h: usize, ox: usize, oy: usize, size: usize) {
-    const SS: usize = 4;
-    let s = size as f32;
-    let radius = s * 0.28;
-    let glyph = s * 0.62;
-    let scale = glyph / 24.0;
-    let offset = (s - glyph) / 2.0;
-    let stroke = (1.8 * scale).max(1.4);
-    let hex: Vec<(f32, f32)> =
-        MARK_HEXAGON.iter().map(|&(x, y)| (offset + x * scale, offset + y * scale)).collect();
-    let bar = (
-        (offset + MARK_BAR.0.0 * scale, offset + MARK_BAR.0.1 * scale),
-        (offset + MARK_BAR.1.0 * scale, offset + MARK_BAR.1.1 * scale),
-    );
-
+    // Area-average the 88 px logo down to `size` (premultiplied alpha).
+    let scale = LOGO_SIZE as f32 / size as f32;
     for py in 0..size {
         let dy = oy + py;
         if dy >= h {
@@ -1076,44 +1062,38 @@ fn blend_mark(bgrx: &mut [u8], w: usize, h: usize, ox: usize, oy: usize, size: u
             if dx >= w {
                 break;
             }
-            let (mut tile, mut ink) = (0usize, 0usize);
-            for sy in 0..SS {
-                for sx in 0..SS {
-                    let x = px as f32 + (sx as f32 + 0.5) / SS as f32;
-                    let y = py as f32 + (sy as f32 + 0.5) / SS as f32;
-                    let cx = x.clamp(radius, s - radius);
-                    let cy = y.clamp(radius, s - radius);
-                    if (x - cx).powi(2) + (y - cy).powi(2) > radius * radius {
-                        continue;
-                    }
-                    tile += 1;
-                    let on_hex = (0..hex.len())
-                        .any(|i| dist_to_segment((x, y), hex[i], hex[(i + 1) % hex.len()]) <= stroke / 2.0);
-                    if on_hex || dist_to_segment((x, y), bar.0, bar.1) <= stroke / 2.0 {
-                        ink += 1;
-                    }
+            let (x0, y0) = (px as f32 * scale, py as f32 * scale);
+            let (x1, y1) = (x0 + scale, y0 + scale);
+            let mut acc = [0f32; 4];
+            let mut sy = y0.floor() as usize;
+            while (sy as f32) < y1 && sy < LOGO_SIZE {
+                let wy = (y1.min(sy as f32 + 1.0) - y0.max(sy as f32)).max(0.0);
+                let mut sx = x0.floor() as usize;
+                while (sx as f32) < x1 && sx < LOGO_SIZE {
+                    let wx = (x1.min(sx as f32 + 1.0) - x0.max(sx as f32)).max(0.0);
+                    let i = (sy * LOGO_SIZE + sx) * 4;
+                    let a = f32::from(LOGO_RGBA[i + 3]) / 255.0;
+                    // RGBA in, BGRX out.
+                    acc[0] += f32::from(LOGO_RGBA[i + 2]) * a * wx * wy;
+                    acc[1] += f32::from(LOGO_RGBA[i + 1]) * a * wx * wy;
+                    acc[2] += f32::from(LOGO_RGBA[i]) * a * wx * wy;
+                    acc[3] += a * wx * wy;
+                    sx += 1;
                 }
+                sy += 1;
             }
-            if tile == 0 {
+            let alpha = acc[3] / (scale * scale);
+            if alpha <= 0.0 {
                 continue;
             }
-            let t = ink as f32 / tile as f32;
-            let alpha = tile as f32 / (SS * SS) as f32;
             let idx = (dy * w + dx) * 4;
             for c in 0..3 {
-                let mark_c = MARK_BG_BGR[c] as f32 * (1.0 - t) + MARK_INK_BGR[c] as f32 * t;
-                bgrx[idx + c] = (bgrx[idx + c] as f32 * (1.0 - alpha) + mark_c * alpha).round() as u8;
+                let logo_c = acc[c] / (scale * scale) / alpha;
+                bgrx[idx + c] =
+                    (bgrx[idx + c] as f32 * (1.0 - alpha) + logo_c * alpha).round().clamp(0.0, 255.0) as u8;
             }
         }
     }
-}
-
-fn dist_to_segment(p: (f32, f32), a: (f32, f32), b: (f32, f32)) -> f32 {
-    let (dx, dy) = (b.0 - a.0, b.1 - a.1);
-    let len2 = dx * dx + dy * dy;
-    let t = if len2 == 0.0 { 0.0 } else { (((p.0 - a.0) * dx + (p.1 - a.1) * dy) / len2).clamp(0.0, 1.0) };
-    let (qx, qy) = (a.0 + t * dx, a.1 + t * dy);
-    ((p.0 - qx).powi(2) + (p.1 - qy).powi(2)).sqrt()
 }
 
 /// The bundled Figtree font, laid out and drawn with `ab_glyph`.
@@ -1449,13 +1429,11 @@ mod tests {
         render_placeholder_bgrx(&mut frame, w, h, "Pixel 9");
         // Corner pixel is dark neutral background (#111318 -> BGR 0x18, 0x13, 0x11).
         assert_eq!(&frame[0..4], &[0x18, 0x13, 0x11, 0xFF]);
-        // Center card contains the honey mark (#8A5100 -> BGR 0x00, 0x51, 0x8A) and anti-aliased text.
-        let has_honey_mark = frame
-            .as_chunks::<4>()
-            .0
-            .iter()
-            .any(|px| px[0] == 0x00 && px[1] == 0x51 && px[2] == 0x8A && px[3] == 0xFF);
-        assert!(has_honey_mark, "placeholder should include the NectarLink honey mark");
+        // Center card contains the final logo (cyan D: high blue, low red in
+        // BGR) and anti-aliased text.
+        let has_logo =
+            frame.as_chunks::<4>().0.iter().any(|px| px[0] > 0xC0 && px[2] < 0x80 && px[3] == 0xFF);
+        assert!(has_logo, "placeholder should include the Duoverse logo");
         let has_text_ink =
             frame.as_chunks::<4>().0.iter().any(|px| px[0] > 0xD0 && px[1] > 0xD0 && px[2] > 0xD0);
         assert!(has_text_ink, "placeholder should include bright headline text ink");

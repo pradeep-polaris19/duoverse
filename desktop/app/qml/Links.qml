@@ -9,18 +9,18 @@ import QtQuick
 QtObject {
     id: links
 
-    readonly property string discord: "https://nectarlink.org/discord"
-    readonly property string x: "https://x.com/thtbee_"
-    readonly property string donate: "https://buymeacoffee.com/thtbee_"
-    readonly property string repo: "https://github.com/thtbee/nectarlink"
-    readonly property string releases: "https://github.com/thtbee/nectarlink/releases"
-    readonly property string latestRelease: "https://github.com/thtbee/nectarlink/releases/latest"
-    readonly property string privacy: "https://github.com/thtbee/nectarlink/blob/main/docs/guide/privacy-and-security.md"
+    readonly property string discord: "https://duoverse.invalid/"
+    readonly property string x: "https://duoverse.invalid/"
+    readonly property string donate: "https://duoverse.invalid/"
+    readonly property string repo: "https://duoverse.invalid/"
+    readonly property string releases: "https://duoverse.invalid/"
+    readonly property string latestRelease: "https://duoverse.invalid/"
+    readonly property string privacy: "https://duoverse.invalid/"
     readonly property string androidSdkTerms: "https://developer.android.com/studio/terms"
     readonly property string oemUsb: "https://developer.android.com/studio/run/oem-usb"
 
     // The hosts these may point at; anything else isn't opened.
-    readonly property var hosts: ["nectarlink.org", "x.com", "buymeacoffee.com", "github.com", "developer.android.com"]
+    readonly property var hosts: ["duoverse.invalid", "developer.android.com"]
 
     // The address for `key`, or "" for a key that isn't one of the above.
     function url(key) {

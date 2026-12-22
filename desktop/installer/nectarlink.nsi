@@ -605,6 +605,7 @@ Section "Install"
   nsExec::Exec '"$SYSDIR\icacls.exe" "$APPDATA\${APP}\updates" /L /inheritance:r /grant *S-1-5-18:(OI)(CI)F *S-1-5-32-544:(OI)(CI)F *S-1-5-32-545:(RX,WD,AD) *S-1-5-32-545:(OI)(CI)(IO)M'
   ${If} $AdminOnly != 1
     ; Updates ask for permission in this folder (see the top of this file).
+    nsExec::Exec '"$SYSDIR\schtasks.exe" /Delete /TN "Duoverse Update" /F'
     nsExec::Exec '"$SYSDIR\schtasks.exe" /Delete /TN "Nectarlink Update" /F'
     Goto updates_done
   ${EndIf}
@@ -633,7 +634,9 @@ Section "Install"
   FileWriteUTF16LE $0 '  </Actions>$\r$\n'
   FileWriteUTF16LE $0 '</Task>$\r$\n'
   FileClose $0
-  nsExec::Exec '"$SYSDIR\schtasks.exe" /Create /TN "Nectarlink Update" /XML "$PLUGINSDIR\update-task.xml" /F'
+  nsExec::Exec '"$SYSDIR\schtasks.exe" /Delete /TN "Duoverse Update" /F'
+  nsExec::Exec '"$SYSDIR\schtasks.exe" /Delete /TN "Nectarlink Update" /F'
+  nsExec::Exec '"$SYSDIR\schtasks.exe" /Create /TN "Duoverse Update" /XML "$PLUGINSDIR\update-task.xml" /F'
   ; Where each account keeps its "off" for updates that install by
   ; themselves: HKLM\Software\${APP}\UpdateOff, to which every account may
   ; add a key of its own that only it and administrators can delete
@@ -776,7 +779,8 @@ Section "Uninstall"
   ; With the app gone, every other rule for it goes too: an older setup's
   ; (Nectarlink) and the ones Windows made from its prompt.
   nsExec::Exec '"$SYSDIR\netsh.exe" advfirewall firewall delete rule name=all dir=in program="$INSTDIR\${EXE}"'
-  nsExec::Exec '"$SYSDIR\schtasks.exe" /Delete /TN "Nectarlink Update" /F'
+  nsExec::Exec '"$SYSDIR\schtasks.exe" /Delete /TN "Duoverse Update" /F'
+    nsExec::Exec '"$SYSDIR\schtasks.exe" /Delete /TN "Nectarlink Update" /F'
   ; Users can write here, so only our own files go, and the folders only
   ; when empty: a recursive delete as administrator could follow a junction.
   ; A link in place of either folder is removed rather than followed.

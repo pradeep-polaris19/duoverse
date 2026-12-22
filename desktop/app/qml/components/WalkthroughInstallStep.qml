@@ -74,7 +74,7 @@ ColumnLayout {
                     size: "sm"
                     Accessible.name: qsTranslate("WalkthroughPage", "Copy Android release URL")
                     onClicked: {
-                        AppController.copyText("https://github.com/thtbee/nectarlink/releases/latest")
+                        AppController.copyText("https://duoverse.invalid/")
                         copied = true
                         resetCopyUrlTimer.restart()
                     }

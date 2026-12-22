@@ -14,18 +14,15 @@ Item {
         width: Math.min(460, parent.width - 48)
         spacing: 22
 
-        Rectangle {
+        Image {
             anchors.horizontalCenter: parent.horizontalCenter
             width: 52; height: 52
-            radius: Theme.radiusMd
-            color: Theme.graphite ? Theme.surfaceContent : Theme.primary
-            PathIcon {
-                anchors.centerIn: parent
-                size: 26
-                path: Icons.mark
-                largePath: Icons.markLarge
-                color: Theme.graphite ? Theme.surface : Theme.primaryContent
-            }
+            source: "qrc:/brand/duoverse-logo.png"
+            sourceSize: Qt.size(104, 104)
+            smooth: true
+            mipmap: true
+            Accessible.role: Accessible.Graphic
+            Accessible.name: qsTr("Duoverse")
         }
         Column {
             width: parent.width

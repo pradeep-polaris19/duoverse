@@ -14,7 +14,7 @@ fn dir() -> &'static Path {
 #[test]
 fn the_links_are_pinned() {
     for (key, url) in [
-        ("discord", "https://nectarlink.org/discord"),
+        ("discord", "https://duoverse.invalid/"),
         ("x", "https://duoverse.invalid/"),
         ("donate", "https://duoverse.invalid/"),
         ("repo", "https://duoverse.invalid/"),
