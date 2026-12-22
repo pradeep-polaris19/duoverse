@@ -398,8 +398,7 @@ fn brand_qrc() -> PathBuf {
     println!("cargo:rerun-if-changed={}", src.display());
     let path = src.display().to_string().replace('\\', "/");
     let qrc = format!(
-        "<RCC>\n  <qresource prefix=\"/brand\">\n    \\
-         <file alias=\"duoverse-logo.png\">{path}</file>\n  </qresource>\n</RCC>\n"
+        "<RCC>\n  <qresource prefix=\"/brand\">\n    <file alias=\"duoverse-logo.png\">{path}</file>\n  </qresource>\n</RCC>\n"
     );
     let qrc_path = PathBuf::from(std::env::var_os("OUT_DIR").expect("OUT_DIR")).join("brand.qrc");
     write_if_changed(&qrc_path, qrc);
