@@ -843,15 +843,12 @@ mod tests {
     use super::{classify_http, daily_count_allowed};
 
     #[test]
-    fn the_daily_count_follows_the_setting_and_the_packager_switch() {
-        assert!(daily_count_allowed(true, None));
+    fn the_daily_count_never_sends_in_duoverse() {
+        // Duoverse: removed regardless of setting or packager switch.
+        assert!(!daily_count_allowed(true, None));
         assert!(!daily_count_allowed(false, None));
-        assert!(!daily_count_allowed(true, Some("1".into())));
-        assert!(!daily_count_allowed(true, Some("yes".into())));
-        // Set but empty or "0" leaves it to the setting.
-        assert!(daily_count_allowed(true, Some("".into())));
-        assert!(daily_count_allowed(true, Some("0".into())));
-        assert!(!daily_count_allowed(false, Some("0".into())));
+        assert!(!daily_count_allowed(true, Some("".into())));
+        assert!(!daily_count_allowed(true, Some("0".into())));
     }
 
     #[test]
